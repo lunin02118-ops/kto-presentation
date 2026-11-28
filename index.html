@@ -555,8 +555,10 @@ svg.kdm-arr{width:34px;height:34px;color:var(--orange);stroke-width:2.2}
 .prod-card{display:flex;flex-direction:column;gap:10px}
 .prod-card .specs{margin-top:2px}
 .prod-card.has-media{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:16px 18px;align-items:center}
+.prod-card.has-media.wide{grid-column:1 / -1;grid-template-columns:minmax(0,.95fr) minmax(0,1.35fr);gap:18px 24px}
 .prod-card.has-media .vcard{border:1px solid var(--line);box-shadow:none}
 .prod-card .prod-body{display:flex;flex-direction:column;gap:10px;min-width:0}
+@media (max-width:780px){.prod-card.has-media.wide{grid-template-columns:1fr}}
 @media (max-width:560px){.prod-card.has-media{grid-template-columns:1fr}}
 .chair-rows{list-style:none;margin:4px 0 0;padding:0;display:grid;gap:8px}
 .chair-rows li{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 12px;border-radius:12px;background:var(--paper);border:1px solid var(--line);font-size:15px}
@@ -1440,7 +1442,7 @@ svg.kdm-arr{width:34px;height:34px;color:var(--orange);stroke-width:2.2}
     <div class="seg-wrap rise" style="--i:1">
       <div class="seg" role="tablist" aria-label="Разделы экрана Продукт">
         <button type="button" role="tab" id="t-opt" aria-controls="p-opt" aria-selected="true"><svg class="i"><use href="#i-layers"/></svg>Сокращение линейки и конструктив</button>
-        <button type="button" role="tab" id="t-new" aria-controls="p-new" aria-selected="false"><svg class="i"><use href="#i-cubeplus"/></svg>Новые и обновлённые изделия (6)</button>
+        <button type="button" role="tab" id="t-new" aria-controls="p-new" aria-selected="false"><svg class="i"><use href="#i-cubeplus"/></svg>Новые и обновлённые изделия (7)</button>
       </div>
       <span class="seg-hint">2 вкладки внутри экрана</span>
     </div>
@@ -1552,7 +1554,7 @@ svg.kdm-arr{width:34px;height:34px;color:var(--orange);stroke-width:2.2}
 
       <div class="opt-bridge rise" style="--i:5">
         <span><b>Тот же курс по всей линейке:</b> убираем нетехнологичные дубли, унифицируем трубы и крепёж, внедряем фирменный брендинг — ниже себестоимость и выше ценность для клиента</span>
-        <button class="sbtn" type="button" data-open-tab="t-new">Новые и обновлённые изделия (6) →</button>
+        <button class="sbtn" type="button" data-open-tab="t-new">Новые и обновлённые изделия (7) →</button>
       </div>
     </div>
 
@@ -1626,7 +1628,30 @@ svg.kdm-arr{width:34px;height:34px;color:var(--orange);stroke-width:2.2}
       </article>
     </div>
     <div class="prods-more">
-      <article class="card prod-card has-media rise" style="--i:4">
+      <article class="card prod-card has-media wide rise" style="--i:4">
+        <figure class="vcard">
+          <video src="media/bed_kr0001_360.mp4" poster="media/bed_kr0001_poster.webp" muted loop playsinline preload="metadata" aria-label="Кровать одноместная КР.UN.0001, поворот 360°"></video>
+          <span class="badge360">360°</span>
+          <button class="zoom" type="button" data-view="media/bed_kr0001_360.mp4" data-cap="Кровать одноместная КР.UN.0001 (2000×900 мм) · поворот 360° с оптимизированной 3D-модели в PDM" aria-label="Открыть крупно"><svg class="i"><use href="#i-full"/></svg></button>
+        </figure>
+        <div class="prod-body">
+          <div class="prod-head">
+            <h3>Кровать одноместная КР.UN.0001 — для реабилитационных и соццентров</h3>
+            <span class="st ok">готова в PDM · серия</span>
+          </div>
+          <div class="specs">
+            <span class="chip"><svg class="i"><use href="#i-ruler"/></svg>2000×900 · разборная</span>
+            <span class="chip"><svg class="i"><use href="#i-assemble"/></svg>замок «клин — петля»</span>
+            <span class="chip"><svg class="i"><use href="#i-calc"/></svg>оптимизация −16 %</span>
+            <span class="chip"><svg class="i"><use href="#i-users"/></svg>реабилитация · соццентры · общежития</span>
+          </div>
+          <p class="exp-sub">Разработали и оптимизировали конструктив с расчётом прочности по ГОСТ 19917: сократили поперечины лежака с 14 до 11 шт. и упростили изножье до одной дуги 555 мм — минус ~16 % себестоимости без потери жёсткости. В PDM готов полный пакет: 3D, КД, паспорт ПС/РЭ, схема сборки картинками и ТО — можно смело предлагать реабилитационным центрам, санаториям, соцучреждениям и общежитиям</p>
+          <div class="story-links">
+            <button class="sbtn" type="button" data-gallery="bed"><svg class="i"><use href="#i-cam"/></svg>Узлы, лежак и схема сборки (4)</button>
+          </div>
+        </div>
+      </article>
+      <article class="card prod-card has-media rise" style="--i:5">
         <figure class="vcard">
           <video src="media/arco_duo_360.mp4" poster="media/arco_duo_poster.webp" muted loop playsinline preload="metadata" aria-label="Парта ARco Duo, поворот 360°"></video>
           <span class="badge360">360°</span>
@@ -1988,7 +2013,7 @@ svg.kdm-arr{width:34px;height:34px;color:var(--orange);stroke-width:2.2}
                'Пример №1 — двухместная парта 5–7 Smarty: <b>убираем Smarty с бампером (SD2X5-7R)</b> из-за неудобной логистики и проблем с доставкой (объёмный неразборный гнутый пояс-бампер «возит воздух», бьётся при перевозке, громоздкий, без закрытой царги) — <b>остаётся Smarty Plus (SP2X5-7R / СУ.SM.0006)</b>: компактный плоский пояс, жёсткая рама, перфорированная царга 0,8 мм, плотная упаковка и полный комплект КД/паспортов. Все 4 кадра открываются крупно.',
                'Пример №2 — <b>отказываемся от врезных слотов на партах</b>: практической необходимости нет, лишняя фрезеровка ЧПУ и пластиковая деталь. Проверка по ГОСТ: на горизонтальных партах не обязательны нигде (ГОСТ 11015-93 п. 2.6 прямо разрешает без углублений; ГОСТ 35278-2025, ГОСТ 22046-2016, СТ РК EN 1729-1 и СанПиН РК не требуют). Важный нюанс для продаж по <b>наклонным столешницам (RN)</b>: в РФ (ГОСТ 35278-2025 п. 4.1.2) и по СТ РК EN 1729-1 обязательность снята, но в РК при прямой привязке ТЗ к ГОСТ 11015-93 (п. 2.6) место хранения ручек (≥ 115×45×8 мм или Ø ≥ 55 мм) формально обязательно — для таких ТЗ ставим опциональный лоток без фрезеровки серийных плит.',
                'Пример №3 — <b>внедряем брендинг TROYA прямо в конструктив</b> (на примере обновлённого NOMAD на заклёпках): логотип TROYA и номера ростовых групп вырезаются лазером на трубе за один проход без наклеек, а переход на резьбовые заклёпки-гайки убрал головки винтов с лицевой стороны — мебель узнаваема на объектах и защищена от подмен.',
-               '<b>Вкладка 2 · Новые и обновлённые изделия (6).</b> Банкетка (' + L('СЗ Аст-261', 32015) + '), столы Kcell (' + L('СЗ Ал-70', 31697) + '), обновлённый NOMAD на заклёпках с брендингом TROYA (4 винта вместо 8), экспортный комплект ISKU (Рига, 5–7), доступная парта ARco Duo и стул 5–7 / 3–5.'],
+               '<b>Вкладка 2 · Новые и обновлённые изделия (7).</b> Банкетка (' + L('СЗ Аст-261', 32015) + '), столы Kcell (' + L('СЗ Ал-70', 31697) + '), обновлённый NOMAD на заклёпках с брендингом TROYA (4 винта вместо 8), экспортный комплект ISKU (Рига, 5–7), <b>одноместная разборная кровать КР.UN.0001</b> для реабилитационных центров, соцучреждений, санаториев и общежитий (расчётная оптимизация по ГОСТ 19917: 11 поперечин вместо 14 и изножье одной дугой дали ≈ −16 % себестоимости; полный пакет КД, паспорт и схема сборки уже в PDM), доступная парта ARco Duo и стул 5–7 / 3–5.'],
     rnd: ['Это главный ответ на вопрос «не оторваны ли конструкторы от реальности»: отдел ведёт полный R&D-цикл — от 3D и расчёта узлов до живого образца и нагрузочных тестов в цехе.',
           'Отдельное направление R&D — поиск новых технологических решений для типовых узлов: осваиваем лазерную резку трубы под ручную гибку (1 цельная заготовка вместо 4–6 отдельных отрезков — снижение трудозатрат и рост скорости сборки) и отрабатываем интеграцию таких конструкций с лазерной сваркой. На примере боковины банкетки ПФ.UN.0012 — одна заготовка длиной 2120,5 мм с тремя радиусными вырезами R38,5 превращается в цельную боковину; рядом — живые фото цельногнутой опоры со швами лазерной сварки.',
           'Наверху — обновлённый 38-секундный промо-ролик с главными моментами (включая живой NOMAD с брендингом TROYA, тесты жёсткости и живую нагрузку весом). Ниже — четыре короткие вырезки живых тестов по 16–19 секунд (открываются крупно со звуком): тест жёсткости и нагрузки обновлённого NOMAD, испытание стола Kcell под двойной живой нагрузкой, контрольная сборка покрашенного образца и тест устойчивости опытной парты.',
@@ -2224,6 +2249,12 @@ svg.kdm-arr{width:34px;height:34px;color:var(--orange);stroke-width:2.2}
       { src: 'media/nm_out_0001.webp', cap: 'Было · старый NOMAD: головки винтов снаружи стойки, без фирменного брендинга и маркировки ростовых групп' },
       { src: 'media/nm_out_0013.webp', cap: 'Стало · обновлённый NOMAD на заклёпках: лазерный логотип TROYA и окно с номером ростовой группы на стойке, чистая лицевая поверхность без винтов' },
       { src: 'media/nm0013.webp', cap: 'Обновлённый стол NOMAD на заклёпках · общий вид с фирменным брендингом TROYA на стойке' },
+    ],
+    bed: [
+      { src: 'media/bed_general.webp', cap: 'Кровать одноместная КР.UN.0001 · разборная под матрас 2000×900 мм (RAL 9016 + ложе МДФ 6 мм) — готова серия для реабилитационных центров, соцучреждений и общежитий' },
+      { src: 'media/bed_frame.webp', cap: 'Оптимизированный лежак без ложа · 11 поперечин 25×25 вместо 14 и изножье одной дугой 555 мм по расчёту прочности ГОСТ 19917 (экономия ~16 % без потери жёсткости)' },
+      { src: 'media/bed_joint.webp', cap: 'Разъёмный замок «клин — петля» (4 узла) · быстрая сборка без инструмента, плоская укладка при доставке' },
+      { src: 'media/bed_assembly.webp', cap: 'Готовая схема сборки картинками в PDM (шаг 1: установка лежака в замок спинки изголовья) — полный комплект с паспортом ПС/РЭ, ТО и КД' },
     ],
   };
 
