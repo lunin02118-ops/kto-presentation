@@ -6,7 +6,7 @@
 <meta name="robots" content="noindex, nofollow">
 <title>Технический отдел TROYA</title>
 <meta name="claude:viewport-fit-sides" content="cover">
-<meta name="description" content="Презентация технического отдела TROYA для продаж, снабжения и производства: оптимизация линейки и конструктива, живой R&D, автоматизация с ИИ и скриптами, инструменты для КП и закупа, порядок в КД и общие правила.">
+<meta name="description" content="Технический отдел TROYA: новые изделия, единая база, цех и ИИ — коротко для продаж.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700&family=Unbounded:wght@600;700;800&display=swap" rel="stylesheet">
@@ -924,6 +924,75 @@ svg.kdm-arr{width:34px;height:34px;color:var(--orange);stroke-width:2.2}
   .token,.route .tk,.flow6::after{display:none}
   .grid-lines{animation:none}
 }
+
+/* ===== короткая версия, 23.12.2026 ===== */
+.why{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:16px}
+.why .card h3{margin-bottom:8px}
+.why .card p{color:var(--muted)}
+.goal{display:flex;flex-wrap:wrap;gap:8px 28px;margin-top:16px;padding:18px 22px;border-radius:var(--r);background:linear-gradient(120deg,var(--navy),var(--blue2));color:#fff}
+.goal b{color:#FFC864}
+.g4{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.it{display:flex;flex-direction:column;gap:8px;padding:0;overflow:hidden}
+.it .vcard{border-radius:0;box-shadow:none}
+.it .tx{padding:0 16px 16px;display:grid;gap:6px;align-content:start}
+.it h3{font-family:var(--f-body);font-size:17px;letter-spacing:0}
+.it .vcard video,.it .vcard img.still{aspect-ratio:16/10;object-fit:contain;-webkit-mask-image:none;mask-image:none}
+.it .btns{display:flex;flex-wrap:wrap;gap:6px;margin-top:4px}
+#products .head,#nomad .head{margin-bottom:20px}
+#products.page,#nomad.page{padding-top:clamp(24px,2.6vw,36px);padding-bottom:28px}
+.it p{font-size:15px;color:var(--muted);line-height:1.4}
+.it .sbtn{min-height:36px}
+.new{position:absolute;top:12px;left:12px;font-size:12px;font-weight:700;color:var(--navy);background:var(--orange);padding:4px 10px;border-radius:999px}
+.cutline{display:flex;align-items:center;flex-wrap:wrap;gap:10px 18px;margin-top:16px;padding:14px 18px;border-radius:16px;background:var(--ice);color:var(--navy)}
+.nm{display:grid;grid-template-columns:minmax(0,.82fr) minmax(0,1.18fr);gap:clamp(18px,2.6vw,34px);align-items:start}
+.nm .ba{aspect-ratio:1/1}
+.cmp{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+.cmp th,.cmp td{padding:9px 10px;text-align:right;border-bottom:1px solid var(--line)}
+.cmp th{font-size:13px;color:var(--muted);font-weight:700}
+.cmp th:first-child,.cmp td:first-child{text-align:left;padding-left:0}
+.cmp td:last-child,.cmp th:last-child{padding-right:0}
+.cmp td small{display:block;color:var(--muted);font-size:13.5px;line-height:1.35}
+.cmp td.a{color:var(--muted)}
+.cmp td.b{font-weight:700;color:var(--navy)}
+.cmp tr.sum td{border-bottom:0;font-weight:700;font-size:1.12em;color:var(--navy)}
+.cmp tr.sum td.b{color:var(--blue)}
+.logo2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:18px;align-items:center;margin-top:14px;padding:0;overflow:hidden}
+.logo2 img{width:100%;height:190px;object-fit:cover;cursor:zoom-in}
+.logo2 .tx{padding:14px 18px 14px 0;display:grid;gap:8px}
+.logo2 p{color:var(--muted);line-height:1.4}
+.logo2 .sbtn{justify-self:start}
+.bars{display:grid;gap:12px}
+.bars li{display:grid;grid-template-columns:200px minmax(0,1fr) 48px;gap:14px;align-items:center}
+.bars{list-style:none;margin:0;padding:0}
+.bars i{display:block;height:14px;border-radius:7px;background:var(--ice);overflow:hidden}
+.bars i::before{content:"";display:block;height:100%;width:calc(var(--w) * 1%);background:linear-gradient(90deg,var(--blue2),var(--blue));border-radius:7px}
+.is-active .bars i::before{animation:growX 1s var(--ease) both .25s;transform-origin:left}
+.bars b{text-align:right;color:var(--navy);font-variant-numeric:tabular-nums}
+.base{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:16px;align-items:start}
+.base .col{display:grid;gap:16px}
+.base h3{margin-bottom:10px}
+.base p,.base .mini li{color:var(--muted)}
+.chain{list-style:none;margin:0 0 18px;padding:0;display:grid;grid-template-columns:repeat(5,1fr);gap:10px}
+.chain li{position:relative;padding:14px 12px;border-radius:14px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);font-weight:700;text-align:center}
+.chain li.on{background:var(--orange);border-color:var(--orange);color:var(--navy)}
+.chain li:not(:last-child)::after{content:"";position:absolute;z-index:1;right:-10px;top:50%;width:8px;height:8px;border-top:2.5px solid var(--sky);border-right:2.5px solid var(--sky);transform:translateY(-50%) rotate(45deg)}
+.g3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.g3 .card{display:grid;gap:10px;align-content:start}
+.dark .g3 .card p{color:#DCE6FF}
+.stt{justify-self:start;font-size:13px;font-weight:700;padding:5px 12px;border-radius:999px}
+.stt.ok{background:#C9F2DD;color:#0B5B38}
+.stt.pl{background:#FFE7BD;color:#6B4200}
+.stt.nx{background:#DCE6FF;color:var(--navy)}
+.six{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.six .card h3{margin-bottom:6px}
+.six .card p{color:var(--muted)}
+.fin{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.fin li{padding-left:18px;position:relative;line-height:1.4}
+.fin li::before{content:"";position:absolute;left:0;top:.55em;width:8px;height:8px;border-radius:2px;background:var(--orange)}
+.weak{margin-top:16px;padding:16px 20px;border-radius:16px;border:1px solid rgba(245,165,36,.7);color:#fff}
+@media (max-width:1080px){.g4{grid-template-columns:1fr 1fr}.six,.g3,.why{grid-template-columns:1fr 1fr}.nm,.base{grid-template-columns:1fr}.nm .ba{aspect-ratio:4/3}}
+@media (max-width:680px){.six,.g3,.why,.chain{grid-template-columns:1fr}.g4{gap:12px}.it p{font-size:14px}.it .tx{padding:0 12px 14px}.logo2{grid-template-columns:1fr}.logo2 .tx{padding:0 18px 18px}.chain li:not(:last-child)::after{right:50%;top:auto;bottom:-9px;transform:rotate(135deg)}.bars li{grid-template-columns:1fr 44px;gap:6px 12px}.bars li i{grid-column:1/-1;grid-row:2}.nm .ba{aspect-ratio:1/1}.cmp th,.cmp td{padding:10px 6px}}
+@media (max-width:430px){.g4{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -986,15 +1055,13 @@ svg.kdm-arr{width:34px;height:34px;color:var(--orange);stroke-width:2.2}
   <a class="brand" href="#home" aria-label="TROYA — на главную"><img src="media/logo_w.png" alt="TROYA" width="660" height="156"></a>
   <nav class="tabs" aria-label="Разделы презентации">
     <a href="#home"><span class="n">01</span>Главная</a>
-    <a href="#numbers"><span class="n">02</span>Точка А</a>
-    <a href="#debt"><span class="n">03</span>Узкие места</a>
-    <a href="#arch"><span class="n">04</span>Направления</a>
-    <a href="#system"><span class="n">05</span>Технологии</a>
-    <a href="#ai-docs"><span class="n">06</span>Продажи и закуп</a>
-    <a href="#products"><span class="n">07</span>Продукт</a>
-    <a href="#rnd"><span class="n">08</span>R&amp;D</a>
-    <a href="#rules"><span class="n">09</span>Правила</a>
-    <a href="#final"><span class="n">10</span>Итог</a>
+    <a href="#numbers"><span class="n">02</span>Где мы сейчас</a>
+    <a href="#products"><span class="n">03</span>Новые изделия</a>
+    <a href="#nomad"><span class="n">04</span>NOMAD</a>
+    <a href="#base"><span class="n">05</span>База изделий</a>
+    <a href="#flow"><span class="n">06</span>Цех и ИИ</a>
+    <a href="#rules"><span class="n">07</span>Ваш заказ</a>
+    <a href="#final"><span class="n">08</span>Итог</a>
   </nav>
   <button class="tbtn" id="notesBtn" type="button" aria-expanded="false" aria-controls="notes" title="Заметки докладчика (N)"><svg class="i"><use href="#i-notes"/></svg></button>
   <button class="tbtn" id="fsBtn" type="button" title="Во весь экран (F)"><svg class="i"><use href="#i-full"/></svg></button>
@@ -1002,959 +1069,197 @@ svg.kdm-arr{width:34px;height:34px;color:var(--orange);stroke-width:2.2}
 
 <main id="main">
 
-<!-- 01 ГЛАВНАЯ -->
+<!-- 01 -->
 <section class="page dark hero" id="home" data-title="Главная">
-  <div class="hero-bg" aria-hidden="true">
-    <div class="grid-lines"></div>
-    <div class="scene3d s1"><div class="cube3d"><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
-    <div class="scene3d s2"><div class="cube3d"><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
-  </div>
+  <div class="hero-bg" aria-hidden="true"><div class="grid-lines"></div></div>
   <div class="wrap">
     <div>
-      <span class="pill rise" style="--i:0">Итоги 5 месяцев · для продаж, снабжения и производства · ноябрь 2026</span>
-      <h1 class="rise" style="--i:1">Технический отдел TROYA: <span class="mark">проще продукт, быстрее КП, сильнее цех</span></h1>
-      <p class="lead rise" style="--i:2">Упрощаем линейку и конструктив, внедряем новые технологии в цехе, автоматизируем расчёты и наводим порядок в КД — чтобы продажи быстрее считали и запускали заказы, снабжение закупало без путаницы, а цех выпускал без переделок</p>
-      <ul class="tags rise" style="--i:3"><li>Оптимизация линейки</li><li>Живой R&amp;D и цех</li><li>Логистика и КП</li><li>Снабжение и перечень</li><li>ИИ + скрипты</li><li>Порядок в КД и 1С</li></ul>
-      <div class="hero-cta rise" style="--i:4">
+      <span class="pill rise" style="--i:0">Технический отдел TROYA, декабрь 2026</span>
+      <h1 class="rise" style="--i:1">Отвечаем <br><span class="mark">за изделие</span> <br><span class="mark">целиком</span></h1>
+      <p class="lead rise" style="--i:2">От заявки и расчёта до цеха и сборки. Что сделали за полгода, что проверяем и что будет дальше.</p>
+      <div class="hero-cta rise" style="--i:3">
         <a class="btn btn-light" href="#numbers">Начать <svg class="i"><use href="#i-arrow"/></svg></a>
         <span class="hint">или стрелки ← → на клавиатуре</span>
       </div>
     </div>
     <div class="hero-stage">
-      <figure class="vcard big rise" style="--i:2">
-        <video src="media/kcell_double_360.mp4" poster="media/kcell_double_poster.webp" muted loop playsinline preload="metadata" aria-label="Стол Kcell двойной с перегородкой, поворот 360°"></video>
-        <span class="badge360">360° · 3D-модель</span>
-        <figcaption><span>Столы Kcell с перегородкой</span></figcaption>
-      </figure>
-      <figure class="vcard rise" style="--i:3">
-        <video src="media/banquette_360.mp4" poster="media/banquette_poster.webp" muted loop playsinline preload="metadata" aria-label="Банкетка со спинкой, поворот 360°"></video>
-        <figcaption><span>Банкетка со спинкой</span></figcaption>
-      </figure>
-      <figure class="vcard rise" style="--i:4">
-        <video src="media/nm0013_360.mp4" poster="media/nm0013_poster.webp" muted loop playsinline preload="metadata" aria-label="Стол ученический NOMAD на заклёпках, поворот 360°"></video>
-        <figcaption><span>Стол NOMAD на заклёпках</span></figcaption>
-      </figure>
+      <figure class="vcard big rise" style="--i:2"><video src="media/nm0013y_360.mp4" poster="media/nm0013y_poster.webp" muted loop playsinline preload="metadata" aria-label="Стол NOMAD на заклёпках, поворот 360°"></video><figcaption><span>Стол NOMAD на заклёпках</span></figcaption></figure>
+      <figure class="vcard rise" style="--i:3"><video src="media/st0010_360.mp4" poster="media/st0010_poster.webp" muted loop playsinline preload="metadata" aria-label="Стул NOMAD на заклёпках, поворот 360°"></video><figcaption><span>Стул NOMAD на заклёпках</span></figcaption></figure>
+      <figure class="vcard rise" style="--i:4"><video src="media/bed_kr0001_360.mp4" poster="media/bed_kr0001_poster.webp" muted loop playsinline preload="metadata" aria-label="Кровать одноместная, поворот 360°"></video><figcaption><span>Кровать</span></figcaption></figure>
     </div>
   </div>
 </section>
 
-<!-- 02 ТОЧКА А -->
-<section class="page" id="numbers" data-title="Точка А">
+<!-- 02 -->
+<section class="page" id="numbers" data-title="Где мы сейчас">
   <div class="wrap">
-    <header class="head rise">
-      <span class="kicker">02 · Точка А · Масштаб и фундамент KPI</span>
-      <h2>Две из трёх СЗ проходят через конструкторов — от расчёта до выдачи в цех</h2>
-      <p class="lead">Поток заявок за 5 месяцев, стартовая медиана КД и фундамент для оценки KPI</p>
-    </header>
+    <header class="head rise"><h2>Две из трёх заявок проходят через конструкторов</h2>
+      <p class="lead">Поэтому скорость отдела — это скорость ваших заказов</p></header>
     <div class="stats">
-      <div class="stat card rise" style="--i:1"><span class="big-num" data-count="917">917</span><span>служебных записок за 5 месяцев — 8–9 в рабочий день</span></div>
-      <div class="stat card rise" style="--i:2"><span class="big-num">64 %</span><span>СЗ — с участием конструкторов: 591 из 917</span></div>
-      <div class="stat card rise" style="--i:3"><span class="big-num">63 %</span><span>СЗ с участием КТО содержат нестандарт (~372 из 591, по оценке)</span></div>
+      <div class="stat card"><span class="big-num" data-count="917">917</span><span>заявок за пять месяцев, с июня по ноябрь</span></div>
+      <div class="stat card"><span class="big-num">64 %</span><span>из них — с участием конструкторов</span></div>
+      <div class="stat card"><span class="big-num">6 дней</span><span>обычный срок от заявки до чертежей</span></div>
     </div>
-    <div class="fact-strip rise" style="--i:4">
-      <span class="fact-pill">Лист согласования — медиана <b>1 день</b></span>
-      <span class="fact-pill">Рекламации — медиана <b>1,5 дня</b></span>
+    <div class="why">
+      <div class="card"><h3>Готовое искали заново</h3><p>Чертежи лежали у каждого свои. Собираем одну базу для всех.</p></div>
+      <div class="card"><h3>Винт не подходил к отверстию</h3><p>Крепёж в чертежах был разный. Теперь он из общей библиотеки.</p></div>
+      <div class="card"><h3>Металл и корпус сходились в цехе</h3><p>Стык держался на опыте сборщиков. Проверяем его на общей 3D-модели.</p></div>
     </div>
-    <div class="card kdm rise" style="--i:5">
-      <span class="lbl">KPI, метрики и учёт СЗ — заложили фундамент</span>
-      <div class="kdm-base">
-        <div class="kb-was"><span class="kt">Раньше</span>KPI, метрики и анализ по СЗ отсутствовали совсем — не было даже фундамента</div>
-        <div class="kb-now"><span class="kt">Уже работает</span>Фундамент есть: агентский учёт СЗ из Bitrix24 ведёт базу по содержанию, исполнителям и срокам готовности — теперь можно оценивать KPI и рост</div>
-      </div>
-      <div class="kdm-row">
-        <div class="kdm-now">
-          <span class="big-num">6<small>дней</small></span>
-          <p>Данные на старте — медиана от СЗ до выдачи КД (по отметкам готовности конструкторов в задаче)</p>
-          <p class="kdm-fact">Сегодня конструктор нужен для запуска каждого изделия — в том числе стандартного</p>
-        </div>
-        <svg class="i kdm-arr" aria-hidden="true"><use href="#i-arrow"/></svg>
-        <div class="kdm-goal">
-          <span class="t"><svg class="i" aria-hidden="true"><use href="#i-target"/></svg>Цель — сократить потери по стандартным изделиям</span>
-          <p class="kdm-sub">Анализ СЗ, подготовка и сопровождение производства</p>
-          <ul>
-            <li><b>Металл</b><span>без участия конструктора — в производство в тот же день</span></li>
-            <li><b>Корпус</b><span>только оптимальный раскрой на заказ (≤ 1 дня, включая покупные и ведомости)</span></li>
-            <li><b>Эффект</b><span>единый срок без потери качества КД — конструкторы свободны для нестандарта и R&amp;D</span></li>
-          </ul>
-        </div>
-      </div>
-      <p class="kdm-how"><svg class="i" aria-hidden="true"><use href="#i-gauge"/></svg>Ускорят единая библиотека и автовыдача КД по стандарту; по корпусу — пилот «конструктор-технолог → станок». Рост меряем от этой стартовой медианы</p>
-    </div>
+    <div class="goal"><span>Цель для стандартных изделий:</span><span>металл — в цех <b>в день заявки</b></span><span>корпус — <b>не больше одного дня</b></span></div>
   </div>
 </section>
 
-<!-- 03 УЗКИЕ МЕСТА -->
-<section class="page" id="debt" data-title="Узкие места">
+<!-- 03 -->
+<section class="page" id="products" data-title="Новые изделия">
   <div class="wrap">
-    <header class="head rise">
-      <span class="kicker">03 · Узкие места · Что тормозит компанию</span>
-      <h2>Четыре проблемы, которые стоят денег продажам, снабжению и цеху</h2>
-      <p class="lead">За 10+ лет накопился не только разрыв в данных — разрослась номенклатура, усложнился конструктив, а стык металла и корпуса держался на памяти сборщиков</p>
-    </header>
-    <ol class="cascade c5">
-      <li style="--i:0;--h:0"><span class="ic"><svg><use href="#i-layers"/></svg></span>Раздутая линейка и тяжёлый конструктив</li>
-      <li style="--i:1;--h:.25"><span class="ic"><svg><use href="#i-db"/></svg></span>Разрозненные данные (1С ↔ КД)</li>
-      <li style="--i:2;--h:.5"><span class="ic"><svg><use href="#i-route"/></svg></span>Нет сквозного цикла и стыка цехов</li>
-      <li style="--i:3;--h:.75"><span class="ic"><svg><use href="#i-users"/></svg></span>Подгонка и сборка по памяти</li>
-      <li style="--i:4;--h:1"><span class="ic"><svg><use href="#i-alert"/></svg></span>Дорогая логистика, сроки и рекламации</li>
-    </ol>
-    <div class="debt-grid">
-      <article class="card root-card rise" style="--i:5">
-        <span class="ic"><svg><use href="#i-layers"/></svg></span>
-        <div>
-          <span class="lbl">Проблема 1 · Продукт и логистика</span>
-          <h3>Раздутая номенклатура и лишний конструктив</h3>
-          <p>Лишние серии в ассортименте, громоздкие неразборные узлы и лишние элементы вроде врезных слотов бьют по загрузке машин, себестоимости и сборке. <b>Приняли решение сокращать лишнее и упрощать конструктив</b> (пример — Smarty и слоты на экране 07)</p>
-        </div>
+    <header class="head rise"><h2>Новые изделия: от модели до образца</h2>
+      <p class="lead">Собираем образец и нагружаем его в цехе до запуска серии</p></header>
+    <div class="g4">
+      <article class="card it">
+        <figure class="vcard"><video src="media/nm0013y_360.mp4" poster="media/nm0013y_poster.webp" muted loop playsinline preload="metadata" aria-label="Стол NOMAD на заклёпках, поворот 360°"></video>
+          <button class="zoom" type="button" data-view="media/nm0013y_360.mp4" data-cap="Стол NOMAD на заклёпках" aria-label="Стол NOMAD на заклёпках: открыть крупно"><svg class="i"><use href="#i-full"/></svg></button></figure>
+        <div class="tx"><h3>Стол NOMAD на заклёпках</h3><p>Образец собран, идут испытания</p><div class="btns"><button class="sbtn" type="button" data-gallery="nomad">Фото</button><button class="sbtn vid" type="button" data-view="media/live/test_nomad_stiffness.mp4" data-sound="1" data-cap="Стол NOMAD на заклёпках: тест жёсткости и нагрузки в цехе">Тест, 18 с</button></div></div>
       </article>
-      <article class="card root-card rise" style="--i:6">
-        <span class="ic"><svg><use href="#i-db"/></svg></span>
-        <div>
-          <span class="lbl">Проблема 2 · Данные и цикл КД</span>
-          <h3>Разрыв 1С ↔ КД и нет сквозной проверки</h3>
-          <p>Дубли кодов и единиц измерения в 1С, отсутствие сквозных артикулов ГП и единого контроля версий КД создают двойную работу снабжению, складу и цеху. <b>Вместе со снабжением и ИТ пробуем закрыть этот разрыв</b></p>
-        </div>
+      <article class="card it">
+        <figure class="vcard"><video src="media/st0010_360.mp4" poster="media/st0010_poster.webp" muted loop playsinline preload="metadata" aria-label="Стул NOMAD на заклёпках, поворот 360°"></video><span class="new">Новое</span>
+          <button class="zoom" type="button" data-view="media/st0010_360.mp4" data-cap="Стул NOMAD на заклёпках" aria-label="Стул NOMAD на заклёпках: открыть крупно"><svg class="i"><use href="#i-full"/></svg></button></figure>
+        <div class="tx"><h3>Стул NOMAD на заклёпках</h3><p>Образец собран, пара к столу</p></div>
       </article>
-      <article class="card case rise" style="--i:7">
-        <span class="tag"><svg class="i"><use href="#i-alert"/></svg>Случай · схемы отверстий · СЗ 794-М</span>
-        <span class="big2">2 из 10</span>
-        <div class="people" aria-label="2 из 10 конструкторов">
-          <svg class="lit" style="--i:0"><use href="#i-person"/></svg><svg class="lit" style="--i:1"><use href="#i-person"/></svg><svg style="--i:2"><use href="#i-person"/></svg><svg style="--i:3"><use href="#i-person"/></svg><svg style="--i:4"><use href="#i-person"/></svg><svg style="--i:5"><use href="#i-person"/></svg><svg style="--i:6"><use href="#i-person"/></svg><svg style="--i:7"><use href="#i-person"/></svg><svg style="--i:8"><use href="#i-person"/></svg><svg style="--i:9"><use href="#i-person"/></svg>
-        </div>
-        <p>конструкторов знали, где лежат схемы отверстий. Чертежи для цеха потеряны — собирали по памяти</p>
+      <article class="card it">
+        <figure class="vcard"><video src="media/bed_kr0001_360.mp4" poster="media/bed_kr0001_poster.webp" muted loop playsinline preload="metadata" aria-label="Кровать одноместная, поворот 360°"></video>
+          <button class="zoom" type="button" data-view="media/bed_kr0001_360.mp4" data-cap="Кровать одноместная" aria-label="Кровать одноместная: открыть крупно"><svg class="i"><use href="#i-full"/></svg></button></figure>
+        <div class="tx"><h3>Кровать одноместная</h3><p>Разборная, для общежитий и реабилитационных центров</p><div class="btns"><button class="sbtn" type="button" data-gallery="bed">Узлы и сборка</button></div></div>
       </article>
-      <article class="card case rise" style="--i:8">
-        <span class="tag"><svg class="i"><use href="#i-alert"/></svg>Случай · разные версии стеллажей · СЗ 182/1 Аст</span>
-        <div class="depth">
-          <div class="row" style="--i:0"><span>Версия КД 1</span><i style="--w:.956"></i><b>430 мм</b></div>
-          <div class="row" style="--i:1"><span>Версия КД 2</span><i style="--w:1"></i><b>450 мм</b></div>
-          <span class="delta">Разница 20 мм → рекламация</span>
-        </div>
+      <article class="card it">
+        <figure class="vcard"><video src="media/kcell_double_360.mp4" poster="media/kcell_double_poster.webp" muted loop playsinline preload="metadata" aria-label="Столы Kcell, поворот 360°"></video>
+          <button class="zoom" type="button" data-view="media/kcell_double_360.mp4" data-cap="Столы Kcell" aria-label="Столы Kcell: открыть крупно"><svg class="i"><use href="#i-full"/></svg></button></figure>
+        <div class="tx"><h3>Столы Kcell</h3><p>С перегородкой, под запрос клиента</p><div class="btns"><button class="sbtn" type="button" data-gallery="kcell">Фото</button><button class="sbtn vid" type="button" data-view="media/live/test_kcell_load.mp4" data-sound="1" data-cap="Стол Kcell: испытание под живой нагрузкой">Тест, 19 с</button></div></div>
+      </article>
+      <article class="card it">
+        <figure class="vcard"><video src="media/banquette_360.mp4" poster="media/banquette_poster.webp" muted loop playsinline preload="metadata" aria-label="Банкетка со спинкой, поворот 360°"></video>
+          <button class="zoom" type="button" data-view="media/banquette_360.mp4" data-cap="Банкетка со спинкой" aria-label="Банкетка со спинкой: открыть крупно"><svg class="i"><use href="#i-full"/></svg></button></figure>
+        <div class="tx"><h3>Банкетка со спинкой</h3><p>Боковина из одной гнутой трубы вместо четырёх сваренных</p><div class="btns"><button class="sbtn" type="button" data-gallery="banquette">Фото</button></div></div>
+      </article>
+      <article class="card it">
+        <figure class="vcard"><video src="media/isku_table_360.mp4" poster="media/isku_table_poster.webp" muted loop playsinline preload="metadata" aria-label="Стол и стул по типу ISKU, поворот 360°"></video>
+          <button class="zoom" type="button" data-view="media/isku_table_360.mp4" data-cap="Стол и стул по типу ISKU" aria-label="Стол и стул по типу ISKU: открыть крупно"><svg class="i"><use href="#i-full"/></svg></button></figure>
+        <div class="tx"><h3>Стол и стул по типу ISKU</h3><p>На экспорт в Латвию, образцы готовы</p><div class="btns"><button class="sbtn" type="button" data-gallery="isku">Фото</button></div></div>
+      </article>
+      <article class="card it">
+        <figure class="vcard"><video src="media/arco_duo_360.mp4" poster="media/arco_duo_poster.webp" muted loop playsinline preload="metadata" aria-label="Парта ARco Duo, поворот 360°"></video>
+          <button class="zoom" type="button" data-view="media/arco_duo_360.mp4" data-cap="Парта ARco Duo" aria-label="Парта ARco Duo: открыть крупно"><svg class="i"><use href="#i-full"/></svg></button></figure>
+        <div class="tx"><h3>Парта ARco Duo</h3><p>Доступная двухместная парта, в работе</p></div>
+      </article>
+      <article class="card it">
+        <figure class="vcard"><img class="still" src="media/live/rnd_promo_poster.webp" alt="Кадр ролика об испытаниях в цехе">
+          <button class="zoom" type="button" data-view="media/live/rnd_promo.mp4" data-sound="1" data-cap="Испытания образцов в цехе" aria-label="Ролик об испытаниях: открыть"><svg class="i"><use href="#i-full"/></svg></button></figure>
+        <div class="tx"><h3>Испытания в цехе</h3><p>Как проверяем образцы, коротко</p><div class="btns"><button class="sbtn vid" type="button" data-view="media/live/rnd_promo.mp4" data-sound="1" data-cap="Испытания образцов в цехе">Смотреть, 38 с</button></div></div>
       </article>
     </div>
+    <div class="cutline"><b>Убираем лишнее:</b><span>вместо Smarty с бампером — Smarty Plus</span><span>врезной лоток для ручек — только если его требует ТЗ</span><button class="sbtn" type="button" data-gallery="smarty">Сравнить</button></div>
   </div>
 </section>
 
-<!-- 04 ПЯТЬ НАПРАВЛЕНИЙ РАБОТЫ КТО -->
-<section class="page dark" id="arch" data-title="Направления">
-  <div class="hero-bg" aria-hidden="true"><div class="grid-lines"></div></div>
+<!-- 04 -->
+<section class="page" id="nomad" data-title="NOMAD">
   <div class="wrap">
-    <header class="head rise">
-      <span class="kicker">04 · 5 месяцев перестройки · Большая картина</span>
-      <h2>Пять направлений работы КТО — от продукта и цеха до автоматизации</h2>
-      <p class="lead">Порядок в данных — лишь одна из пяти равноправных опор. Параллельно упрощаем линейку, тестируем технологии в цехе и ускоряем работу продаж и снабжения</p>
-    </header>
-    <div class="arch-grid">
-      <article class="acard prog rise" style="--i:1;background:rgba(245,165,36,.12);border-color:rgba(245,165,36,.5)">
-        <div class="acard-top"><span class="an">01 · ПРОДУКТ</span><span class="ab">курс 2026–27</span></div>
-        <h3>Упрощение линейки и брендинг</h3>
-        <p>Сокращаем лишнее: <b>Smarty с бампером → Smarty Plus</b>, отказ от лишних <b>слотов</b>, внедряем <b>брендинг TROYA</b> и заклёпки на <b>NOMAD</b>, выводим новинки</p>
-        <div class="atags"><span>Smarty Plus</span><span>Без слотов</span><span>Брендинг TROYA</span></div>
-      </article>
-      <article class="acard ok rise" style="--i:2">
-        <div class="acard-top"><span class="an">02 · R&amp;D И ЦЕХ</span><span class="ab">работает</span></div>
-        <h3>Опытные образцы и новые узлы</h3>
-        <p><b>Живые испытания</b> прочности до серии, <b>лазерная резка трубы под ручную гибку + лазерная сварка</b> (1 заготовка вместо 4–6 отрезков)</p>
-        <div class="atags"><span>Живые тесты</span><span>Лазерная гибка</span><span>Образцы</span></div>
-      </article>
-      <article class="acard ok rise" style="--i:3">
-        <div class="acard-top"><span class="an">03 · КОММЕРЦИЯ</span><span class="ab">в деле</span></div>
-        <h3>Инструменты для продаж и закупа</h3>
-        <p><b>~20 проверенных паспортов и 10–15 схем сборки</b> картинками, <b>оценка компоновки для логистики с помощью ИИ</b>, расчёт себестоимости (металл и окраска) и <b>единый формат документации</b> для снабжения</p>
-        <div class="atags"><span>Паспорта</span><span>Компоновка с ИИ</span><span>Документы закупа</span></div>
-      </article>
-      <article class="acard pilot rise" style="--i:4">
-        <div class="acard-top"><span class="an">04 · АВТОМАТИЗАЦИЯ</span><span class="ab">пилот</span></div>
-        <h3>ИИ + скрипты и станки ЧПУ</h3>
-        <p>Собственные инструменты и скрипты для <b>металла и корпуса</b>, пилот <b>«Базис — станок»</b> с этикетками и опыты управления CAD через ИИ (MCP)</p>
-        <div class="atags"><span>ИИ + скрипты</span><span>Металл и корпус</span><span>Базис — станок</span></div>
-      </article>
-      <article class="acard prog rise" style="--i:5">
-        <div class="acard-top"><span class="an">05 · ПОРЯДОК</span><span class="ab">в работе</span></div>
-        <h3>Учёт СЗ, архив КД и задел 1С</h3>
-        <p>Учёт <b>917 СЗ</b> и фундамент KPI, <b>Ограничительный перечень</b>, единый архив (<b>TROYA_PDM</b> + <b>Базис</b>), Навигатор и справочник соответствий 1С</p>
-        <div class="atags"><span>KPI и СЗ</span><span>PDM / Базис</span><span>Задел 1С</span></div>
-      </article>
-    </div>
-    <div class="arch-foot">
-      <div class="arch-ai rise" style="--i:6">
-        <svg class="i" aria-hidden="true"><use href="#i-spark"/></svg>
-        <span><b>Принцип ИИ + скриптовой автоматизации:</b> ведётся разработка инструментов и скриптов для металла и корпусной мебели — конструктор ставит задачу, рутину выполняют ИИ и скрипты, человек контролирует, доводит до идеала в ручном режиме и утверждает</span>
-      </div>
-      <div class="arch-nums rise" style="--i:7">
-        <div><b>5 опор</b><span>продукт, цех, коммерция, ИИ, порядок</span></div>
-        <div><b>− лишнее</b><span>сокращаем номенклатуру и упрощаем узлы</span></div>
-        <div><b>Сквозно</b><span>от заявки и закупа до станка и клиента</span></div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- 05 ТЕХНОЛОГИИ И ПРОЦЕССЫ КТО (3 вкладки: Станки и автоматизация / Металл + корпус / Порядок в данных) -->
-<section class="page" id="system" data-title="Технологии">
-  <div class="wrap">
-    <header class="head rise">
-      <span class="kicker">05 · Инженерная кухня (вглубь по запросу)</span>
-      <h2>Как ускоряем разработку и цех: автоматизация, стык и порядок в данных</h2>
-      <p class="lead">Три инженерных направления в деталях — от пилота «Базис — станок» и стыка цехов до единой библиотеки и задела под 1С</p>
-    </header>
-    <div class="seg-wrap rise" style="--i:1">
-      <div class="seg" role="tablist" aria-label="Направления технологий КТО">
-        <button type="button" role="tab" id="t-pilot" aria-controls="p-pilot" aria-selected="true"><svg class="i"><use href="#i-cnc"/></svg>Автоматизация и станки</button>
-        <button type="button" role="tab" id="t-combo" aria-controls="p-combo" aria-selected="false"><svg class="i"><use href="#i-swap"/></svg>Металл + корпус</button>
-        <button type="button" role="tab" id="t-pdm" aria-controls="p-pdm" aria-selected="false"><svg class="i"><use href="#i-db"/></svg>Архив, библиотека и 1С</button>
-      </div>
-      <span class="seg-hint">3 вкладки внутри экрана</span>
-    </div>
-
-    <!-- вкладка 1: Автоматизация и станки -->
-    <div class="subpanel is-on" id="p-pilot" role="tabpanel" aria-labelledby="t-pilot">
-      <div class="dark-panel">
-        <p class="subhead">Пилот «Базис — станок» по корпусной мебели плюс разработка ИИ-инструментов и скриптов для металла и корпуса — сокращаем ручной ввод и ускоряем выпуск деталей в цех</p>
-        <ol class="pipe p5 rise" style="--i:1">
-          <li style="--i:0"><span class="dot"><svg><use href="#i-ruler"/></svg></span><b>Чертежи</b></li>
-          <li class="ok" style="--i:1"><span class="dot"><svg><use href="#i-grid"/></svg></span><b>Раскрой</b></li>
-          <li class="ok" style="--i:2"><span class="dot"><svg><use href="#i-saw"/></svg></span><b>Распил</b></li>
-          <li class="ok" style="--i:3"><span class="dot"><svg><use href="#i-tag"/></svg></span><b>Этикетка</b></li>
-          <li style="--i:4"><span class="dot"><svg><use href="#i-assemble"/></svg></span><b>Сборка</b></li>
-          <span class="token" aria-hidden="true"></span>
-        </ol>
-        <div class="legend rise" style="--i:2"><span><i></i>запущено в пилоте</span><span><i class="t"></i>деталь идёт по цепочке</span></div>
-        <div class="pilot-grid">
-          <div class="card rise" style="--i:3">
-            <span class="lbl">Что проверили в пилоте и разрабатываем</span>
-            <ul class="works">
-              <li><svg class="i"><use href="#i-checkc"/></svg>Программу отверстий готовит конструктор-технолог — станок запускает её по штрихкоду с этикетки</li>
-              <li><svg class="i"><use href="#i-checkc"/></svg>Раскрой — из модели, распил — на пильном центре, этикетки в порядке выхода деталей</li>
-              <li><svg class="i"><use href="#i-spark"/></svg>Собственные скрипты и ИИ-инструменты для металла (ESKD-AUTO, SWDraw, Draw, автовыгрузка ЧПУ/ЛЗК) и корпуса (Базис)</li>
-            </ul>
-          </div>
-          <div class="printer rise" style="--i:4" aria-label="Условный пример этикетки детали">
-            <div class="slot"></div>
-            <div class="paper">
-              <div class="label">
-                <div class="l1"><span>TROYA</span><span>деталь 07 / 24</span></div>
-                <div class="nm">Боковина левая</div>
-                <div>720 × 560 × 16 мм · кромка 2 × 0,4</div>
-                <svg class="bc" viewBox="0 0 100 30" preserveAspectRatio="none" aria-hidden="true"><g fill="#111"><rect x="0" width="2" height="30"/><rect x="3" width="1" height="30"/><rect x="5" width="1" height="30"/><rect x="8" width="3" height="30"/><rect x="12" width="1" height="30"/><rect x="14" width="2" height="30"/><rect x="18" width="1" height="30"/><rect x="21" width="2" height="30"/><rect x="24" width="1" height="30"/><rect x="26" width="3" height="30"/><rect x="31" width="1" height="30"/><rect x="33" width="1" height="30"/><rect x="36" width="2" height="30"/><rect x="40" width="1" height="30"/><rect x="43" width="3" height="30"/><rect x="47" width="1" height="30"/><rect x="49" width="2" height="30"/><rect x="53" width="1" height="30"/><rect x="55" width="1" height="30"/><rect x="58" width="3" height="30"/><rect x="62" width="2" height="30"/><rect x="66" width="1" height="30"/><rect x="68" width="2" height="30"/><rect x="72" width="1" height="30"/><rect x="75" width="3" height="30"/><rect x="79" width="1" height="30"/><rect x="82" width="2" height="30"/><rect x="86" width="1" height="30"/><rect x="88" width="1" height="30"/><rect x="91" width="3" height="30"/><rect x="95" width="1" height="30"/><rect x="98" width="2" height="30"/></g></svg>
-                <div class="run">штрихкод → станок запускает программу отверстий</div>
-              </div>
-            </div>
-            <span class="cap">условный пример этикетки</span>
-          </div>
-          <div class="side">
-            <div class="warn rise" style="--i:5"><svg class="i"><use href="#i-alert"/></svg><b>Пилот:</b><span>техническая возможность подтверждена, сложности решаем</span></div>
-            <div class="benef rise" style="--i:6">
-              <div><b>Продажам</b>быстрее чертежи в цех и запуск заказа</div>
-              <div><b>Производству</b>экономия времени без ручного ввода</div>
-            </div>
-            <p class="plan rise" style="--i:7"><b>Цель на 2027:</b> перевести часть серийных проектов на работу с этикетками</p>
-            <p class="plan rise" style="--i:8"><b>Меряем:</b> эффект увидим по стартовой медиане КД</p>
-          </div>
-        </div>
-      </div>
-    </div>
-
-    <!-- вкладка 2: Металл + корпус -->
-    <div class="subpanel" id="p-combo" role="tabpanel" aria-labelledby="t-combo" hidden>
-      <p class="subhead">Большая часть линейки — комбинированные изделия. Мало кто на рынке делает и металл, и корпус под одной крышей</p>
-      <div class="combo-grid">
-        <div class="combo-left">
-          <div class="schools-pair">
-            <article class="card side-k rise" style="--i:1">
-              <span class="ic"><svg><use href="#i-cabinet"/></svg></span>
-              <span class="lbl">Школа 1 · Корпус</span>
-              <h3>Конструкторы-корпусники</h3>
-              <ul class="mini">
-                <li><span class="nw">«Базис-Мебельщик»</span></li>
-                <li>ЛДСП, МДФ, кромка</li>
-                <li>Отверстия под крепёж</li>
-                <li>Фурнитура корпуса</li>
-              </ul>
-            </article>
-            <article class="card side-m rise" style="--i:2">
-              <span class="ic"><svg><use href="#i-flame"/></svg></span>
-              <span class="lbl">Школа 2 · Металл</span>
-              <h3>Конструкторы по металлу</h3>
-              <ul class="mini">
-                <li>SolidWorks</li>
-                <li>Труба, лист, сварка</li>
-                <li>Крепёж металла</li>
-                <li>Сборно-разборные соединения</li>
-              </ul>
-            </article>
-          </div>
-          <div class="joint-box rise" style="--i:3">
-            <span class="q" aria-hidden="true">⇄</span>
-            <div><b>Стык</b> — <small>точки крепления, крепёж, зазоры, собираемость</small></div>
-            <em>Сейчас стык держится на опыте сборщиков — переводим его на единое правило и общую 3D-сборку</em>
-          </div>
-          <div class="pair">
-            <figure class="vcard rise" style="--i:4"><img class="still" src="media/lab_shv.webp" alt="Шкаф вытяжной демонстрационный: камера со стеклом на стальных стойках, основание из ЛДСП, мойка и вентилятор — 3D-модель изделия" width="1200" height="900" loading="lazy" data-view="media/lab_shv.webp" data-cap="Шкаф вытяжной демонстрационный · камера на стойках из стальной трубы, основание из ЛДСП, мойка со смесителем, вытяжка с вентилятором, свет и розетки · 3D-модель изделия из каталога"><figcaption><span>Вытяжной шкаф · металл + ЛДСП</span></figcaption></figure>
-            <figure class="vcard rise" style="--i:5"><img class="still" src="media/lab_sd.webp" alt="Стол демонстрационный для химии: металлокаркас, тумбы из ЛДСП, мойка со смесителем и розетки — 3D-модель изделия" width="1200" height="900" loading="lazy" data-view="media/lab_sd.webp" data-cap="Стол демонстрационный для химии · металлокаркас, тумбы из ЛДСП, мойка со смесителем и розетки · 3D-модель изделия из каталога"><figcaption><span>Демо-стол · каркас + тумбы + мойка</span></figcaption></figure>
-          </div>
-          <div class="story-links rise" style="--i:6">
-            <button class="sbtn" type="button" data-gallery="lab"><svg class="i"><use href="#i-cam"/></svg>Живая тумба с мойкой в процессе сборки</button>
-          </div>
-        </div>
-        <div class="card rise" style="--i:3">
-          <div class="rules-head">
-            <span class="lbl">Целевая схема · пять правил</span>
-            <span class="st pilot">пилот · пытаемся реализовать</span>
-          </div>
-          <ol class="steps">
-            <li><span class="ic"><svg><use href="#i-person"/></svg></span><div><h3>Ведущий конструктор изделия</h3><p>Один на изделие, обычно конструктор по металлу: отвечает за собираемость</p></div></li>
-            <li><span class="ic"><svg><use href="#i-target"/></svg></span><div><h3>Схема стыков — до начала чертежей</h3><p>Точки крепления, отверстия, зазоры, крепёж. Обе стороны работают от неё</p></div></li>
-            <li><span class="ic"><svg><use href="#i-cubeplus"/></svg></span><div><h3>Одна 3D-сборка</h3><p>Металл и корпус в одной модели — пересечения видим до цеха</p></div></li>
-            <li><span class="ic"><svg><use href="#i-doc"/></svg></span><div><h3>Один список деталей</h3><p>Металл, корпус, крепёж и фурнитура — одним документом</p></div></li>
-            <li><span class="ic"><svg><use href="#i-assemble"/></svg></span><div><h3>Контрольная сборка</h3><p>Образец — до серии; выпуск одним комплектом</p></div></li>
-          </ol>
-        </div>
-      </div>
-      <div class="banner rise" style="--i:6"><svg class="i"><use href="#i-target"/></svg><p><b>Зачем это продажам:</b> цель — чтобы изделие собиралось с первого раза, без подгонки на объекте. Отрабатываем на новинках и «Москве 2.0»</p></div>
-    </div>
-
-    <!-- вкладка 3: Архив, библиотека и 1С -->
-    <div class="subpanel" id="p-pdm" role="tabpanel" aria-labelledby="t-pdm" hidden>
-      <p class="subhead">Порядок в конструкторских файлах и библиотеках: единые 3D-модели крепежа, фурнитуры и профилей, ограничительный перечень материалов и задел под связку с 1С</p>
-      <div class="pdm-grid">
-        <div class="pdm-left">
-          <div class="card rise" style="--i:1">
-            <div class="minis">
-              <span class="lbl">Уже перенесли в архив</span>
-              <div><b data-count="18">18</b><span>изделий NOMAD</span></div>
-              <div><b data-count="8">8</b><span>изделий Smarty</span></div>
-              <div><b data-count="178">178</b><span>файлов библиотеки</span></div>
-            </div>
-            <p class="foot">NOMAD — на ручной проверке до выдачи в цех; Smarty Plus актуализируем под обновлённую линейку</p>
-          </div>
-          <article class="card case mis rise" style="--i:2">
-            <span class="tag"><svg class="i"><use href="#i-alert"/></svg>Зачем единая библиотека · винт не входит в отверстие</span>
-            <svg class="pic" viewBox="0 0 128 112" role="img" aria-label="Винт толще отверстия в листе"><rect x="2" y="80" width="46" height="14" rx="2" fill="#C9D6F8" stroke="#0A1A6E" stroke-width="1.5"/><rect x="80" y="80" width="46" height="14" rx="2" fill="#C9D6F8" stroke="#0A1A6E" stroke-width="1.5"/><rect x="38" y="8" width="52" height="14" rx="4" fill="#fff" stroke="#0A1A6E" stroke-width="1.5"/><rect x="44" y="22" width="40" height="56" fill="#fff" stroke="#0A1A6E" stroke-width="1.5"/><path d="M44 32 84 27M44 40 84 35M44 48 84 43M44 56 84 51M44 64 84 59M44 72 84 67" stroke="#0A1A6E" stroke-width="1" fill="none"/><path d="M40 80h12M76 80h12" stroke="#D94848" stroke-width="3.5" stroke-linecap="round"/><path d="M48 102v-6M80 102v-6M48 99h32" stroke="#D94848" stroke-width="1.5" fill="none"/><circle cx="110" cy="20" r="11" fill="#D94848"/><path d="m105 15 10 10m0-10-10 10" stroke="#fff" stroke-width="2.4" stroke-linecap="round"/></svg>
-            <div class="txt">
-              <p>Раньше у каждого конструктора в чертежах были свои винты без общих артикулов</p>
-              <ul class="mis-leg"><li><i class="a"></i>Отверстие на лазере — по одному чертежу</li><li><i class="b"></i>Винт на комплектации — по другому</li></ul>
-            </div>
-          </article>
-          <div class="card rise" style="--i:3">
-            <div class="ai-head" style="margin-bottom:6px">
-              <span class="lbl">Задел для будущей связки КД ↔ 1С</span>
-              <span class="st pilot">MVP · пилот</span>
-            </div>
-            <ol class="libflow">
-              <li class="has" style="--i:0"><span class="ic"><svg><use href="#i-screw"/></svg></span>3D&#8209;модель</li>
-              <li class="has" style="--i:1"><span class="ic"><svg><use href="#i-doc"/></svg></span>Ведомости и ЛЗК</li>
-              <li style="--i:2"><span class="ic"><svg><use href="#i-tag"/></svg></span>Справочник 1С</li>
-              <li style="--i:3"><span class="ic"><svg><use href="#i-calc"/></svg></span>Живые цены</li>
-              <li style="--i:4"><span class="ic"><svg><use href="#i-assemble"/></svg></span>Комплек&shy;тация</li>
-            </ol>
-            <div class="srow" aria-label="Условный пример строки спецификации">
-              <div><small>Наименование</small><b>Винт</b></div>
-              <div><small>Стандарт</small><b>DIN 7985</b></div>
-              <div><small>Типоразмер</small><b>M6×20</b></div>
-              <div class="c1"><small>Связка с 1С</small><b>N кодов → 1 ID</b></div>
-            </div>
-            <p class="foot">Задел в MVP Навигатора: соответствия «много кодов 1С → 1 материал» и подтяжка закупочных цен для расчёта себестоимости</p>
-          </div>
-        </div>
-        <div class="pdm-side">
-          <span class="lbl rise" style="--i:1">Как это работает сейчас</span>
-          <ul class="gives">
-            <li class="rise" style="--i:2"><span class="ic"><svg><use href="#i-db"/></svg></span><div><b>Одна версия у всех</b><small>Металл и корпус в едином хранилище, правки — только новой версией</small></div><span class="st pilot">пилот</span></li>
-            <li class="rise" style="--i:3"><span class="ic"><svg><use href="#i-checkc"/></svg></span><div><b>Проверка вторым конструктором</b><small>На пилотных заказах чертежи проверяют до выдачи в цех</small></div><span class="st pilot">пилот</span></li>
-            <li class="rise" style="--i:4"><span class="ic"><svg><use href="#i-layers"/></svg></span><div><b>Библиотека и ограничительный перечень</b><small>Крепёж, покупные, фурнитура, профили и металл — одни 3D-модели и перечень на весь отдел</small></div><span class="st prog">в работе</span></li>
-            <li class="rise" style="--i:5"><span class="ic"><svg><use href="#i-search"/></svg></span><div><b>Деталь по рекламации по шифру</b><small>Приедет с нужными отверстиями и встанет на место без подгонки</small></div><span class="st prog">в работе</span></li>
-            <li class="rise" style="--i:6"><span class="ic"><svg><use href="#i-link"/></svg></span><div><b>Автовыдача КД по стандарту и 1С</b><small>Готовый комплект в цех по стандарту и коды 1С прямо из 3D-модели</small></div><span class="st plan">план</span></li>
-          </ul>
-          <div class="keep rise" style="--i:7">
-            <span class="ic"><svg><use href="#i-users"/></svg></span>
-            <div><b>Готовое не изобретаем заново</b><small>Люди приходят и уходят — чертежи, библиотека и опыт остаются в компании. Права доступа — по ролям</small>
-              <div class="specs"><span class="chip">SolidWorks + Базис</span><span class="chip">История версий</span><span class="chip">Права по ролям</span></div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- 06 ДЛЯ ПРОДАЖ И СНАБЖЕНИЯ: ЛОГИСТИКА, СКОРОСТЬ КП, НОРМЫ И ПАСПОРТА -->
-<section class="page" id="ai-docs" data-title="Продажи и закуп">
-  <div class="wrap">
-    <header class="head rise">
-      <span class="kicker">06 · Польза для продаж и снабжения</span>
-      <h2>Практическая польза для продаж и снабжения</h2>
-      <p class="lead">Новые паспорта и схемы сборки уже работают для покупателя и тендеров; оценку компоновки для логистики с помощью ИИ, ускорение расчёта КП и единый формат документации для снабжения отрабатываем в пилотах</p>
-    </header>
-    <div class="ai-top rise" style="--i:1">
-      <div class="ai-head">
-        <span class="lbl">Пилоты для коммерции и закупа: компоновка для логистики, себестоимость и единый формат для снабжения</span>
-      </div>
-      <div class="ai-stats s3">
-        <div class="stat card">
-          <div class="stat-top"><h3>Оценка компоновки для логистики с помощью ИИ</h3><span class="st pilot">пилот</span></div>
-          <p>С помощью ИИ оперативно оцениваем варианты компоновки и укладки изделий в транспорт и на паллеты — ещё до запуска заказа</p>
-          <div class="ai-ex">Примеры: скамья FLS — <b>731</b> комплект на фуру вместо 440; табурет — <b>252</b> шт. на паллету (проверено в 3D)</div>
-        </div>
-        <div class="stat card">
-          <div class="stat-top"><h3>Расчёт себестоимости для КП</h3><span class="st pilot">пилот · металл и окраска</span></div>
-          <p>Разработан и совершенствуется механизм расчёта себестоимости изделий — ускоряем подготовку КП с ИИ-агентами и точными ведомостями расхода</p>
-          <div class="ai-ex">Ориентир по скорости расчёта: <b>дни вместо недель</b> (пока пилот по металлу и окраске)</div>
-        </div>
-        <div class="stat card">
-          <div class="stat-top"><h3>Единый формат для снабжения</h3><span class="st pilot">на отладке и согласовании</span></div>
-          <p>Внедряем ограничительный перечень, единый формат ведомостей на закуп и 1D-раскрой хлыстов 6 м — убираем разносортицу профилей, путаницу и срочные дозакупки</p>
-          <div class="ai-ex">Меньше уникальных позиций в закупе — <b>крупнее партии и лучше условия у поставщиков</b></div>
-        </div>
-      </div>
-    </div>
-    <div class="card kp-band rise" style="--i:2">
+    <header class="head rise"><h2>NOMAD на заклёпках: лазер занят почти вдвое меньше</h2>
+      <p class="lead">Вместо сварных пластин внутри стойки — резьбовые заклёпки с одной стороны</p></header>
+    <div class="nm">
       <div>
-        <div class="ai-head" style="margin-bottom:8px">
-          <span class="lbl">Паспорт и схема сборки для покупателя</span>
-          <span class="st ok">работает</span>
+        <div class="ba" id="ba" style="--x:50%">
+          <img src="media/nm_in_0013.webp" alt="Стало: заклёпки в стойке, вид изнутри">
+          <div class="ba-was"><img src="media/nm_in_0001.webp" alt="Было: сварные пластины внутри стойки, вид изнутри"></div>
+          <span class="ba-tag l was">Было: пластины</span><span class="ba-tag r now">Стало: заклёпки</span>
+          <input class="ba-range" id="baRange" type="range" min="0" max="100" value="50" aria-label="Сравнение: слева было, справа стало">
+          <span class="ba-line" aria-hidden="true"></span><span class="ba-knob" aria-hidden="true"><svg class="i"><use href="#i-swap"/></svg></span>
         </div>
-        <ul class="bul">
-          <li><svg class="i"><use href="#i-checkc"/></svg><span><b>Разработан новый стандарт схем сборки и паспортов</b> — часть изделий уже имеет проверенные инструкции в новом виде (<b>около 20</b> паспортов и <b>10–15</b> схем)</span></li>
-          <li><svg class="i"><use href="#i-assemble"/></svg><span>Схема сборки картинками — чтобы у покупателя и сборщиков на объекте было меньше вопросов</span></li>
-          <li><svg class="i"><use href="#i-doc"/></svg><span>Постепенно переводим на единый стандарт действующие серии и новинки — для экспорта, КП и тендеров</span></li>
-        </ul>
+        <p class="foot">Двигайте ползунок. Пластины и заклёпки выделены цветом.</p>
       </div>
-      <div class="docs">
-        <button class="ps b" type="button" data-view="media/nmv_pass_p11.webp" data-cap="Стол NOMAD V одноместный · паспорт и руководство по эксплуатации, страница 11 — сборка"><img src="media/nmv_pass_p11.webp" alt="Паспорт стола NOMAD V, страница 11: рисунки сборки" width="637" height="900" loading="lazy"></button>
-        <button class="ps a" type="button" data-view="media/nmv_pass_p01.webp" data-cap="Стол NOMAD V одноместный · паспорт и руководство по эксплуатации, обложка"><img src="media/nmv_pass_p01.webp" alt="Паспорт и руководство по эксплуатации стола NOMAD V одноместного, обложка" width="637" height="900" loading="lazy"></button>
-        <button class="sc b" type="button" data-view="media/nmv_sch_p01.webp" data-cap="Стол NOMAD V одноместный · схема сборки, обложка"><img src="media/nmv_sch_p01.webp" alt="Схема сборки стола NOMAD V, обложка с инструментами" width="1500" height="1061" loading="lazy"></button>
-        <button class="sc a" type="button" data-view="media/nmv_sch_p12.webp" data-cap="Стол NOMAD V одноместный · схема сборки, шаг 9: какой шуруп брать, а какой нет"><img src="media/nmv_sch_p12.webp" alt="Схема сборки стола NOMAD V, шаг 9: царга, шурупы и подсказка, какой шуруп не подходит" width="1500" height="1061" loading="lazy"></button>
-        <span class="dt l">Паспорт и РЭ</span><span class="dt r">Схема сборки</span>
+      <div>
+        <div class="card">
+          <table class="cmp">
+            <thead><tr><th>На один стол, только изменённые детали</th><th>Пластины</th><th>Заклёпки</th></tr></thead>
+            <tbody>
+              <tr><td>Труборез<small>теперь за то же время режет ещё цифры ростовых групп и знак</small></td><td class="a">119 с</td><td class="b">119 с</td></tr>
+              <tr><td>Листовой лазер<small>четырёх пластин больше нет</small></td><td class="a">260 с</td><td class="b">78 с</td></tr>
+              <tr class="sum"><td>Всего на лазерах</td><td class="a">380 с</td><td class="b">197 с</td></tr>
+            </tbody>
+          </table>
+          <p class="foot">Расчёт по файлам станков при одинаковых настройках, не замер в цехе. Сварка пластин и установка заклёпок не учтены.</p>
+        </div>
+        <div class="card logo2">
+          <img src="media/nm0013y_sign.webp" alt="Маленький знак TROYA на одной стойке стола" data-gallery="sign">
+          <div class="tx"><h3>Знак вместо надписи</h3><p>Маленький логотип на одной стойке. Надпись TROYA на обеих стойках добавляла около 39 с резки на стол, знак — около 5 с.</p><button class="sbtn" type="button" data-gallery="sign">Как выглядит на столе</button></div>
+        </div>
       </div>
     </div>
+    <div class="cutline"><b>Что дальше:</b><span>по первым испытаниям в цехе заклёпки не уступают пластинам по жёсткости</span><span>после Нового года планируем перевести на них одну линейку NOMAD</span></div>
   </div>
 </section>
 
-<!-- 07 ПРОДУКТ: ОПТИМИЗАЦИЯ ЛИНЕЙКИ + НОВЫЕ ИЗДЕЛИЯ -->
-<section class="page" id="products" data-title="Продукт">
+<!-- 05 -->
+<section class="page" id="base" data-title="База изделий">
   <div class="wrap">
-    <header class="head rise">
-      <span class="kicker">07 · Продукт · Оптимизация линейки и новинки</span>
-      <h2>Продукт: убираем лишнее, упрощаем конструктив и выводим новинки</h2>
-      <p class="lead">Принято решение сокращать номенклатуру и уходить от нетехнологичных узлов — параллельно выводим обновлённые и новые изделия</p>
-    </header>
-    <div class="seg-wrap rise" style="--i:1">
-      <div class="seg" role="tablist" aria-label="Разделы экрана Продукт">
-        <button type="button" role="tab" id="t-opt" aria-controls="p-opt" aria-selected="true"><svg class="i"><use href="#i-layers"/></svg>Сокращение линейки и конструктив</button>
-        <button type="button" role="tab" id="t-new" aria-controls="p-new" aria-selected="false"><svg class="i"><use href="#i-cubeplus"/></svg>Новые и обновлённые изделия (7)</button>
+    <header class="head rise"><h2>Единая база: изделия внесены, теперь проверяем</h2>
+      <p class="lead">Цель — полный комплект на каждое изделие, от модели до паспорта</p></header>
+    <div class="base">
+      <div class="card">
+        <h3>Что уже внесено, изделий</h3>
+        <ul class="bars"><li><span>Карточка изделия</span><i style="--w:100.0"></i><b>251</b></li><li><span>3D-модель</span><i style="--w:64.1"></i><b>161</b></li><li><span>Сборочный чертёж</span><i style="--w:58.6"></i><b>147</b></li><li><span>Паспорт</span><i style="--w:56.2"></i><b>141</b></li><li><span>Схема сборки</span><i style="--w:50.6"></i><b>127</b></li><li><span>Расчёт себестоимости</span><i style="--w:50.6"></i><b>127</b></li><li><span>Файлы для трубореза</span><i style="--w:43.8"></i><b>110</b></li></ul>
+        <p class="foot">На 22 декабря 2026. Внесено — ещё не значит проверено.</p>
       </div>
-      <span class="seg-hint">2 вкладки внутри экрана</span>
-    </div>
-
-    <!-- вкладка 1: Оптимизация линейки и конструктива -->
-    <div class="subpanel is-on" id="p-opt" role="tabpanel" aria-labelledby="t-opt">
-      <p class="subhead">Наглядный пример на 2-местной парте РГ 5–7: от какого конструктива уходим и почему оставляем более технологичную и удобную в логистике линейку</p>
-      <div class="opt-compare">
-        <article class="card opt-side drop rise" style="--i:1">
-          <div class="opt-head">
-            <div>
-              <h3>Smarty с бампером</h3>
-              <small>SD2X5-7R · 2-местная парта РГ 5–7</small>
-            </div>
-            <span class="st no">убираем из линейки</span>
-          </div>
-          <button class="opt-pic" type="button" data-gallery="smarty" data-idx="0" aria-label="Открыть крупно Smarty с бампером">
-            <img src="media/live/smarty_bumper_sd2.webp" alt="Стол ученический Smarty SD2X5-7R с громоздким гнутым трубным поясом-бампером" width="1200" height="900" loading="lazy">
-            <span class="opt-cap">Громоздкий неразборный бампер</span>
-          </button>
-          <ul class="opt-pts">
-            <li><svg class="i"><use href="#i-alert"/></svg><span><b>Неудобная логистика и доставка:</b> объёмная гнутая рама-бампер «возит воздух», не ложится плоско в упаковку и повреждается при перевозке</span></li>
-            <li><svg class="i"><use href="#i-alert"/></svg><span><b>Нефункциональный конструктив:</b> громоздкий, лишние гибы и сварка, сложнее покраска — при этом нет закрытого переднего экрана (просвечивают сетки)</span></li>
-            <li><svg class="i"><use href="#i-alert"/></svg><span><b>Решение:</b> выводим серию с бампером из ассортимента, убираем лишнюю серию и проблемную доставку</span></li>
-          </ul>
-          <div class="story-links">
-            <button class="sbtn" type="button" data-gallery="smarty" data-idx="1"><svg class="i"><use href="#i-search"/></svg>Узел пояса-бампера (крупно)</button>
-          </div>
-        </article>
-
-        <article class="card opt-side stay rise" style="--i:2">
-          <div class="opt-head">
-            <div>
-              <h3>Smarty Plus</h3>
-              <small>SP2X5-7R · СУ.SM.0006 · 2-местная парта РГ 5–7</small>
-            </div>
-            <span class="st ok">остаётся в линейке</span>
-          </div>
-          <button class="opt-pic" type="button" data-gallery="smarty" data-idx="2" aria-label="Открыть крупно Smarty Plus">
-            <img src="media/live/smarty_plus_sp2.webp" alt="Стол ученический Smarty Plus SP2X5-7R с плоским поясом и перфорированной царгой" width="1200" height="900" loading="lazy">
-            <span class="opt-cap">Компактный каркас + перфорированная царга</span>
-          </button>
-          <ul class="opt-pts">
-            <li><svg class="i"><use href="#i-checkc"/></svg><span><b>Компактная логистика:</b> плоский прямой пояс и разборный каркас — плотная укладка в коробку и на палету без лишнего объёма</span></li>
-            <li><svg class="i"><use href="#i-checkc"/></svg><span><b>Технологичный конструктив:</b> проще резка, сварка и покраска, жёсткая рама и аккуратный передний экран из перфорированного листа 0,8 мм</span></li>
-            <li><svg class="i"><use href="#i-checkc"/></svg><span><b>Готова к серии:</b> полный комплект КД, новый паспорт ПС/РЭ, схема сборки картинками и калькуляция</span></li>
-          </ul>
-          <div class="story-links">
-            <button class="sbtn" type="button" data-gallery="smarty" data-idx="2"><svg class="i"><use href="#i-cam"/></svg>Сравнить все 4 вида (← →)</button>
-          </div>
-        </article>
+      <div class="col">
+        <div class="card"><h3>Чем уже помогает</h3><ul class="mini"><li>данные для реестров и сертификации</li><li>технические описания для тендеров</li><li>паспорта для покупателя</li><li>готовое изделие не чертим заново</li></ul></div>
+        <div class="card"><h3>Чего не хватает</h3><ul class="mini"><li>3D-моделей у 90 изделий</li><li>проверки: проверено около 20 паспортов и 10–15 схем сборки</li><li>выпуска: из базы в цех начали выдавать в декабре</li></ul></div>
       </div>
-
-      <article class="card opt-slots rise" style="--i:3">
-        <div class="opt-slots-txt">
-          <div class="ai-head">
-            <span class="lbl">Второе продуктовое решение · столешницы</span>
-            <span class="st ok">отказываемся от слотов</span>
-          </div>
-          <h3>Убираем врезные слоты (лотки для ручек) на партах</h3>
-          <p>Практической необходимости в них нет, зато они дают лишние операции по врезке в столешницу, отдельную пластиковую деталь в закупе/комплектации и уязвимое место для влаги и сколов ЛДСП.</p>
-          <div class="gost-grid">
-            <div class="gost-box ok">
-              <div class="gost-h">Горизонтальные парты <span class="st ok">не обязательны</span></div>
-              <div class="gost-t"><b>100% без слотов:</b> ГОСТ 11015-93 (п. 2.6) прямо разрешает без углублений; ГОСТ 35278-2025, ГОСТ 22046-2016, СТ РК EN 1729-1 и СанПиН РК не требуют</div>
-            </div>
-            <div class="gost-box caut">
-              <div class="gost-h">Наклонные столешницы (RN) <span class="st pilot">нюанс РК</span></div>
-              <div class="gost-t">В <b>РФ</b> (ГОСТ 35278-2025 п. 4.1.2) и по <b>EN 1729-1</b> обязательность снята; в <b>РК</b> при прямой ссылке ТЗ на ГОСТ 11015-93 (п. 2.6) место для ручек формально нужно — ставим опциональный лоток только под такое ТЗ</div>
-            </div>
-          </div>
-        </div>
-        <button class="opt-pic" type="button" data-gallery="smarty" data-idx="3" aria-label="Открыть крупно столешницу со слотами">
-          <img src="media/live/smarty_slots_top.webp" alt="Вид сверху на столешницу 2-местной парты с двумя врезными слотами для ручек" width="1200" height="900" loading="lazy">
-          <span class="opt-cap">Врезные слоты — убираем из базы</span>
-        </button>
-      </article>
-
-      <article class="card opt-slots opt-brand rise" style="--i:4">
-        <div class="opt-slots-txt">
-          <div class="ai-head">
-            <span class="lbl">Третье продуктовое решение · узнаваемость бренда</span>
-            <span class="st prog">брендинг TROYA</span>
-          </div>
-          <h3>Внедряем брендинг прямо в конструктив изделий</h3>
-          <p>На примере обновлённого <b>NOMAD на заклёпках</b>: фирменный логотип <b>TROYA</b> и маркировка ростовых групп вырезаются прямо в металле на лазерном труборезе — долговечно и без наклеек.</p>
-          <ul class="opt-pts">
-            <li><svg class="i"><use href="#i-checkc"/></svg><span><b>Узнаваемость на объектах и тендерах:</b> изделия TROYA сразу отличимы от дешёвых аналогов и подмен конкурентов</span></li>
-            <li><svg class="i"><use href="#i-checkc"/></svg><span><b>Чистый лицевой вид:</b> перевод на резьбовые заклёпки-гайки убрал головки винтов снаружи — на стойке только логотип TROYA и окно РГ</span></li>
-            <li><svg class="i"><use href="#i-checkc"/></svg><span><b>Ноль лишних операций:</b> логотип и цифры РГ режутся лазером за один проход вместе с основными отверстиями трубы</span></li>
-          </ul>
-          <div class="story-links">
-            <button class="sbtn" type="button" data-gallery="branding" data-idx="1"><svg class="i"><use href="#i-search"/></svg>3D: логотип TROYA</button>
-            <button class="sbtn" type="button" data-gallery="nomad_live" data-idx="0"><svg class="i"><use href="#i-cam"/></svg>Живой образец (3 фото)</button>
-            <button class="sbtn vid" type="button" data-view="media/live/test_nomad_stiffness.mp4" data-sound="1" data-cap="Тест жёсткости и живой нагрузки NOMAD · 18 с · проверка узла на заклёпках и нагрузка весом человека на готовой парте с брендингом TROYA">▶ Тест жёсткости · 18 с</button>
-          </div>
-        </div>
-        <div class="brand-pair">
-          <button class="opt-pic was" type="button" data-gallery="branding" data-idx="0" aria-label="Открыть крупно: старый NOMAD без брендинга">
-            <img src="media/nm_out_0001.webp" alt="Было: старый NOMAD — винты снаружи стойки, без брендинга" width="960" height="1200" loading="lazy">
-            <span class="opt-cap">Было · винты снаружи</span>
-          </button>
-          <button class="opt-pic now" type="button" data-gallery="branding" data-idx="1" aria-label="Открыть крупно: новый NOMAD с логотипом TROYA и окном РГ">
-            <img src="media/nm_out_0013.webp" alt="Стало: обновлённый NOMAD на заклёпках — лазерный логотип TROYA и окно ростовой группы" width="960" height="1200" loading="lazy">
-            <span class="opt-cap">Стало · TROYA + окно РГ</span>
-          </button>
-        </div>
-      </article>
-
-      <div class="opt-bridge rise" style="--i:5">
-        <span><b>Тот же курс по всей линейке:</b> убираем нетехнологичные позиции, унифицируем трубы и крепёж, внедряем фирменный брендинг — ниже себестоимость и выше ценность для клиента</span>
-        <button class="sbtn" type="button" data-open-tab="t-new">Новые и обновлённые изделия (7) →</button>
-      </div>
-    </div>
-
-    <!-- вкладка 2: Новые и обновлённые изделия -->
-    <div class="subpanel" id="p-new" role="tabpanel" aria-labelledby="t-new" hidden>
-      <p class="subhead">От 3D-модели и вариантов исполнения — до живых образцов в цехе. На каждой карточке можно открыть живые фото и короткие видео</p>
-    <div class="prods">
-      <article class="prod rise" style="--i:1">
-        <figure class="vcard">
-          <video src="media/banquette_360.mp4" poster="media/banquette_poster.webp" muted loop playsinline preload="metadata" aria-label="Банкетка со спинкой, поворот 360°"></video>
-          <span class="badge360">360°</span>
-          <button class="zoom" type="button" data-view="media/banquette_360.mp4" data-cap="Банкетка со спинкой · поворот 360° с итоговой 3D-модели" aria-label="Открыть крупно"><svg class="i"><use href="#i-full"/></svg></button>
-        </figure>
-        <h3>Банкетка со спинкой</h3>
-        <p>сварной металлокаркас — готов образец в цехе</p>
-        <div class="story-links">
-          <button class="sbtn" type="button" data-gallery="banquette"><svg class="i"><use href="#i-cam"/></svg>Живой каркас (2 фото)</button>
-        </div>
-      </article>
-      <article class="prod rise" style="--i:2">
-        <figure class="vcard" id="kcellFig">
-          <video data-k="single" src="media/kcell_single_360.mp4" poster="media/kcell_single_poster.webp" muted loop playsinline preload="metadata" aria-label="Стол Kcell одинарный с перегородкой, поворот 360°"></video>
-          <video data-k="double" hidden src="media/kcell_double_360.mp4" poster="media/kcell_double_poster.webp" muted loop playsinline preload="metadata" aria-label="Стол Kcell двойной с перегородкой, поворот 360°"></video>
-          <span class="badge360">360°</span>
-          <button class="zoom" id="kcellZoom" type="button" data-view="media/kcell_single_360.mp4" data-cap="Стол Kcell с перегородкой · поворот 360° с итоговой 3D-модели" aria-label="Открыть крупно"><svg class="i"><use href="#i-full"/></svg></button>
-        </figure>
-        <div class="mini-seg" id="kcellSeg" data-fig="kcellFig" role="group" aria-label="Исполнение стола Kcell"><button type="button" data-k="single" aria-pressed="true">Одинарный</button><button type="button" data-k="double" aria-pressed="false">Двойной</button></div>
-        <h3>Столы с перегородкой Kcell</h3>
-        <p>вариант с царгой под запрос клиента · прошёл живой тест нагрузки</p>
-        <div class="story-links">
-          <button class="sbtn" type="button" data-gallery="kcell"><svg class="i"><use href="#i-cam"/></svg>Цех и узел (2)</button>
-          <button class="sbtn vid" type="button" data-view="media/live/test_kcell_load.mp4" data-sound="1" data-cap="Испытание стола Kcell на прочность · 19 с · проверка жёсткости и двойная живая нагрузка на столешницу">▶ Тест · 19 с</button>
-        </div>
-      </article>
-      <article class="prod rise" style="--i:3">
-        <div class="ba" id="ba">
-          <img data-v="in" src="media/nm_in_0013.webp" alt="Стало: заклёпки-гайки в стойке, вид изнутри" width="960" height="1200" loading="lazy">
-          <img data-v="out" hidden src="media/nm_out_0013.webp" alt="Стало: окно с номером ростовой группы и знак TROYA, вид снаружи" width="960" height="1200" loading="lazy">
-          <div class="ba-was">
-            <img data-v="in" src="media/nm_in_0001.webp" alt="Было: закладные пластины внутри стойки, вид изнутри" width="960" height="1200" loading="lazy">
-            <img data-v="out" hidden src="media/nm_out_0001.webp" alt="Было: головки винтов снаружи стойки" width="960" height="1200" loading="lazy">
-          </div>
-          <span class="ba-tag l was">Было · пластины</span>
-          <span class="ba-tag r now">Стало · заклёпки</span>
-          <input class="ba-range" id="baRange" type="range" min="0" max="100" value="50" aria-label="Сравнение: слева — было, справа — стало">
-          <span class="ba-line" aria-hidden="true"></span>
-          <span class="ba-knob" aria-hidden="true"><svg class="i"><use href="#i-swap"/></svg></span>
-          <button class="zoom" type="button" data-ba-zoom="1" aria-label="Увеличить сравнение NOMAD"><svg class="i"><use href="#i-full"/></svg></button>
-        </div>
-        <div class="mini-seg" id="nmView" role="group" aria-label="Вид узла высоты"><button type="button" data-v="in" aria-pressed="true">Изнутри</button><button type="button" data-v="out" aria-pressed="false">Снаружи</button></div>
-        <h3>Обновлённый NOMAD</h3>
-        <p>Лазерный брендинг TROYA и окно РГ на стойке, снаружи без головок винтов, высота — 4 винтами вместо 8. Чертежи на проверке, до серии — опытный образец</p>
-        <div class="story-links">
-          <button class="sbtn" type="button" data-gallery="nomad"><svg class="i"><use href="#i-cam"/></svg>Живой образец и заклёпки (5)</button>
-          <button class="sbtn vid" type="button" data-view="media/live/test_nomad_stiffness.mp4" data-sound="1" data-cap="Тест жёсткости и живой нагрузки NOMAD · 18 с · проверка узла на заклёпках и нагрузка весом человека на готовой парте с брендингом TROYA">▶ Тест жёсткости · 18 с</button>
-        </div>
-      </article>
-      <article class="prod rise" style="--i:4">
-        <figure class="vcard" id="iskuFig">
-          <video data-k="table" src="media/isku_table_360.mp4" poster="media/isku_table_poster.webp" muted loop playsinline preload="metadata" aria-label="Стол ученический по типу ISKU, поворот 360°"></video>
-          <video data-k="chair" hidden src="media/isku_chair_360.mp4" poster="media/isku_chair_poster.webp" muted loop playsinline preload="metadata" aria-label="Стул ученический по типу ISKU, поворот 360°"></video>
-          <span class="badge360">360°</span>
-          <button class="zoom" type="button" data-view="media/isku_table_360.mp4" data-cap="Стол по типу ISKU · ростовые группы 5–7 · поворот 360° с 3D-модели КТО" aria-label="Открыть крупно"><svg class="i"><use href="#i-full"/></svg></button>
-        </figure>
-        <div class="mini-seg" id="iskuSeg" data-fig="iskuFig" role="group" aria-label="Стол или стул по типу ISKU"><button type="button" data-k="table" data-cap="Стол по типу ISKU · ростовые группы 5–7 · поворот 360° с 3D-модели КТО" aria-pressed="true">Стол</button><button type="button" data-k="chair" data-cap="Стул по типу ISKU · ростовые группы 5–7 · поворот 360° с 3D-модели КТО" aria-pressed="false">Стул</button></div>
-        <h3>Стол и стул по типу ISKU</h3>
-        <p>экспорт в Латвию, ростовые группы 5⁠–⁠7. КД и расчёт — КТО, образцы готовы</p>
-        <div class="story-links">
-          <button class="sbtn" type="button" data-gallery="isku"><svg class="i"><use href="#i-cam"/></svg>Опытные образцы (2 фото)</button>
-        </div>
-      </article>
-    </div>
-    <div class="prods-more">
-      <article class="card prod-card has-media wide rise" style="--i:4">
-        <figure class="vcard">
-          <video src="media/bed_kr0001_360.mp4" poster="media/bed_kr0001_poster.webp" muted loop playsinline preload="metadata" aria-label="Кровать одноместная КР.UN.0001, поворот 360°"></video>
-          <span class="badge360">360°</span>
-          <button class="zoom" type="button" data-view="media/bed_kr0001_360.mp4" data-cap="Кровать одноместная КР.UN.0001 (2000×900 мм) · поворот 360° с оптимизированной 3D-модели в PDM" aria-label="Открыть крупно"><svg class="i"><use href="#i-full"/></svg></button>
-        </figure>
-        <div class="prod-body">
-          <div class="prod-head">
-            <h3>Кровать одноместная КР.UN.0001 — для реабилитационных и соццентров</h3>
-            <span class="st ok">готова в PDM · серия</span>
-          </div>
-          <div class="specs">
-            <span class="chip"><svg class="i"><use href="#i-ruler"/></svg>2000×900 · разборная</span>
-            <span class="chip"><svg class="i"><use href="#i-assemble"/></svg>замок «клин — петля»</span>
-            <span class="chip"><svg class="i"><use href="#i-calc"/></svg>оптимизация −16 %</span>
-            <span class="chip"><svg class="i"><use href="#i-users"/></svg>реабилитация · соццентры · общежития</span>
-          </div>
-          <p class="exp-sub">Разработали и оптимизировали конструктив с расчётом прочности по ГОСТ 19917: сократили поперечины лежака с 14 до 11 шт. и упростили изножье до одной дуги 555 мм — минус ~16 % себестоимости без потери жёсткости. В PDM готов полный пакет: 3D, КД, паспорт ПС/РЭ, схема сборки картинками и ТО — можно смело предлагать реабилитационным центрам, санаториям, соцучреждениям и общежитиям</p>
-          <div class="story-links">
-            <button class="sbtn" type="button" data-gallery="bed"><svg class="i"><use href="#i-cam"/></svg>Узлы, лежак и схема сборки (4)</button>
-          </div>
-        </div>
-      </article>
-      <article class="card prod-card has-media rise" style="--i:5">
-        <figure class="vcard">
-          <video src="media/arco_duo_360.mp4" poster="media/arco_duo_poster.webp" muted loop playsinline preload="metadata" aria-label="Парта ARco Duo, поворот 360°"></video>
-          <span class="badge360">360°</span>
-          <button class="zoom" type="button" data-view="media/arco_duo_360.mp4" data-cap="Парта ARco Duo · ростовые группы 5–7 · поворот 360° с 3D-модели" aria-label="Открыть крупно"><svg class="i"><use href="#i-full"/></svg></button>
-        </figure>
-        <div class="prod-body">
-          <div class="prod-head">
-            <h3>ARco Duo — доступная парта</h3>
-            <span class="st prog">в работе</span>
-          </div>
-          <div class="specs">
-            <span class="chip"><svg class="i"><use href="#i-users"/></svg>2 места</span>
-            <span class="chip"><svg class="i"><use href="#i-gauge"/></svg>регулировка по высоте</span>
-            <span class="chip"><svg class="i"><use href="#i-layers"/></svg>ростовые группы 5–7</span>
-          </div>
-          <p class="exp-sub">Поворот 360° — с 3D-модели; модель переносим в SolidWorks</p>
-        </div>
-      </article>
-      <article class="card prod-card rise" style="--i:5">
-        <div class="prod-head">
-          <h3>Ученический стул к ARco Duo</h3>
-        </div>
-        <ul class="chair-rows">
-          <li><span><b>Стул 5–7</b> — продаётся</span><span class="st ok">работает</span></li>
-          <li><span><b>Стул 3–5</b> — опытные образцы планируем показать после доработки</span><span class="st prog">в работе</span></li>
-        </ul>
-      </article>
-    </div>
-    <p class="foot">Цвета на 3D-моделях условные — подбираются по RAL и декорам ЛДСП под конкретный заказ</p>
     </div>
   </div>
 </section>
 
-<!-- 08 R&D И ИСПЫТАНИЯ -->
-<section class="page" id="rnd" data-title="R&amp;D">
+<!-- 06 -->
+<section class="page dark" id="flow" data-title="Цех и ИИ">
   <div class="wrap">
-    <header class="head rise">
-      <span class="kicker">08 · R&amp;D и испытания в цехе</span>
-      <h2>Разработка в деле: от 3D-модели до живого образца и теста</h2>
-      <p class="lead">Не останавливаемся на картинках — собираем опытные образцы, проверяем жёсткость и нагрузку в цехе до запуска серии</p>
-    </header>
-
-    <div class="rnd-hero">
-      <figure class="rnd-promo rise" style="--i:1">
-        <video src="media/live/rnd_promo.mp4" poster="media/live/rnd_promo_poster.webp" muted loop playsinline preload="metadata" aria-label="R&amp;D промо-ролик TROYA: опытные образцы и испытания"></video>
-        <span class="badge360">R&amp;D ПРОМО · 38 С</span>
-        <button class="zoom" type="button" data-view="media/live/rnd_promo.mp4" data-cap="R&amp;D промо-ролик КТО TROYA · от 3D-модели до живых образцов, брендинга NOMAD и испытаний жёсткости (38 с)" aria-label="Открыть промо-ролик крупно"><svg class="i"><use href="#i-full"/></svg></button>
-      </figure>
-      <div class="card rnd-side rise" style="--i:2">
-        <div>
-          <span class="lbl">Цикл R&amp;D в КТО</span>
-          <ol class="rnd-steps">
-            <li><span class="rn">1</span><div><b>3D и расчёт узлов</b> — проверяем стыки, заклёпки, пазы и прочность до металла</div></li>
-            <li><span class="rn">2</span><div><b>Опытный образец в цехе</b> — варим, красим и собираем вместе с производством</div></li>
-            <li><span class="rn">3</span><div><b>Живые испытания</b> — нагрузка, боковая жёсткость, геометрия и удобство сборки</div></li>
-            <li><span class="rn">4</span><div><b>Финальная КД в архив</b> — правим мелочи по итогам образца и выпускаем в серию</div></li>
-          </ol>
-        </div>
-        <div class="rnd-kpis">
-          <div><b>5</b><span>изделий в галерее</span></div>
-          <div><b>4</b><span>живых теста</span></div>
-          <div><b>14</b><span>живых кадров</span></div>
-        </div>
-      </div>
-    </div>
-
-    <div class="card rnd-tech rise" style="--i:2">
-      <div class="rnd-tech-txt">
-        <div class="ai-head">
-          <span class="lbl">Поиск новых решений для типовых узлов</span>
-          <span class="st pilot">осваиваем · R&amp;D</span>
-        </div>
-        <h4>Лазерная резка трубы под ручную гибку и лазерная сварка</h4>
-        <ul class="bul" style="margin-top:2px">
-          <li><svg class="i"><use href="#i-spark"/></svg><span><b>Новые решения для типовых узлов</b> — переходим от сварки из 4–6 отдельных отрезков трубы к 1 цельной заготовке с точными вырезами</span></li>
-          <li><svg class="i"><use href="#i-gauge"/></svg><span><b>Резка под ручную гибку</b> — вырезы сразу задают угол и радиус (R38,5), снижают трудозатраты и ускоряют сборку без сложной оснастки</span></li>
-          <li><svg class="i"><use href="#i-flame"/></svg><span><b>Интеграция с лазерной сваркой</b> — отрабатываем стыки подобных конструкций под лазерную сварку: узкий чистый шов и минимум зачистки</span></li>
-        </ul>
-        <div class="specs">
-          <span class="chip">Боковина банкетки ПФ.UN.0012</span>
-          <span class="chip">1 заготовка вместо 4 отрезков</span>
-          <span class="chip">Труба 40×40×1,5</span>
-        </div>
-      </div>
-      <div class="rnd-tech-grid">
-        <button class="rnd-shot" type="button" data-gallery="bending" data-idx="0"><img src="media/live/bokovina_blank_3d.webp" alt="3D-модель заготовки боковины банкетки с вырезами и готовая согнутая боковина" loading="lazy"><span>3D · заготовка → боковина банкетки</span></button>
-        <button class="rnd-shot" type="button" data-gallery="bending" data-idx="1"><img src="media/live/bokovina_notch_3d.webp" alt="Крупный план лазерного выреза под ручную гибку трубы 40х40" loading="lazy"><span>3D · лазерный вырез под гибку (R38,5)</span></button>
-        <button class="rnd-shot" type="button" data-gallery="bending" data-idx="2"><img src="media/live/bend_laser_frame_live.webp" alt="Живой образец опоры, согнутой из одной трубы и проваренной лазером" loading="lazy"><span>Вживую · цельногнутая опора</span></button>
-        <button class="rnd-shot" type="button" data-gallery="bending" data-idx="3"><img src="media/live/bend_laser_weld_closeup.webp" alt="Крупный план гибов и швов лазерной сварки на опытной опоре" loading="lazy"><span>Вживую · гибы + лазерная сварка</span></button>
-      </div>
-    </div>
-
-    <div class="rnd-sec-head rise" style="--i:3">
-      <h3>Четыре живых испытания — без лишнего, по 16–19 секунд</h3>
-    </div>
-    <div class="rnd-tests">
-      <article class="card rnd-tcard rise" style="--i:3">
-        <button class="rnd-tthumb" type="button" data-view="media/live/test_nomad_stiffness.mp4" data-sound="1" data-cap="Испытание обновлённого NOMAD на заклёпках · 18 с · тест боковой жёсткости, крупный план заклёпок без люфта и нагрузка полным весом человека">
-          <img src="media/live/test_nomad_stiffness_poster.webp" alt="Испытание жёсткости и нагрузки обновлённого NOMAD" loading="lazy">
-          <span class="rnd-play" aria-hidden="true"><span>▶</span></span>
-          <span class="rnd-dur">0:18</span>
-        </button>
-        <div class="rnd-tmeta"><span>NOMAD</span><span>Жёсткость и нагрузка</span></div>
-        <h4>Тест жёсткости и нагрузки обновлённого NOMAD</h4>
-        <p>Проверка боковой жёсткости узла на заклёпках-гайках и испытание полным весом на готовой парте с брендингом TROYA</p>
-      </article>
-      <article class="card rnd-tcard rise" style="--i:4">
-        <button class="rnd-tthumb" type="button" data-view="media/live/test_kcell_load.mp4" data-sound="1" data-cap="Испытание стола Kcell на прочность · 19 с · проверка боковой жёсткости, обзор рамы и двойная живая нагрузка на столешницу">
-          <img src="media/live/test_kcell_load_poster.webp" alt="Испытание стола Kcell нагрузкой" loading="lazy">
-          <span class="rnd-play" aria-hidden="true"><span>▶</span></span>
-          <span class="rnd-dur">0:19</span>
-        </button>
-        <div class="rnd-tmeta"><span>Kcell</span><span>Тест нагрузки</span></div>
-        <h4>Испытание стола Kcell под живой нагрузкой</h4>
-        <p>Проверка раскачиванием, обзор сварной рамы и двойная живая нагрузка на столешницу — каркас держит без люфта</p>
-      </article>
-      <article class="card rnd-tcard rise" style="--i:4">
-        <button class="rnd-tthumb" type="button" data-view="media/live/test_kcell_painted.mp4" data-sound="1" data-cap="Контрольная сборка покрашенного стола Kcell · 16 с · проверка геометрии, зазоров и прилегания опоры">
-          <img src="media/live/test_kcell_painted_poster.webp" alt="Покрашенный образец Kcell в цехе" loading="lazy">
-          <span class="rnd-play" aria-hidden="true"><span>▶</span></span>
-          <span class="rnd-dur">0:16</span>
-        </button>
-        <div class="rnd-tmeta"><span>Kcell</span><span>Контрольная сборка</span></div>
-        <h4>Покрашенный образец Kcell и проверка стыков</h4>
-        <p>Установка готового покрашенного стола, замер прилегания угла опоры и стыка со столешницей</p>
-      </article>
-      <article class="card rnd-tcard rise" style="--i:5">
-        <button class="rnd-tthumb" type="button" data-view="media/live/proto_desk_test.mp4" data-sound="1" data-cap="Опытный образец ученической парты · 17 с · обзор узлов столешницы и тест устойчивости">
-          <img src="media/live/proto_desk_test_poster.webp" alt="Опытная парта — тест устойчивости" loading="lazy">
-          <span class="rnd-play" aria-hidden="true"><span>▶</span></span>
-          <span class="rnd-dur">0:17</span>
-        </button>
-        <div class="rnd-tmeta"><span>Школьная парта</span><span>Устойчивость</span></div>
-        <h4>Опытный образец парты и тест жёсткости</h4>
-        <p>Обзор узлов опытной парты с регулируемой опорой и проверка устойчивости под ручной нагрузкой</p>
-      </article>
-    </div>
-
-    <div class="rnd-sec-head rise" style="--i:6">
-      <h3>Фото из цеха — 5 изделий, 12 кадров <span style="font-weight:500;font-size:13px;color:var(--muted)">· листайте ← →</span></h3>
-      <div class="rnd-filters" id="rndFilters" role="group" aria-label="Фильтр фото по изделиям">
-        <button type="button" data-cat="all" aria-pressed="true">Все (12)</button>
-        <button type="button" data-cat="nomad" aria-pressed="false">NOMAD (5)</button>
-        <button type="button" data-cat="kcell" aria-pressed="false">Kcell (2)</button>
-        <button type="button" data-cat="isku" aria-pressed="false">ISKU (2)</button>
-        <button type="button" data-cat="banquette" aria-pressed="false">Банкетка (2)</button>
-        <button type="button" data-cat="lab" aria-pressed="false">Лабмебель (1)</button>
-      </div>
-    </div>
-    <div class="rnd-gal" id="rndGal">
-      <button class="rnd-shot" type="button" data-cat="nomad" data-gallery="nomad" data-idx="0"><img src="media/live/nomad_live_brand.webp" alt="Живой готовый стол NOMAD на заклёпках с брендингом TROYA" loading="lazy"><span>NOMAD · живой образец + TROYA</span></button>
-      <button class="rnd-shot" type="button" data-cat="nomad" data-gallery="nomad" data-idx="1"><img src="media/live/nomad_live_logo.webp" alt="Крупный план лазерного брендинга TROYA на готовой стойке NOMAD" loading="lazy"><span>NOMAD · брендинг TROYA крупно</span></button>
-      <button class="rnd-shot" type="button" data-cat="nomad" data-gallery="nomad" data-idx="2"><img src="media/live/nomad_live_rivets_painted.webp" alt="Резьбовые заклёпки-гайки и фланец на готовой покрашенной стойке NOMAD" loading="lazy"><span>NOMAD · заклёпки на готовой опоре</span></button>
-      <button class="rnd-shot" type="button" data-cat="nomad" data-gallery="nomad" data-idx="3"><img src="media/live/nomad_rivet_install.webp" alt="Установка шестигранной заклёпки-гайки" loading="lazy"><span>NOMAD · установка заклёпки</span></button>
-      <button class="rnd-shot" type="button" data-cat="nomad" data-gallery="nomad" data-idx="4"><img src="media/live/nomad_rivet_done.webp" alt="Заклёпка-гайка заподлицо в трубе" loading="lazy"><span>NOMAD · заклёпка заподлицо</span></button>
-      <button class="rnd-shot" type="button" data-cat="isku" data-gallery="isku" data-idx="0"><img src="media/live/isku_pair_live.webp" alt="Комплект ISKU: стол и стул вживую" loading="lazy"><span>ISKU · опытный комплект</span></button>
-      <button class="rnd-shot" type="button" data-cat="isku" data-gallery="isku" data-idx="1"><img src="media/live/isku_chair_live.webp" alt="Стул по типу ISKU" loading="lazy"><span>ISKU · стул 5–7</span></button>
-      <button class="rnd-shot" type="button" data-cat="kcell" data-gallery="kcell" data-idx="0"><img src="media/live/kcell_painted_frame.webp" alt="Покрашенный каркас Kcell" loading="lazy"><span>Kcell · покрашенный каркас</span></button>
-      <button class="rnd-shot" type="button" data-cat="kcell" data-gallery="kcell" data-idx="1"><img src="media/live/kcell_partition_slot.webp" alt="Паз в МДФ под пластину с трубкой" loading="lazy"><span>Kcell · паз перегородки</span></button>
-      <button class="rnd-shot" type="button" data-cat="banquette" data-gallery="banquette" data-idx="0"><img src="media/live/banquette_frame_live.webp" alt="Каркас банкетки в цехе" loading="lazy"><span>Банкетка · готовый каркас</span></button>
-      <button class="rnd-shot" type="button" data-cat="banquette" data-gallery="banquette" data-idx="1"><img src="media/live/banquette_joint_live.webp" alt="Узел соединения каркаса банкетки" loading="lazy"><span>Банкетка · узел стыка</span></button>
-      <button class="rnd-shot" type="button" data-cat="lab" data-gallery="lab" data-idx="0"><img src="media/live/lab_sink_live_1.webp" alt="Лабораторная тумба с мойкой в процессе сборки" loading="lazy"><span>Лабмебель · в процессе сборки</span></button>
+    <header class="head rise"><h2>Большой шаг к сквозной работе: от конструктора до сборки</h2>
+      <p class="lead">Цель — чтобы данные шли по цепочке сами, без ручного переноса на каждом участке</p></header>
+    <ol class="chain rise" style="--i:1"><li>Конструктор</li><li>Раскрой</li><li class="on">Распил и этикетка</li><li>Присадка</li><li>Сборка</li></ol>
+    <div class="g3">
+      <div class="card"><span class="stt ok">Сделано</span><h3>Этикетка печатается вместе с распилом</h3><p>Пильный центр Holzma пилит деталь — принтер сразу печатает её этикетку. В работу станка не вмешиваемся.</p></div>
+      <div class="card"><span class="stt nx">Следующий шаг</span><h3>Видеть заказ на станке</h3><p>Когда станки подключим к сети, сможем показывать, какой заказ сейчас пилят или режут, — и по корпусу, и по металлу. Менеджер увидит это сам. Впереди большая работа с ИТ-отделом.</p></div>
+      <div class="card"><span class="stt pl">Пилот</span><h3>ИИ работает в программе, человек — с задачей</h3><p>Специалисту с опытом в деле не нужно сначала осваивать сложную программу. Он ставит задачу, ИИ выполняет её в программе, человек проверяет результат.</p></div>
     </div>
   </div>
 </section>
 
-<!-- 09 ПРАВИЛА (2 вкладки: Заявки и 6 правил / Путь нового изделия) -->
-<section class="page" id="rules" data-title="Правила">
+<!-- 07 -->
+<section class="page" id="rules" data-title="Ваш заказ">
   <div class="wrap">
-    <header class="head rise">
-      <span class="kicker">09 · Как работаем вместе</span>
-      <h2>Как ускорить ваш заказ</h2>
-      <p class="lead">Чем точнее исходные на старте — тем быстрее расчёт цены для продаж, точнее закуп для снабжения и выше качество изделия в цехе</p>
-    </header>
-    <div class="seg-wrap rise" style="--i:1">
-      <div class="seg" role="tablist" aria-label="Правила работы с продажами">
-        <button type="button" role="tab" id="t-help" aria-controls="p-help" aria-selected="true"><svg class="i"><use href="#i-checkc"/></svg>Заявки и 6 правил</button>
-        <button type="button" role="tab" id="t-scope" aria-controls="p-scope" aria-selected="false"><svg class="i"><use href="#i-target"/></svg>Путь нового изделия</button>
-      </div>
-      <span class="seg-hint">2 вкладки внутри экрана</span>
-    </div>
-
-    <!-- вкладка 1: Заявки и 6 правил -->
-    <div class="subpanel is-on" id="p-help" role="tabpanel" aria-labelledby="t-help">
-      <div class="card intake-strip rise" style="--i:1">
-        <span class="lbl">Где сегодня теряем дни до старта чертежей — и как убираем это вместе</span>
-        <div class="intake-cards">
-          <div class="intake-card"><b>Разные каталоги и цвета «на словах»</b><small>У каждого свой каталог и сайт; в СЗ пишут цвет без RAL, фактуры (глянец/шагрень) и кода ЛДСП</small></div>
-          <div class="intake-card"><b>На фото одно, в тексте другое</b><small>На картинке стандартное изделие, по описанию — нестандарт</small></div>
-          <div class="intake-card"><b>20 столов под одним именем</b><small>Разные размеры без своих артикулов — отличаются только техописанием</small></div>
-          <div class="intake-card"><b>Согласование после запуска</b><small>Задачу поняли по-разному — переделка уже в цехе</small></div>
-          <div class="intake-card"><b>Объект без ответственного</b><small>Общежитие: декор сделали по фото, на месте мешали вентиляция и свет — перепиливали</small></div>
-        </div>
-      </div>
-      <div class="asks">
-        <div class="card ask rise" style="--i:1"><span class="n">1</span><span class="ic"><svg><use href="#i-doc"/></svg></span><h3>Полная СЗ, цвет и фактура — до старта</h3><p>Артикул из единого каталога, однозначный цвет и фактура (RAL + глянец/шагрень, декор ЛДСП и кромка), размеры, ТЗ</p></div>
-        <div class="card ask rise" style="--i:2"><span class="n">2</span><span class="ic"><svg><use href="#i-files"/></svg></span><h3>Документы объекта — запросите у клиента</h3><p>Проект здания, обмерные планы, фото, видео — для предварительного расчёта часто хватает без замера</p></div>
-        <div class="card ask rise" style="--i:3"><span class="n">3</span><span class="ic"><svg><use href="#i-pen"/></svg></span><h3>Изменения — только через СЗ</h3><p>Все правки клиента фиксируем в СЗ — не в чатах и не на словах</p></div>
-        <div class="card ask rise" style="--i:4"><span class="n">4</span><span class="ic"><svg><use href="#i-gauge"/></svg></span><h3>Реалистичный срок в КП</h3><p>Закладывайте время на расчёт, конструктив и КД — поможем оценить до КП</p></div>
-        <div class="card ask rise" style="--i:5"><span class="n">5</span><span class="ic"><svg><use href="#i-bulb"/></svg></span><h3>Новое изделие, свет, несущие конструкции — сначала к нам</h3><p>Оценим до обещания клиенту — сразу скажем сроки, формат проработки и границы компетенций</p></div>
-        <div class="card ask hot rise" style="--i:6"><span class="n">6</span><span class="ic"><svg><use href="#i-users"/></svg></span><h3>На объекте — один ответственный с первого дня</h3><p>Размещение согласовано с вентиляцией, светом и отделкой до чертежей</p></div>
-      </div>
-      <div class="ssot-box rise" style="--i:7">
-        <div class="ssot-copy">
-          <div class="ssot-head"><span class="lbl" style="margin:0">Перспектива · Единый источник истины</span><span class="st plan">цель</span></div>
-          <h3>Один утверждённый каталог вместо «своих» файлов у каждого менеджера</h3>
-          <p>Цель — <b>одна согласованная с производством картотека на сервере</b>: из неё работает <b>единое приложение-шаблон СЗ</b> по стандартным изделиям (выбор модели, кода RAL, фактуры и декора без ошибок) и оттуда же автоматически берётся актуальная <b>КД в цех</b></p>
-        </div>
-        <div class="ssot-flow" aria-label="Схема единого источника истины">
-          <div class="ssot-src"><b>Единая картотека</b><small>утверждённый каталог на сервере</small></div>
-          <div class="ssot-arr" aria-hidden="true">→</div>
-          <div class="ssot-outs">
-            <div class="ssot-out"><svg class="i"><use href="#i-doc"/></svg><div><b>Приложение-шаблон СЗ</b><small>стандарт, цвет RAL и фактура без ошибок</small></div></div>
-            <div class="ssot-out"><svg class="i"><use href="#i-factory"/></svg><div><b>Актуальная КД в цех</b><small>чертежи, модели и комплектация</small></div></div>
-          </div>
-        </div>
-      </div>
-      <div class="result">
-        <div class="pop" style="--i:8">Полная СЗ и документы объекта</div>
-        <span class="arr pop" style="--i:9" aria-hidden="true"><svg class="i"><use href="#i-arrow"/></svg></span>
-        <div class="pop" style="--i:10">Точный расчёт цены</div>
-        <span class="arr pop" style="--i:11" aria-hidden="true"><svg class="i"><use href="#i-arrow"/></svg></span>
-        <div class="pop" style="--i:12">Конструктив и чертежи</div>
-        <span class="arr pop" style="--i:13" aria-hidden="true"><svg class="i"><use href="#i-arrow"/></svg></span>
-        <div class="pop" style="--i:14">Качество и заказ в срок</div>
-      </div>
-    </div>
-
-    <!-- вкладка 2: Путь нового изделия -->
-    <div class="subpanel" id="p-scope" role="tabpanel" aria-labelledby="t-scope" hidden>
-      <span class="lbl flow-lbl rise" style="--i:1">Путь нового изделия — документированная процедура допуска в каталог</span>
-      <ol class="flow6">
-        <li style="--i:0"><span class="ic"><svg><use href="#i-doc"/></svg></span><b>Задача</b><small>от продаж, тендера, рынка</small></li>
-        <li style="--i:1"><span class="ic"><svg><use href="#i-users"/></svg></span><b>Оценка</b><small>с производством и снабжением: технология, материалы, оснастка</small></li>
-        <li style="--i:2"><span class="ic"><svg><use href="#i-cubeplus"/></svg></span><b>Опытный образец</b><small>3D, чертежи, сборка</small><span class="tagc">₸ цена образца</span></li>
-        <li class="gate" style="--i:3"><span class="ic"><svg><use href="#i-checkc"/></svg></span><b>ОПИ и приёмка</b><small>испытания, доводка и согласование с цехом</small></li>
-        <li style="--i:4"><span class="ic"><svg><use href="#i-factory"/></svg></span><b>Серия</b><small>чертежи серии, паспорт и схема сборки</small><span class="tagc">₸ цена серии</span></li>
-        <li class="ok" style="--i:5"><span class="ic"><svg><use href="#i-book"/></svg></span><b>Единый каталог</b><small>утверждённое изделие в картотеку для СЗ и КД</small></li>
-      </ol>
-      <div class="banner rise" style="--i:5"><svg class="i"><use href="#i-target"/></svg><p><b>Строго по процедуре:</b> в единый каталог попадают только изделия, прошедшие опытный образец, ОПИ и согласование с производством — никаких «сырых» позиций в продажах. Индивидуальный нестандарт идёт отдельно через оценку КТО</p></div>
-      <div class="card scope-block rise" style="--i:6">
-        <span class="lbl">Что можем сами, а где есть ограничения</span>
-        <ol class="lvl">
-          <li><span class="mk"><svg class="i"><use href="#i-check"/></svg></span><div><b>Повторить по образцу</b><small>при наличии необходимой технологической оснастки либо с адаптацией под наши возможности</small></div><span class="st ok">можем</span></li>
-          <li><span class="mk"><svg class="i"><use href="#i-check"/></svg></span><div><b>Адаптировать под наше производство</b><small>оборудование, материалы, раскрой, логистика</small></div><span class="st ok">можем</span></li>
-          <li class="ext"><span class="mk"><svg class="i"><use href="#i-spark"/></svg></span><div><b>Разработка новых изделий с нуля</b><small>от концепта и опытного образца до серии — это отдельный длительный процесс</small></div><span class="st pilot">можем · длительно</span></li>
-          <li class="nocomp"><span class="mk"><svg class="i"><use href="#i-bulb"/></svg></span><div><b>Светодизайн и подсветка</b><small>расчёт света, подбор светильников, испытания</small></div><span class="st no">нет компетенций</span></li>
-          <li class="nocomp"><span class="mk"><svg class="i"><use href="#i-users"/></svg></span><div><b>Несущие конструкции и проектные разделы</b><small>капремонт, переустройство, актовые залы — нужна лицензия</small></div><span class="st no">нет компетенций</span></li>
-        </ol>
-      </div>
-      <p class="keyline warnline rise" style="--i:7"><svg class="i"><use href="#i-alert"/></svg>Пример — «Москва 2.0» (17 позиций по чужим ТЗ: 2 готовы, 5 в работе). Новое изделие, чужой каталог, свет или несущие — сначала на оценку в КТО, и только потом сроки клиенту</p>
+    <header class="head rise"><h2>Как ускорить ваш заказ</h2>
+      <p class="lead">Чем точнее заявка, тем быстрее расчёт цены и запуск</p></header>
+    <div class="six">
+      <div class="card"><h3>Полная заявка сразу</h3><p>Артикул, размеры, цвет RAL, глянец или шагрень, декор ЛДСП, кромка</p></div>
+      <div class="card"><h3>Документы объекта</h3><p>Запросите у клиента план, фото и видео. Для расчёта часто хватает без замера</p></div>
+      <div class="card"><h3>Изменения — только через СЗ</h3><p>Не в чате и не на словах</p></div>
+      <div class="card"><h3>Реальный срок в КП</h3><p>Заложите время на расчёт и чертежи. Поможем оценить до отправки КП</p></div>
+      <div class="card"><h3>Необычное — сначала к нам</h3><p>Новое изделие, подсветка, несущие конструкции: до обещания клиенту скажем, что можем</p></div>
+      <div class="card"><h3>Один ответственный на объекте</h3><p>Мебель согласована со светом, вентиляцией и отделкой до чертежей</p></div>
     </div>
   </div>
 </section>
 
-<!-- 10 ИТОГ -->
+<!-- 08 -->
 <section class="page dark final" id="final" data-title="Итог">
-  <div class="hero-bg" aria-hidden="true"><div class="grid-lines"></div></div>
   <div class="wrap">
-    <div class="final-head">
-      <span class="kicker rise">10 · Итог на ноябрь 2026 · Общий курс</span>
-      <h2 class="rise" style="--i:1">Общий вектор на 2027: <span class="mark">проще продукт, быстрее расчёт, сильнее производство</span></h2>
-      <p class="lead rise" style="--i:2">КТО меняет конструктив линейки, технологии в цехе и инструменты для продаж и снабжения. Порядок в данных — лишь опора, а главная цель — быстрее запускать заказы и выпускать их без переделок</p>
+    <header class="head rise"><h2>Что запомнить</h2></header>
+    <div class="g3">
+      <div class="card"><span class="stt ok">Работает</span><ul class="fin"><li>Единая база: 251 изделие</li><li>Этикетки вместе с распилом</li><li>Образцы проверяем в цехе до серии</li></ul></div>
+      <div class="card"><span class="stt pl">Проверяем</span><ul class="fin"><li>Стол и стул NOMAD на заклёпках</li><li>ИИ в работе конструктора</li><li>Единый формат документов для снабжения — на отладке и согласовании</li></ul></div>
+      <div class="card"><span class="stt nx">Дальше, 2027</span><ul class="fin"><li>Стандартное изделие по металлу — в цех в день заявки</li><li>Один утверждённый каталог для всех менеджеров</li><li>Статус заказа на станках</li></ul></div>
     </div>
-    <div class="final-cols">
-      <article class="fcol ok rise" style="--i:3">
-        <div class="fcol-h"><h3>Уже работает</h3><span class="fbadge">Работает</span></div>
-        <ul>
-          <li><svg class="i"><use href="#i-layers"/></svg><span><b>Линейка, брендинг и R&amp;D:</b> курс на Smarty Plus, отказ от слотов, лазерный брендинг TROYA на NOMAD, живые тесты и лазерная гибка/сварка</span></li>
-          <li><svg class="i"><use href="#i-checkc"/></svg><span><b>Паспорта и сборка:</b> около 20 проверенных паспортов ПС/РЭ в новом стиле и 10–15 схем сборки картинками — меньше вопросов у клиента</span></li>
-          <li><svg class="i"><use href="#i-checkc"/></svg><span><b>Прозрачность и KPI:</b> агентский учёт 917 СЗ в Bitrix24 (содержание, исполнители, сроки готовности)</span></li>
-        </ul>
-      </article>
-      <article class="fcol pilot rise" style="--i:4">
-        <div class="fcol-h"><h3>Пилоты и разработка</h3><span class="fbadge">Пилоты</span></div>
-        <ul>
-          <li><svg class="i"><use href="#i-calc"/></svg><span><b>Для продаж и снабжения:</b> оценка компоновки для логистики с помощью ИИ, расчёт себестоимости (металл и окраска), единый формат документации и ограничительный перечень</span></li>
-          <li><svg class="i"><use href="#i-cnc"/></svg><span><b>ИИ + скриптовая автоматизация и ЧПУ:</b> инструменты для металла и корпуса, пилот «Базис — станок» и опыты управления CAD через ИИ (MCP)</span></li>
-          <li><svg class="i"><use href="#i-swap"/></svg><span><b>Стык цехов и порядок в данных:</b> схема «металл + корпус» с ведущим конструктором, единый архив PDM / Базис и задел под справочник 1С</span></li>
-        </ul>
-      </article>
-      <article class="fcol plan rise" style="--i:5">
-        <div class="fcol-h"><h3>План на 2027</h3><span class="fbadge">План</span></div>
-        <ul>
-          <li><svg class="i"><use href="#i-cubeplus"/></svg><span><b>Упрощённая линейка и серия:</b> унифицированные узлы, компактная логистика и быстрый выпуск проверенных серий</span></li>
-          <li><svg class="i"><use href="#i-gauge"/></svg><span><b>Стандарт в цех без задержек:</b> металл — в производство в тот же день, корпус — только оптимальный раскрой (≤ 1 дня) и этикетки на станок</span></li>
-          <li><svg class="i"><use href="#i-link"/></svg><span><b>Единый каталог, шаблон СЗ и 1С:</b> один источник истины на сервере — для приложения заявок, КД в цех и сквозной связки с 1С</span></li>
-        </ul>
-      </article>
-    </div>
-    <div class="final-team rise" style="--i:6">
-      <div><b>Продажам</b><span>простая линейка, быстрые КП, оценка компоновки для логистики, новые паспорта и меньше рекламаций</span></div>
-      <div><b>Снабжению</b><span>меньше разносортицы, единый перечень материалов, понятные ведомости на закуп и 1D-раскрой хлыстов 6 м</span></div>
-      <div><b>Производству</b><span>технологичные узлы, лазерная гибка/сварка, проверенные чертежи и этикетки на станок</span></div>
-      <div class="all"><b>Общая цель TROYA</b><span>двигаемся в одном направлении — от точной заявки до довольного клиента</span></div>
-    </div>
-    <div class="final-foot rise" style="--i:7">
-      <p class="sign">Руководитель технического отдела · ТОО Компания «TROYA»<br><b>Лунин В.И.</b></p>
-      <div class="thanks"><a class="btn btn-orange" href="#home"><svg class="i"><use href="#i-back"/></svg>К началу</a><span class="hint">Спасибо! Готов ответить на вопросы</span></div>
-    </div>
+    <p class="weak"><b>Слабое место — бумага:</b> схемы сборки и комплектация. Здесь ещё много работы вместе со снабжением и бухгалтерией.</p>
+    <div class="sign"><b>Лунин В.И.</b><br>Руководитель технического отдела, ТОО «Компания TROYA»</div>
   </div>
 </section>
-
 </main>
 
 <aside class="notes" id="notes" hidden aria-label="Заметки докладчика">
@@ -1966,7 +1271,7 @@ svg.kdm-arr{width:34px;height:34px;color:var(--orange);stroke-width:2.2}
 <nav class="pager" aria-label="Листание">
   <span class="progress" aria-hidden="true"></span>
   <button class="pbtn prev" type="button" id="prevBtn" aria-label="Предыдущий раздел"><svg class="i"><use href="#i-back"/></svg><span id="prevName">Назад</span></button>
-  <div class="where" id="where" aria-live="polite"><b>01 / 10</b> · Главная</div>
+  <div class="where" id="where" aria-live="polite"><b>01 / 08</b> · Главная</div>
   <button class="pbtn next" type="button" id="nextBtn" aria-label="Следующий раздел"><span id="nextName">Далее</span><svg class="i"><use href="#i-arrow"/></svg></button>
 </nav>
 
@@ -1989,42 +1294,32 @@ svg.kdm-arr{width:34px;height:34px;color:var(--orange);stroke-width:2.2}
 <script>
 (() => {
   'use strict';
-  const L = (t) => '<b>' + t + '</b>';
   const NOTES = {
-    home: ['Коллеги, добрый день. Сегодня покажу продажам, снабжению и производству, чем на деле занимается технический отдел, куда мы движемся и зачем это нужно каждому из нас.',
-           'Главная мысль: мы не просто «наводим порядок в папке с чертежами» — мы упрощаем сам продукт и линейку, осваиваем новые технологии в цехе, автоматизируем расчёты и КД, чтобы продажи быстрее считали и запускали заказы, снабжение закупало без путаницы, а цех выпускал без переделок.'],
-    numbers: ['Точка А — реальный поток заявок. За пять месяцев — 917 служебных записок, 8–9 в каждый рабочий день. Две из трёх — 591 (64 %) — проходят через конструкторов. Из них, по оценке, 63 % (~372 из 591) содержат хотя бы одну нестандартную позицию, а оставшиеся ~219 — стандартные, которые сегодня тоже отнимают время КТО. Медиана листа согласования — 1 день, по рекламациям — 1,5 дня.',
-              'По KPI важно понимать контекст: раньше KPI, метрики и анализ по СЗ отсутствовали совсем — не было даже фундамента. Сейчас фундамент есть: уже работает агентский учёт СЗ из Bitrix24 — ведётся база по содержанию, исполнителям и срокам готовности. Теперь можно оценивать KPI и рост.',
-              'На старте медиана от СЗ до выдачи КД — 6 календарных дней. Сегодня конструктор нужен для запуска каждого изделия — в том числе стандартного. Цель по стандартным изделиям — убрать лишние потери: по металлу запуск в производство вообще без конструктора (в тот же день), а по корпусной мебели — только работа конструктора на оптимальный раскрой под конкретный заказ (не больше 1 дня, включая покупные и ведомости).'],
-    debt: ['За 10+ лет накопились четыре системные проблемы, которые бьют по деньгам всех отделов — и дело далеко не только в данных.',
-           'Во-первых, раздулась номенклатура и усложнился конструктив: лишние серии в ассортименте, громоздкие неразборные узлы и лишние элементы вроде врезных слотов бьют по логистике, себестоимости и загрузке цеха (конкретный разбор по Smarty и слотам — на экране 07).',
-           'Во-вторых, разрыв между 1С и КД и отсутствие сквозного цикла проверки КД: дубли кодов и единиц измерения в 1С, отсутствие сквозных артикулов ГП, чертежи уходили в цех без контроля версии. Примеры — ' + L('СЗ 794-М', 29365) + ' (о схемах присадки знали 2 конструктора из 10) и ' + L('СЗ 182/1 Аст', 29211) + ' (стеллажи вышли 430 и 450 мм из-за разных версий — рекламация).'],
-    arch: ['Большая картина за 5 месяцев — пять равноправных направлений развития КТО. Важно подчеркнуть: порядок в данных и 1С — лишь одна из пяти опор, а не единственная тема работы отдела.',
-           '1) Продукт и оптимизация линейки: сокращаем лишнее (Smarty с бампером → Smarty Plus, отказ от слотов), обновляем NOMAD на заклёпках и выводим новинки. 2) Живой R&D и цех: образцы, тесты прочности, лазерная резка трубы под ручную гибку + лазерная сварка.',
-           '3) Коммерция и закуп: около 20 проверенных паспортов и 10–15 схем сборки, оценка компоновки для логистики с помощью ИИ, расчёт себестоимости (металл и окраска), единый формат документации для снабжения (сейчас в процессе отладки и согласования). 4) Автоматизация: ИИ + скрипты для металла и корпуса, пилот «Базис — станок», опыты управления CAD через ИИ (MCP). 5) Порядок и KPI: учёт СЗ, Ограничительный перечень, PDM/Базис и задел под 1С.'],
-    system: ['<b>Вкладка 1 · Автоматизация и станки (открыта первой).</b> Пилот «Базис — станок» по корпусной мебели: раскрой из модели, распил на пильном центре, этикетки в порядке выхода, присадка читает штрихкод. Техническая возможность подтверждена; цель на 2027 — часть серийных проектов с этикетками. Параллельно разрабатываем собственные ИИ-инструменты и скрипты для металла (ESKD-AUTO, SWDraw, Draw, автовыгрузка ЧПУ/ЛЗК) и корпуса.',
-             '<b>Вкладка 2 · Металл + корпус.</b> Большая часть линейки — комбинированные изделия (живое фото тумбы с мойкой открывается по кнопке). Отрабатываем схему из 5 правил: один ведущий конструктор, схема стыков до чертежей, одна 3D-сборка, один список деталей и контрольная сборка.',
-             '<b>Вкладка 3 · Архив, библиотека и 1С.</b> Централизованный архив и единые библиотеки (18 изделий NOMAD, 8 Smarty, 178 файлов крепежа и фурнитуры), ограничительный перечень материалов и задел под справочник соответствий 1С — чтобы не делать работу дважды.'],
-    'ai-docs': ['Практическая польза для продаж и для снабжения.',
-                'Для продаж (пилоты): с помощью ИИ оперативно оцениваем варианты компоновки и укладки изделий для логистики ещё до запуска заказа (скамья FLS — 731 комплект на фуру вместо 440; табурет — 252 шт. на паллету, проверено в 3D). По себестоимости развиваем механизм расчёта (пилот по металлу и окраске, ориентир — дни вместо недель; пример — ' + L('СЗ Аст-268', 32147) + ').',
-                'Для снабжения (отладка и согласование — в процессе внедрения): внедряем ограничительный перечень профилей и фурнитуры, единый формат ведомостей на закуп и 1D-раскрой 6 м хлыстов — сейчас согласуем и отлаживаем формат вместе со снабжением, чтобы убрать путаницу, срочные дозакупки и укрупнить партии закупки.',
-                'Для покупателя (уже работает): новый стандарт паспортов и схем сборки картинками — около 20 проверенных паспортов и 10–15 схем (примеры ' + L('СЗ 840', 30985) + ', ' + L('СЗ 872', 31511) + ').'],
-    products: ['<b>Вкладка 1 · Сокращение линейки и упрощение конструктива.</b> Принято принципиальное решение: сокращаем раздутую номенклатуру и уходим от нетехнологичных узлов.',
-               'Пример №1 — двухместная парта 5–7 Smarty: <b>убираем Smarty с бампером (SD2X5-7R)</b> из-за неудобной логистики и проблем с доставкой (объёмный неразборный гнутый пояс-бампер «возит воздух», бьётся при перевозке, громоздкий, без закрытой царги) — <b>остаётся Smarty Plus (SP2X5-7R / СУ.SM.0006)</b>: компактный плоский пояс, жёсткая рама, перфорированная царга 0,8 мм, плотная упаковка и полный комплект КД/паспортов. Все 4 кадра открываются крупно.',
-               'Пример №2 — <b>отказываемся от врезных слотов на партах</b>: практической необходимости нет, лишняя операция врезки и пластиковая деталь. Проверка по ГОСТ: на горизонтальных партах не обязательны нигде (ГОСТ 11015-93 п. 2.6 прямо разрешает без углублений; ГОСТ 35278-2025, ГОСТ 22046-2016, СТ РК EN 1729-1 и СанПиН РК не требуют). Важный нюанс для продаж по <b>наклонным столешницам (RN)</b>: в РФ (ГОСТ 35278-2025 п. 4.1.2) и по СТ РК EN 1729-1 обязательность снята, но в РК при прямой привязке ТЗ к ГОСТ 11015-93 (п. 2.6) место хранения ручек (≥ 115×45×8 мм или Ø ≥ 55 мм) формально обязательно — для таких ТЗ ставим опциональный лоток без врезки в серийные плиты.',
-               'Пример №3 — <b>внедряем брендинг TROYA прямо в конструктив</b> (на примере обновлённого NOMAD на заклёпках): логотип TROYA и номера ростовых групп вырезаются лазером на трубе за один проход без наклеек, а переход на резьбовые заклёпки-гайки убрал головки винтов с лицевой стороны — мебель узнаваема на объектах и защищена от подмен.',
-               '<b>Вкладка 2 · Новые и обновлённые изделия (7).</b> Банкетка (' + L('СЗ Аст-261', 32015) + '), столы Kcell (' + L('СЗ Ал-70', 31697) + '), обновлённый NOMAD на заклёпках с брендингом TROYA (4 винта вместо 8), экспортный комплект ISKU (Рига, 5–7), <b>одноместная разборная кровать КР.UN.0001</b> для реабилитационных центров, соцучреждений, санаториев и общежитий (расчётная оптимизация по ГОСТ 19917: 11 поперечин вместо 14 и изножье одной дугой дали ≈ −16 % себестоимости; полный пакет КД, паспорт и схема сборки уже в PDM), доступная парта ARco Duo и стул 5–7 / 3–5.'],
-    rnd: ['Это главный ответ на вопрос «не оторваны ли конструкторы от реальности»: отдел ведёт полный R&D-цикл — от 3D и расчёта узлов до живого образца и нагрузочных тестов в цехе.',
-          'Отдельное направление R&D — поиск новых технологических решений для типовых узлов: осваиваем лазерную резку трубы под ручную гибку (1 цельная заготовка вместо 4–6 отдельных отрезков — снижение трудозатрат и рост скорости сборки) и отрабатываем интеграцию таких конструкций с лазерной сваркой. На примере боковины банкетки ПФ.UN.0012 — одна заготовка длиной 2120,5 мм с тремя радиусными вырезами R38,5 превращается в цельную боковину; рядом — живые фото цельногнутой опоры со швами лазерной сварки.',
-          'Наверху — обновлённый 38-секундный промо-ролик с главными моментами (включая живой NOMAD с брендингом TROYA, тесты жёсткости и живую нагрузку весом). Ниже — четыре короткие вырезки живых тестов по 16–19 секунд (открываются крупно со звуком): тест жёсткости и нагрузки обновлённого NOMAD, испытание стола Kcell под двойной живой нагрузкой, контрольная сборка покрашенного образца и тест устойчивости опытной парты.',
-          'Внизу — 12 живых кадров в галерее (NOMAD — 5, Kcell — 2, ISKU — 2, Банкетка — 2, лабмебель — 1) плюс 2 живых кадра цельногнутой опоры выше — итого 14 живых кадров с просмотром ← →.'],
-    rules: ['<b>Вкладка 1 · Заявки и 6 правил.</b> Где сегодня мы вместе теряем дни до старта чертежей: у каждого менеджера свой каталог и сайт, а в СЗ пишут цвет «на словах» без RAL, фактуры (глянец/шагрень) и кода ЛДСП; на фото одно, в описании другое; 20 столов под одним наименованием без артикулов; согласование после запуска; пример общежития (заказ 89, КазУТБ) — декор сделали по картинке, на месте мешали вентиляция и свет, перепиливали на объекте.',
-            'Поэтому шесть практических правил: полная СЗ с однозначным цветом и фактурой (RAL + глянец/шагрень, декор ЛДСП и кромка) до старта; запросить у клиента документы здания; правки только через СЗ; реалистичный срок в КП; новое/свет/несущие сначала к нам; на крупном объекте один ответственный с первого дня. А целевая перспектива — единый источник истины на сервере: одна утверждённая и согласованная с производством картотека изделий, из которой работает и приложение-шаблон формирования СЗ для продаж, и берётся актуальная КД для цеха.',
-            '<b>Вкладка 2 · Путь нового изделия.</b> В единый каталог новинка попадает строго по документированной процедуре: Задача → Оценка с производством и снабжением → Опытный образец (цена образца) → ОПИ (опытно-промышленные испытания и приёмка с цехом) → Серия (цена серии) → Единый каталог. Индивидуальный нестандарт идёт отдельным маршрутом через оценку КТО. По образцу делаем при наличии нужной оснастки либо адаптируем под наши возможности; разработка с нуля — отдельный длительный процесс; по светодизайну и несущим конструкциям компетенций нет (нужна лицензия). Пример — «Москва 2.0» (17 позиций: 2 готовы, 5 в работе): сроки только через оценку КТО.'],
-    final: ['Честный итог на ноябрь 2026 и наш общий вектор на 2027 — не «про одну базу», а про продукт, цех и коммерческий результат.',
-            'Уже работает: решения по упрощению линейки (Smarty Plus, отказ от слотов, лазерный брендинг TROYA на NOMAD), живой R&D и лазерная гибка/сварка, около 20 проверенных паспортов и 10–15 схем сборки, агентский учёт 917 СЗ и фундамент KPI.',
-            'В пилотах и разработке: оценка компоновки для логистики с помощью ИИ и расчёт себестоимости для продаж, единый формат документации для снабжения (в процессе отладки и согласования) и ограничительный перечень, ИИ + скрипты для металла и корпуса, пилот «Базис — станок», стык «металл + корпус», единый архив PDM / Базис и задел под 1С.',
-            'В плане на 2027 — единый утверждённый каталог и приложение-шаблон СЗ из одной картотеки на сервере (и для заявок продаж, и для КД в цех, и для связки с 1С). Общий вектор: проще продукт, быстрее расчёт, сильнее производство. У нас одна общая цель — двигаемся в одном направлении! Спасибо, готов ответить на вопросы.']
+    home: ['Коллеги, добрый день. За 15 минут покажу, что технический отдел сделал за полгода, что сейчас проверяем и что это даёт вам.',
+           'Главная мысль одна: мы не просто чертим по заявке — отвечаем за изделие целиком.'],
+    numbers: ['Данные по заявкам — с 22 июня по 22 ноября 2026: 917 служебных записок, 591 — с участием конструкторов. 6 календарных дней — медиана от заявки до готовых чертежей.',
+              'Три причины потерь: искали готовое заново, разный крепёж в чертежах, стык металла и корпуса на памяти сборщиков. По каждой уже идёт работа.'],
+    products: ['Семь изделий. На карточках — фото из цеха и короткие ролики испытаний, открывайте по желанию.',
+               'Новое: собрали опытный образец стула NOMAD на заклёпках, пару к столу.',
+               'Банкетка: боковина из одной трубы с вырезами под гиб вместо четырёх отрезков. Кровать: 11 поперечин вместо 14, себестоимость ниже примерно на 16 %.',
+               'Врезной лоток: на горизонтальных партах не обязателен. В Казахстане место для ручек нужно, если ТЗ ссылается на ГОСТ 11015-93, — тогда ставим.'],
+    nomad: ['Сравнили столы 3–7 группы: SU.NM.0001 с пластинами и SU.NM.0013 на заклёпках с одной стороны. Взяли только изменённые детали: стойки, штанги, пластины, крючки, уголки. Настройки станка одинаковые.',
+            'Труборез: было 60 контуров и 2,19 м реза, стало 53 контура и 2,26 м. Время одинаковое, но теперь в него входят цифры ростовых групп (около 27 с) и знак.',
+            'Листовой лазер: было 58 контуров и 6,9 м реза, стало 22 контура и 1,9 м — ушли четыре пластины и два крючка. Крючки теперь покупные.',
+            'Ушли сверление, резьба М8 и сварка пластин. Добавилась установка 12 заклёпок. Это в секундах не считали.',
+            'Знак: надпись TROYA на двух стойках — 20 врезок и 564 мм реза, знак на одной — 3 врезки и 64 мм. Экономия около 34 с на стол, примерно 9 часов на 1000 столов.',
+            'Испытания пока частичные, внутри цеха.'],
+    base: ['Числа — из портала базы на 22 декабря 2026. Считаем изделия, у которых есть хотя бы один такой документ.',
+           'Проверенных паспортов около 20, схем 10–15 — данные на конец ноября.',
+           'База уже даёт данные для реестров, сертификации и тендерных описаний. Найденные расхождения записываем в реестр и закрываем.'],
+    flow: ['Этикетка: данные о раскрое берём со станка и сразу печатаем. Сам станок работает как работал.',
+           'Статус заказа на станках — это планы. Нужны сеть в цехе и работа ИТ-отдела, сроков не обещаем.',
+           'ИИ: это пилот. Результат всегда проверяет человек.'],
+    rules: ['Шесть просьб. Больше всего времени экономит первая — полная заявка с цветом и фактурой.',
+            'Пример: на объекте декор сделали по картинке, а на месте мешали вентиляция и свет. Пришлось подгонять.'],
+    final: ['Три столбца: работает, проверяем, дальше.',
+            'Честно о слабом: схемы сборки и комплектация. Без снабжения и бухгалтерии мы это не закроем.',
+            'Спасибо. Готов ответить на вопросы.']
   };
 
   const root = document.documentElement;
@@ -2221,34 +1516,15 @@ svg.kdm-arr{width:34px;height:34px;color:var(--orange);stroke-width:2.2}
       { src: 'media/live/nomad_rivet_install.webp', cap: 'Обновлённый NOMAD · установка шестигранной заклёпки-гайки в трубу стойки' },
       { src: 'media/live/nomad_rivet_done.webp', cap: 'Обновлённый NOMAD · заклёпка-гайка установлена заподлицо, без сварки пластин внутри' },
     ],
-    nomad_live: [
-      { src: 'media/live/nomad_live_brand.webp', cap: 'Живой образец NOMAD · лазерный логотип TROYA, окно РГ 7, корзина и жёлтая полиуретановая кромка' },
-      { src: 'media/live/nomad_live_logo.webp', cap: 'Живой образец NOMAD · крупный план фирменного логотипа TROYA на стойке' },
-      { src: 'media/live/nomad_live_rivets_painted.webp', cap: 'Живой образец NOMAD · резьбовые заклёпки-гайки и крепление распорки с внутренней стороны опоры' },
-    ],
     kcell: [
       { src: 'media/live/kcell_painted_frame.webp', cap: 'Стол Kcell · каркас после порошковой окраски' },
       { src: 'media/live/kcell_partition_slot.webp', cap: 'Стол Kcell · новая перегородка: паз в МДФ под пластину с вваренной трубкой' },
     ],
-    lab: [
-      { src: 'media/live/lab_sink_live_1.webp', cap: 'Лабораторная тумба с мойкой · контрольная сборка стыка металла и корпуса в цехе (в процессе сборки)' },
-    ],
-    bending: [
-      { src: 'media/live/bokovina_blank_3d.webp', cap: 'Боковина банкетки ПФ.UN.0012.01.000 · 3D-модель прямой заготовки 2120,5 мм (труба 40×40×1,5) с вырезами под ручную гибку и готовая согнутая боковина' },
-      { src: 'media/live/bokovina_notch_3d.webp', cap: 'Боковина банкетки ПФ.UN.0012.01.000 · крупный план лазерного выреза под ручную гибку (радиус R38,5, технологические перемычки для отжима перед гибкой)' },
-      { src: 'media/live/bend_laser_frame_live.webp', cap: 'Опытный образец вживую · цельногнутая опора из одной трубы после резки под ручную гибку и лазерной сварки' },
-      { src: 'media/live/bend_laser_weld_closeup.webp', cap: 'Узел вживую · стыки после ручной гибки и лазерной сварки: чистый узкий шов и минимум зачистки' },
-    ],
     smarty: [
-      { src: 'media/live/smarty_bumper_sd2.webp', cap: 'УБИРАЕМ · Smarty с бампером (SD2X5-7R, 2-местная 5–7) · объёмный неразборный гнутый пояс-бампер ухудшает логистику и доставку, без передней царги; красным выделены врезные слоты' },
-      { src: 'media/live/smarty_bumper_node.webp', cap: 'УБИРАЕМ · узел пояса-бампера выделен красным · громоздкая пространственная гнутая рама с двумя пластинами, лишние гибы и сварка, сложная упаковка' },
-      { src: 'media/live/smarty_plus_sp2.webp', cap: 'ОСТАВЛЯЕМ · Smarty Plus (SP2X5-7R · СУ.SM.0006, 2-местная 5–7) · компактный плоский пояс, жёсткий разборный каркас и перфорированная царга 0,8 мм; красным выделены слоты, от которых отказываемся' },
-      { src: 'media/live/smarty_slots_top.webp', cap: 'ОТКАЗЫВАЕМСЯ ОТ СЛОТОВ · вид сверху на столешницу 2-местной парты (врезные слоты выделены красным) · убираем лишнюю врезку в столешницу и пластиковую деталь' },
-    ],
-    branding: [
-      { src: 'media/nm_out_0001.webp', cap: 'Было · старый NOMAD: головки винтов снаружи стойки, без фирменного брендинга и маркировки ростовых групп' },
-      { src: 'media/nm_out_0013.webp', cap: 'Стало · обновлённый NOMAD на заклёпках: лазерный логотип TROYA и окно с номером ростовой группы на стойке, чистая лицевая поверхность без винтов' },
-      { src: 'media/nm0013.webp', cap: 'Обновлённый стол NOMAD на заклёпках · общий вид с фирменным брендингом TROYA на стойке' },
+      { src: 'media/live/smarty_bumper_sd2.webp', cap: 'Убираем: Smarty с бампером (SD2X5-7R, 2-местная 5–7) · объёмный неразборный гнутый пояс-бампер ухудшает логистику и доставку, без передней царги; красным выделены врезные слоты' },
+      { src: 'media/live/smarty_bumper_node.webp', cap: 'Убираем: узел пояса-бампера выделен красным · громоздкая пространственная гнутая рама с двумя пластинами, лишние гибы и сварка, сложная упаковка' },
+      { src: 'media/live/smarty_plus_sp2.webp', cap: 'Оставляем: Smarty Plus (SP2X5-7R · СУ.SM.0006, 2-местная 5–7) · компактный плоский пояс, жёсткий разборный каркас и перфорированная царга 0,8 мм; красным выделены слоты, от которых отказываемся' },
+      { src: 'media/live/smarty_slots_top.webp', cap: 'Врезные слоты: вид сверху на столешницу 2-местной парты (врезные слоты выделены красным) · убираем лишнюю врезку в столешницу и пластиковую деталь' },
     ],
     bed: [
       { src: 'media/bed_general.webp', cap: 'Кровать одноместная КР.UN.0001 · разборная под матрас 2000×900 мм (RAL 9016 + ложе МДФ 6 мм) — готова серия для реабилитационных центров, соцучреждений и общежитий' },
@@ -2256,20 +1532,13 @@ svg.kdm-arr{width:34px;height:34px;color:var(--orange);stroke-width:2.2}
       { src: 'media/bed_joint.webp', cap: 'Разъёмный замок «клин — петля» (4 узла) · быстрая сборка без инструмента, плоская укладка при доставке' },
       { src: 'media/bed_assembly.webp', cap: 'Готовая схема сборки картинками в PDM (шаг 1: установка лежака в замок спинки изголовья) — полный комплект с паспортом ПС/РЭ, ТО и КД' },
     ],
+    sign: [
+      { src: 'media/nm0013y_sign.webp', cap: 'Знак TROYA на левой стойке, крупно (3D-модель)' },
+      { src: 'media/nm0013y_left.webp', cap: 'Левая стойка: знак и окно ростовой группы (3D-модель)' },
+      { src: 'media/nm0013y_right.webp', cap: 'Правая стойка: без логотипа (3D-модель)' },
+      { src: 'media/live/nomad_live_logo.webp', cap: 'Первый образец: надпись TROYA, от которой отказались' },
+    ],
   };
-
-  // фильтр фото-коллажа на экране R&D
-  const rndFilters = $('#rndFilters'), rndGal = $('#rndGal');
-  if (rndFilters && rndGal) {
-    const fBtns = rndFilters.querySelectorAll('button');
-    fBtns.forEach(b => b.addEventListener('click', () => {
-      const cat = b.dataset.cat;
-      fBtns.forEach(x => x.setAttribute('aria-pressed', String(x === b)));
-      rndGal.querySelectorAll('.rnd-shot').forEach(el => {
-        el.hidden = cat !== 'all' && el.dataset.cat !== cat;
-      });
-    }));
-  }
 
   // просмотр крупно (одиночный кадр/видео + галерея-коллаж ← → + полноэкранный ползунок NOMAD)
   const vStage = viewer.querySelector('.viewer-stage');
@@ -2315,59 +1584,6 @@ svg.kdm-arr{width:34px;height:34px;color:var(--orange);stroke-width:2.2}
     viewer.showModal();
   }
 
-  function openBaZoom() {
-    galItems = [];
-    vPrev.hidden = vNext.hidden = vCnt.hidden = true;
-    vStage.classList.add('is-light');
-    vBody.textContent = '';
-    vTools.textContent = '';
-
-    const activeBtn = document.querySelector('#nmView button[aria-pressed="true"]');
-    const initView = activeBtn ? activeBtn.dataset.v : 'in';
-    const initX = baRange ? baRange.value : '50';
-
-    const wrap = document.createElement('div');
-    wrap.className = 'ba viewer-ba touched';
-    wrap.style.setProperty('--x', initX + '%');
-    wrap.innerHTML =
-      '<img data-v="in" src="media/nm_in_0013.webp" alt="Стало: заклёпки-гайки в стойке, вид изнутри">' +
-      '<img data-v="out" hidden src="media/nm_out_0013.webp" alt="Стало: окно с номером ростовой группы и знак TROYA, вид снаружи">' +
-      '<div class="ba-was">' +
-        '<img data-v="in" src="media/nm_in_0001.webp" alt="Было: закладные пластины внутри стойки, вид изнутри">' +
-        '<img data-v="out" hidden src="media/nm_out_0001.webp" alt="Было: головки винтов снаружи стойки">' +
-      '</div>' +
-      '<span class="ba-tag l was">Было · пластины</span>' +
-      '<span class="ba-tag r now">Стало · заклёпки</span>' +
-      '<input class="ba-range" type="range" min="0" max="100" value="' + initX + '" aria-label="Сравнение крупно: слева — было, справа — стало">' +
-      '<span class="ba-line" aria-hidden="true"></span>' +
-      '<span class="ba-knob" aria-hidden="true"><svg class="i"><use href="#i-swap"/></svg></span>';
-
-    const rng = wrap.querySelector('.ba-range');
-    rng.addEventListener('input', () => wrap.style.setProperty('--x', rng.value + '%'));
-    function setBaView(v) {
-      wrap.querySelectorAll('[data-v]').forEach(el => { el.hidden = el.dataset.v !== v; });
-      seg.querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.v === v)));
-    }
-
-    const seg = document.createElement('div');
-    seg.className = 'mini-seg';
-    seg.innerHTML = '<button type="button" data-v="in" aria-pressed="true">Изнутри</button><button type="button" data-v="out" aria-pressed="false">Снаружи</button>';
-    seg.querySelectorAll('button').forEach(b => b.addEventListener('click', () => setBaView(b.dataset.v)));
-
-    const btn360 = document.createElement('button');
-    btn360.type = 'button';
-    btn360.className = 'sbtn';
-    btn360.textContent = '360° стол NOMAD';
-    btn360.addEventListener('click', () => openViewer([{ src: 'media/nm0013_360.mp4', cap: 'Обновлённый стол NOMAD на заклёпках · поворот 360° с 3D-модели' }], 0));
-
-    vTools.append(seg, btn360);
-    setBaView(initView);
-    vBody.append(wrap);
-    vCap.textContent = 'Обновлённый NOMAD · сравнение узла высоты: слева было (сварные пластины), справа стало (заклёпки-гайки)';
-    document.querySelectorAll('main video').forEach(v => v.pause());
-    viewer.showModal();
-  }
-
   vPrev.addEventListener('click', e => { e.stopPropagation(); if (galItems.length > 1) { galIdx = (galIdx - 1 + galItems.length) % galItems.length; renderViewerItem(); } });
   vNext.addEventListener('click', e => { e.stopPropagation(); if (galItems.length > 1) { galIdx = (galIdx + 1) % galItems.length; renderViewerItem(); } });
   viewer.addEventListener('keydown', e => {
@@ -2381,12 +1597,6 @@ svg.kdm-arr{width:34px;height:34px;color:var(--orange);stroke-width:2.2}
     if (ot) {
       const tb = document.getElementById(ot.dataset.openTab);
       if (tb) { selectSeg(tb); window.scrollTo({ top: 0, behavior: reduce.matches ? 'auto' : 'smooth' }); }
-      return;
-    }
-    if (e.target.closest('[data-ba-zoom]')) {
-      e.preventDefault();
-      e.stopPropagation();
-      openBaZoom();
       return;
     }
     const g = e.target.closest('[data-gallery]');
