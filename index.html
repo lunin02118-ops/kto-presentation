@@ -931,6 +931,12 @@ svg.kdm-arr{width:34px;height:34px;color:var(--orange);stroke-width:2.2}
 .why .card p{color:var(--muted)}
 .goal{display:flex;flex-wrap:wrap;gap:8px 28px;margin-top:16px;padding:18px 22px;border-radius:var(--r);background:linear-gradient(120deg,var(--navy),var(--blue2));color:#fff}
 .goal b{color:#FFC864}
+.goal.std{display:grid;grid-template-columns:auto 1.35fr 1.1fr 1.1fr;gap:8px 28px;margin-top:14px;padding:12px 22px;font-size:15px;line-height:1.35;align-items:start}
+.goal.std b{display:block;font-size:14px}
+.goal.std .t b{color:#fff;font-size:17px}
+.goal.std button{appearance:none;background:none;border:0;padding:0;margin-left:12px;font:inherit;font-weight:700;color:#fff;text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+@media (max-width:1080px){.goal.std{grid-template-columns:1fr 1fr}}
+@media (max-width:680px){.goal.std{grid-template-columns:1fr;gap:12px}.goal.std button{padding:8px 0}}
 .g4{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
 .it{display:flex;flex-direction:column;gap:8px;padding:0;overflow:hidden}
 .it .vcard{border-radius:0;box-shadow:none}
@@ -1096,9 +1102,9 @@ svg.kdm-arr{width:34px;height:34px;color:var(--orange);stroke-width:2.2}
     <header class="head rise"><h2>Две из трёх заявок проходят через конструкторов</h2>
       <p class="lead">Поэтому скорость отдела — это скорость ваших заказов</p></header>
     <div class="stats">
-      <div class="stat card"><span class="big-num" data-count="917">917</span><span>заявок за пять месяцев, с июня по ноябрь</span></div>
+      <div class="stat card"><span class="big-num" data-count="1126">1126</span><span>заявок за полгода, с 22 июня по 22 декабря</span></div>
       <div class="stat card"><span class="big-num">64 %</span><span>из них — с участием конструкторов</span></div>
-      <div class="stat card"><span class="big-num">6 дней</span><span>обычный срок от заявки до чертежей</span></div>
+      <div class="stat card"><span class="big-num">6 дней</span><span>обычный срок от заявки до чертежей, за последний месяц — 4–5</span></div>
     </div>
     <div class="why">
       <div class="card"><h3>Готовое искали заново</h3><p>Чертежи лежали у каждого свои. Собираем одну базу для всех.</p></div>
@@ -1156,7 +1162,10 @@ svg.kdm-arr{width:34px;height:34px;color:var(--orange);stroke-width:2.2}
         <div class="tx"><h3>Испытания в цехе</h3><p>Как проверяем образцы, коротко</p><div class="btns"><button class="sbtn vid" type="button" data-view="media/live/rnd_promo.mp4" data-sound="1" data-cap="Испытания образцов в цехе">Смотреть, 38 с</button></div></div>
       </article>
     </div>
-    <div class="cutline"><b>Убираем лишнее:</b><span>вместо Smarty с бампером — Smarty Plus</span><span>врезной лоток для ручек — только если его требует ТЗ</span><button class="sbtn" type="button" data-gallery="smarty">Сравнить</button></div>
+    <div class="goal std"><div class="t"><b>Стандартизация</b>меньше разных узлов</div>
+      <div><b>Парты<button type="button" data-gallery="smarty">Сравнить</button></b>Smarty Plus вместо Smarty с бампером</div>
+      <div><b>Столешницы</b>врезной пенал — только на наклонных</div>
+      <div><b>Лабораторная мебель</b>везде круглые врезные ручки</div></div>
   </div>
 </section>
 
@@ -1211,7 +1220,7 @@ svg.kdm-arr{width:34px;height:34px;color:var(--orange);stroke-width:2.2}
       </div>
       <div class="col">
         <div class="card"><h3>Чем уже помогает</h3><ul class="mini"><li>данные для реестров и сертификации</li><li>технические описания для тендеров</li><li>паспорта для покупателя</li><li>готовое изделие не чертим заново</li></ul></div>
-        <div class="card"><h3>Чего не хватает</h3><ul class="mini"><li>3D-моделей у 90 изделий</li><li>проверки: проверено около 20 паспортов и 10–15 схем сборки</li><li>выпуска: из базы в цех начали выдавать в декабре</li></ul></div>
+        <div class="card"><h3>Чего не хватает</h3><ul class="mini"><li>3D-моделей у 90 изделий</li><li>проверки: проверено около 30 паспортов и схем сборки</li><li>выпуска: из базы в цех начали выдавать в декабре</li></ul></div>
       </div>
     </div>
   </div>
@@ -1297,12 +1306,15 @@ svg.kdm-arr{width:34px;height:34px;color:var(--orange);stroke-width:2.2}
   const NOTES = {
     home: ['Коллеги, добрый день. За 15 минут покажу, что технический отдел сделал за полгода, что сейчас проверяем и что это даёт вам.',
            'Главная мысль одна: мы не просто чертим по заявке — отвечаем за изделие целиком.'],
-    numbers: ['Данные по заявкам — с 22 июня по 22 ноября 2026: 917 служебных записок, 591 — с участием конструкторов. 6 календарных дней — медиана от заявки до готовых чертежей.',
+    numbers: ['Данные из Битрикса с 22 июня по 22 декабря 2026: 1 126 служебных записок, 8–9 в рабочий день. С участием конструкторов — 719, это 64 %. В декабре доля выше — 73 %.',
+              '6 календарных дней — половина записок получает чертежи не позже этого срока. Считали 179 записок, где конструкторы отмечают готовность чертежей. За последний месяц — 4–5 дней, но таких записок пока 31.',
               'Три причины потерь: искали готовое заново, разный крепёж в чертежах, стык металла и корпуса на памяти сборщиков. По каждой уже идёт работа.'],
     products: ['Семь изделий. На карточках — фото из цеха и короткие ролики испытаний, открывайте по желанию.',
                'Новое: собрали опытный образец стула NOMAD на заклёпках, пару к столу.',
                'Банкетка: боковина из одной трубы с вырезами под гиб вместо четырёх отрезков. Кровать: 11 поперечин вместо 14, себестоимость ниже примерно на 16 %.',
-               'Врезной лоток: на горизонтальных партах не обязателен. В Казахстане место для ручек нужно, если ТЗ ссылается на ГОСТ 11015-93, — тогда ставим.'],
+               'Стандартизация — три принятых решения. Первое: вместо Smarty с бампером оставляем Smarty Plus.',
+               'Второе: врезной пенал под карандаши и ручки — только на моделях с наклонной столешницей. На горизонтальных он не обязателен: лишняя операция и лишняя деталь.',
+               'Третье: в лабораторной мебели везде круглые врезные ручки вместо разных скоб. Решение принято. Сейчас доводим металл, ручки меняем после правок корпуса.'],
     nomad: ['Сравнили столы 3–7 группы: SU.NM.0001 с пластинами и SU.NM.0013 на заклёпках с одной стороны. Взяли только изменённые детали: стойки, штанги, пластины, крючки, уголки. Настройки станка одинаковые.',
             'Труборез: было 60 контуров и 2,19 м реза, стало 53 контура и 2,26 м. Время одинаковое, но теперь в него входят цифры ростовых групп (около 27 с) и знак.',
             'Листовой лазер: было 58 контуров и 6,9 м реза, стало 22 контура и 1,9 м — ушли четыре пластины и два крючка. Крючки теперь покупные.',
@@ -1310,7 +1322,7 @@ svg.kdm-arr{width:34px;height:34px;color:var(--orange);stroke-width:2.2}
             'Знак: надпись TROYA на двух стойках — 20 врезок и 564 мм реза, знак на одной — 3 врезки и 64 мм. Экономия около 34 с на стол, примерно 9 часов на 1000 столов.',
             'Испытания пока частичные, внутри цеха.'],
     base: ['Числа — из портала базы на 22 декабря 2026. Считаем изделия, у которых есть хотя бы один такой документ.',
-           'Проверенных паспортов около 20, схем 10–15 — данные на конец ноября.',
+           'Проверено около 30 паспортов и схем сборки.',
            'База уже даёт данные для реестров, сертификации и тендерных описаний. Найденные расхождения записываем в реестр и закрываем.'],
     flow: ['Этикетка: данные о раскрое берём со станка и сразу печатаем. Сам станок работает как работал.',
            'Статус заказа на станках — это планы. Нужны сеть в цехе и работа ИТ-отдела, сроков не обещаем.',
@@ -1535,7 +1547,6 @@ svg.kdm-arr{width:34px;height:34px;color:var(--orange);stroke-width:2.2}
     sign: [
       { src: 'media/nm0013y_sign.webp', cap: 'Знак TROYA на левой стойке, крупно (3D-модель)' },
       { src: 'media/nm0013y_left.webp', cap: 'Левая стойка: знак и окно ростовой группы (3D-модель)' },
-      { src: 'media/nm0013y_right.webp', cap: 'Правая стойка: без логотипа (3D-модель)' },
       { src: 'media/live/nomad_live_logo.webp', cap: 'Первый образец: надпись TROYA, от которой отказались' },
     ],
   };
