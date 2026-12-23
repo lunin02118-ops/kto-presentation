@@ -978,6 +978,26 @@ svg.kdm-arr{width:34px;height:34px;color:var(--orange);stroke-width:2.2}
 .base .col{display:grid;gap:16px}
 .base h3{margin-bottom:10px}
 .base p,.base .mini li{color:var(--muted)}
+.art{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.12fr);gap:16px;align-items:stretch}
+.art .card{display:grid;gap:10px;align-content:start}
+.art .code{font-family:var(--f-head,inherit);font-weight:800;font-size:clamp(28px,2.7vw,42px);line-height:1.05;color:var(--navy);letter-spacing:-.01em}
+.art .oldart .code{color:#8A3A12}
+.art p{color:var(--muted);line-height:1.4}
+.art .real{margin-top:4px;padding:14px 16px;border-radius:14px;background:#FFF3DC;color:#4A2E00;display:grid;gap:6px}
+.art .real p{color:inherit}
+.art .cmp td:first-child{font-weight:800;font-size:1.22em;color:var(--blue)}
+.art .cmp td{font-size:1.05em;color:var(--navy)}
+.harm{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:16px}
+.harm .card{padding:16px 20px}
+.harm h3{font-size:18px;margin-bottom:4px}
+.harm p{color:var(--muted);line-height:1.4}
+.goal.dec{display:grid;grid-template-columns:auto repeat(4,auto);justify-content:space-between;align-items:center;gap:8px 24px;padding:14px 22px;font-size:15px;line-height:1.35}
+.goal.dec .code{font-weight:800;font-size:24px;white-space:nowrap}
+.goal.dec b{display:block;font-size:16px}
+#articles.page{padding-top:clamp(24px,2.6vw,36px);padding-bottom:28px}
+#articles .head{margin-bottom:20px}
+@media (max-width:1080px){.art{grid-template-columns:1fr}.goal.dec{grid-template-columns:1fr 1fr;justify-content:start}.goal.dec .code{grid-column:1/-1}}
+@media (max-width:680px){.harm,.goal.dec{grid-template-columns:1fr}}
 .chain{list-style:none;margin:0 0 18px;padding:0;display:grid;grid-template-columns:repeat(5,1fr);gap:10px}
 .chain li{position:relative;padding:14px 12px;border-radius:14px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);font-weight:700;text-align:center}
 .chain li.on{background:var(--orange);border-color:var(--orange);color:var(--navy)}
@@ -1065,9 +1085,10 @@ svg.kdm-arr{width:34px;height:34px;color:var(--orange);stroke-width:2.2}
     <a href="#products"><span class="n">03</span>Новые изделия</a>
     <a href="#nomad"><span class="n">04</span>NOMAD</a>
     <a href="#base"><span class="n">05</span>База изделий</a>
-    <a href="#flow"><span class="n">06</span>Цех и ИИ</a>
-    <a href="#rules"><span class="n">07</span>Ваш заказ</a>
-    <a href="#final"><span class="n">08</span>Итог</a>
+    <a href="#articles"><span class="n">06</span>Артикулы</a>
+    <a href="#flow"><span class="n">07</span>Цех и ИИ</a>
+    <a href="#rules"><span class="n">08</span>Ваш заказ</a>
+    <a href="#final"><span class="n">09</span>Итог</a>
   </nav>
   <button class="tbtn" id="notesBtn" type="button" aria-expanded="false" aria-controls="notes" title="Заметки докладчика (N)"><svg class="i"><use href="#i-notes"/></svg></button>
   <button class="tbtn" id="fsBtn" type="button" title="Во весь экран (F)"><svg class="i"><use href="#i-full"/></svg></button>
@@ -1227,6 +1248,29 @@ svg.kdm-arr{width:34px;height:34px;color:var(--orange);stroke-width:2.2}
 </section>
 
 <!-- 06 -->
+<section class="page" id="articles" data-title="Артикулы">
+  <div class="wrap">
+    <header class="head rise"><h2>Новые артикулы: один номер — одно изделие</h2>
+      <p class="lead">По старому артикулу было не понять, какую именно парту делать</p></header>
+    <div class="art">
+      <div class="card oldart"><span class="stt pl">Было</span><div class="code">П1200А-Sm</div>
+        <p>Парта Smarty, двухместная, 1200×500. Один артикул на все ростовые группы, а вместо высоты в прайсе стоит «Р.Г»</p>
+        <div class="real"><b>Реальная заявка, сентябрь 2026</b><p>120 парт одной строкой: артикул один, высота одна — 760 мм. На деле 45 парт — 6-я ростовая группа, а 75 — 4-я, им нужно 640 мм. Группа дописана в скобках рядом с цветом.</p></div></div>
+      <div class="card"><span class="stt ok">Стало</span>
+        <table class="cmp"><thead><tr><th>Парта Smarty Plus, двухместная</th><th>Ростовые группы</th><th>Высота</th></tr></thead>
+          <tbody><tr><td>SU.SM.0005</td><td>3–5</td><td>580–700 мм</td></tr><tr><td>SU.SM.0004</td><td>4–6</td><td>640–760 мм</td></tr><tr><td>SU.SM.0006</td><td>5–7</td><td>700–820 мм</td></tr></tbody></table>
+        <p>Три парты — три номера. Группа и высота закреплены за номером, дописывать их в заявке не нужно.</p></div>
+    </div>
+    <div class="harm">
+      <div class="card"><h3>При заказе</h3><p>Ростовую группу дописывали вручную. Забыли — уточняем и теряем время</p></div>
+      <div class="card"><h3>В производстве</h3><p>По артикулу не видно, какой каркас резать. Легко сделать не ту высоту</p></div>
+      <div class="card"><h3>Случай не один</h3><p>14 старых артикулов в базе закрывали сразу 29 изделий и комплектов</p></div>
+    </div>
+    <div class="goal dec"><span class="code">SU.SM.0004-89111</span><span><b>SU</b>стол ученический</span><span><b>SM</b>серия Smarty</span><span><b>0004</b>2 места, группы 4–6</span><span><b>89111</b>цвета каркаса, кромки, столешницы</span></div>
+  </div>
+</section>
+
+<!-- 07 -->
 <section class="page dark" id="flow" data-title="Цех и ИИ">
   <div class="wrap">
     <header class="head rise"><h2>Большой шаг к сквозной работе: от конструктора до сборки</h2>
@@ -1240,7 +1284,7 @@ svg.kdm-arr{width:34px;height:34px;color:var(--orange);stroke-width:2.2}
   </div>
 </section>
 
-<!-- 07 -->
+<!-- 08 -->
 <section class="page" id="rules" data-title="Ваш заказ">
   <div class="wrap">
     <header class="head rise"><h2>Как ускорить ваш заказ</h2>
@@ -1256,12 +1300,12 @@ svg.kdm-arr{width:34px;height:34px;color:var(--orange);stroke-width:2.2}
   </div>
 </section>
 
-<!-- 08 -->
+<!-- 09 -->
 <section class="page dark final" id="final" data-title="Итог">
   <div class="wrap">
     <header class="head rise"><h2>Что запомнить</h2></header>
     <div class="g3">
-      <div class="card"><span class="stt ok">Работает</span><ul class="fin"><li>Единая база: 251 изделие</li><li>Этикетки вместе с распилом</li><li>Образцы проверяем в цехе до серии</li></ul></div>
+      <div class="card"><span class="stt ok">Работает</span><ul class="fin"><li>Единая база: 251 изделие</li><li>У каждого изделия свой артикул</li><li>Этикетки вместе с распилом</li><li>Образцы проверяем в цехе до серии</li></ul></div>
       <div class="card"><span class="stt pl">Проверяем</span><ul class="fin"><li>Стол и стул NOMAD на заклёпках</li><li>ИИ в работе конструктора</li><li>Единый формат документов для снабжения — на отладке и согласовании</li></ul></div>
       <div class="card"><span class="stt nx">Дальше, 2027</span><ul class="fin"><li>Стандартное изделие по металлу — в цех в день заявки</li><li>Один утверждённый каталог для всех менеджеров</li><li>Статус заказа на станках</li></ul></div>
     </div>
@@ -1280,7 +1324,7 @@ svg.kdm-arr{width:34px;height:34px;color:var(--orange);stroke-width:2.2}
 <nav class="pager" aria-label="Листание">
   <span class="progress" aria-hidden="true"></span>
   <button class="pbtn prev" type="button" id="prevBtn" aria-label="Предыдущий раздел"><svg class="i"><use href="#i-back"/></svg><span id="prevName">Назад</span></button>
-  <div class="where" id="where" aria-live="polite"><b>01 / 08</b> · Главная</div>
+  <div class="where" id="where" aria-live="polite"><b>01 / 09</b> · Главная</div>
   <button class="pbtn next" type="button" id="nextBtn" aria-label="Следующий раздел"><span id="nextName">Далее</span><svg class="i"><use href="#i-arrow"/></svg></button>
 </nav>
 
@@ -1324,6 +1368,12 @@ svg.kdm-arr{width:34px;height:34px;color:var(--orange);stroke-width:2.2}
     base: ['Числа — из портала базы на 22 декабря 2026. Считаем изделия, у которых есть хотя бы один такой документ.',
            'Проверено около 30 паспортов и схем сборки.',
            'База уже даёт данные для реестров, сертификации и тендерных описаний. Найденные расхождения записываем в реестр и закрываем.'],
+    articles: ['Главная мысль: раньше артикул называл семейство парт, теперь — одно конкретное изделие.',
+               'Пример настоящий, из служебной записки за сентябрь 2026. В строке 120 парт с артикулом П1200А-Sm и высотой 760 мм. 45 парт шестой группы и 75 четвёртой, а четвёртой группе нужна высота 640 мм.',
+               'В другой заявке того же месяца с этим артикулом ростовая группа не указана совсем, только 760 мм.',
+               'То же у Smarty Key: на артикул П1200А-SmK есть два разных паспорта, для групп 3–5 и 4–7.',
+               'Как читать новый артикул: тип, серия, номер изделия, после дефиса пять знаков цвета — верх каркаса, низ каркаса, тип кромки, цвет кромки, столешница. 89111 — серый верх, синий низ, кромка ПВХ и столешница «Бодега белая».',
+               'Артикул с цветом считает портал: он виден в заявке менеджера, в заказе и в ведомости для цеха. Старый артикул остаётся в карточке изделия.'],
     flow: ['Этикетка: данные о раскрое берём со станка и сразу печатаем. Сам станок работает как работал.',
            'Статус заказа на станках — это планы. Нужны сеть в цехе и работа ИТ-отдела, сроков не обещаем.',
            'ИИ: это пилот. Результат всегда проверяет человек.'],
