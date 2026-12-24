@@ -928,6 +928,32 @@ svg.kdm-arr{width:34px;height:34px;color:var(--orange);stroke-width:2.2}
 /* ===== короткая версия, 23.12.2026 ===== */
 .why{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:16px}
 .why .card h3{margin-bottom:8px}
+.mch{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:16px}
+.mch .card{padding:0;overflow:hidden;display:flex;flex-direction:column}
+.mch-m{position:relative;margin:0;height:clamp(220px,calc(100svh - 742px),460px);background:#1B2A5E;overflow:hidden}
+.mch-m>video,.mch-m>img,.mch-g img{width:100%;height:100%;object-fit:cover;display:block}
+.mch-m>video{object-fit:contain}
+.mch-m figcaption{position:absolute;left:0;right:0;bottom:0;padding:22px 16px 10px;background:linear-gradient(transparent,rgba(18,30,74,.94) 55%);color:#fff;font-size:15px;font-weight:700;line-height:1.3}
+.mch-m .zoom{background:rgba(10,26,110,.78);color:#fff}
+.mch-m .zoom:hover{background:var(--orange);color:var(--navy)}
+.mch-g{display:grid;grid-template-columns:1fr;grid-template-rows:2fr 1fr 1fr;gap:4px;background:#fff}
+.mch-g button{border:0;padding:0;margin:0;background:none;cursor:zoom-in;min-width:0;min-height:0;overflow:hidden}
+.mch-play{position:absolute;left:14px;bottom:14px;display:inline-flex;align-items:center;gap:10px;min-height:44px;padding:8px 18px 8px 12px;border:0;border-radius:999px;background:var(--navy);color:#fff;font:inherit;font-size:15px;font-weight:700;cursor:pointer}
+.mch-play:hover{background:var(--blue)}
+.mch-play svg{width:24px;height:24px;fill:currentColor}
+.mch .tx{padding:14px 20px 18px;display:grid;gap:7px;align-content:start}
+.mch .tx p{margin:0;color:var(--muted)}
+.mch-s{display:flex;flex-wrap:wrap;gap:6px 12px;align-items:center;justify-content:space-between;font-size:14px;font-weight:600;color:var(--muted)}
+.viewer-body iframe{width:100%;aspect-ratio:16/9;max-height:82vh;border:0;display:block;background:#000}
+@media (max-width:1480px){.tabs a{font-size:13px;padding:8px 9px;gap:5px}}
+@media (max-width:1080px){.mch{grid-template-columns:1fr}.mch-m{height:auto;aspect-ratio:16/10}.mch-g{aspect-ratio:4/3}}
+.each{display:grid;grid-template-columns:minmax(250px,1fr) 3.4fr;gap:10px 28px;align-items:center;margin-top:16px;padding:14px 22px}
+.each h3{margin:0;font-size:18px}
+.each ol{list-style:none;counter-reset:e;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:10px 20px}
+.each li{counter-increment:e;display:grid;grid-template-columns:30px 1fr;gap:10px;align-items:center;margin:0;line-height:1.3;font-weight:500}
+.each li::before{content:counter(e);display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--blue);color:#fff;font-weight:700;font-size:15px}
+@media (max-width:1080px){.each{grid-template-columns:1fr}.each ol{grid-template-columns:1fr 1fr}}
+@media (max-width:680px){.each ol{grid-template-columns:1fr}#numbers .stat{flex-direction:column;gap:4px}#numbers .stat .big-num{white-space:nowrap}}
 .why .card p{color:var(--muted)}
 .goal{display:flex;flex-wrap:wrap;gap:8px 28px;margin-top:16px;padding:18px 22px;border-radius:var(--r);background:linear-gradient(120deg,var(--navy),var(--blue2));color:#fff}
 .goal b{color:#FFC864}
@@ -1062,6 +1088,20 @@ svg.kdm-arr{width:34px;height:34px;color:var(--orange);stroke-width:2.2}
   #products .lead,#nomad .lead,#articles .lead{font-size:16px;max-width:none}
   .hero.page,#numbers.page{padding-top:22px;padding-bottom:16px}
   .hero .wrap{min-height:calc(100svh - var(--top) - var(--bottom) - 40px)}
+  #machines.page{padding-top:22px;padding-bottom:16px}
+  #machines .head{margin-bottom:16px;max-width:none}
+  #machines .head h2{font-size:clamp(24px,2.3vw,33px);margin:0 0 4px}
+  #machines .lead{font-size:16px;max-width:none}
+  #machines .goal{margin-top:14px;padding:12px 22px}
+  .mch-m{height:clamp(150px,calc(100svh - 500px),400px)}
+  .mch .tx p{font-size:15px;line-height:1.4}
+  #numbers .head{margin-bottom:16px;max-width:none}
+  #numbers .head h2{font-size:clamp(24px,2.3vw,33px);margin:0 0 4px}
+  #numbers .lead{font-size:16px;max-width:none}
+  #numbers .stat{padding:20px 24px}
+  #numbers .big-num{font-size:clamp(44px,4.8vw,72px)}
+  #numbers .why .card{padding:20px 24px}
+  #numbers .each,#numbers .why,#numbers .goal{margin-top:14px}
   .hero-stage{width:min(100%,calc((100svh - 170px) * .885));justify-self:end}
   .g4{gap:12px}
   .it .vcard video,.it .vcard img.still{aspect-ratio:auto;width:100%;height:142px}
@@ -1076,7 +1116,9 @@ svg.kdm-arr{width:34px;height:34px;color:var(--orange);stroke-width:2.2}
 }
 @media (min-width:1081px) and (max-height:830px){
   .path{--h:calc(100svh - var(--top) - var(--bottom) - 122px)}
+  .mch-m{height:clamp(150px,calc(100svh - 472px),400px)}.mch-g{grid-template-columns:1fr 1fr;grid-template-rows:1.3fr 1fr}.mch-g button:first-child{grid-column:1/-1}.mch h3{font-size:16.5px}.mch .tx{padding:11px 18px 13px;gap:5px}.mch-m figcaption{font-size:14px}
   .path-btn{padding:9px 12px}.path-btn strong{font-size:16px}.path-btn small{font-size:13px}
+  #numbers .stat{padding:15px 24px;gap:4px}#numbers .big-num{font-size:clamp(44px,4.2vw,60px)}#numbers .why .card{padding:15px 24px}
   .page .head.head{max-width:none}
   .page .head.head h2{font-size:clamp(24px,2.3vw,33px);margin:0 0 4px}
   .head .lead{font-size:16px;max-width:none}
@@ -1108,13 +1150,16 @@ svg.kdm-arr{width:34px;height:34px;color:var(--orange);stroke-width:2.2}
   .logo2 p{font-size:14px;line-height:1.35}
 }
 @media (min-width:1081px) and (min-height:961px) and (max-height:1120px){
-  .hero.page,#products.page{padding-top:26px;padding-bottom:18px}
+  .hero.page,#products.page,#machines.page{padding-top:26px;padding-bottom:18px}
 }
 @media (min-width:1081px) and (max-height:700px){
   .it .vcard video,.it .vcard img.still{height:70px}
   .nm .ba{height:270px}
   .cmp th,.cmp td{padding-top:2px;padding-bottom:2px}.nm .foot{margin-top:3px}.nm .card:not(.logo2){padding-top:9px;padding-bottom:9px}.logo2 img{height:94px}.logo2 .tx{padding-top:5px;padding-bottom:5px}
   #flow .chain{margin-bottom:12px}#flow .chain li{padding:9px 12px}
+  #numbers .stat{padding:15px 22px;gap:3px}#numbers .big-num{font-size:48px}#numbers .stat span:last-child,#numbers .why p,#numbers .each li,#numbers .goal{font-size:15px;line-height:1.35}
+  #numbers .stats,#numbers .why{gap:12px}#numbers .each,#numbers .why,#numbers .goal{margin-top:10px}
+  #numbers .each{padding:12px 22px}#numbers .each h3{font-size:16px}#numbers .why .card{padding:15px 22px}#numbers .why h3{font-size:16px;margin-bottom:4px}#numbers .goal{padding:12px 22px}
   #flow .card{padding:14px 20px}#flow .g3.two{margin-top:12px}#flow .card p{font-size:15px;line-height:1.4}
   .lab h3{margin:8px 0 4px}.lab-steps li{padding-top:34px;font-size:14px}
 }
@@ -1186,8 +1231,9 @@ svg.kdm-arr{width:34px;height:34px;color:var(--orange);stroke-width:2.2}
     <a href="#base"><span class="n">05</span>Путь изделия</a>
     <a href="#articles"><span class="n">06</span>Артикулы</a>
     <a href="#flow"><span class="n">07</span>Цех и ИИ</a>
-    <a href="#rules"><span class="n">08</span>Ваш заказ</a>
-    <a href="#final"><span class="n">09</span>Итог</a>
+    <a href="#machines"><span class="n">08</span>Модернизация</a>
+    <a href="#rules"><span class="n">09</span>Ваш заказ</a>
+    <a href="#final"><span class="n">10</span>Итог</a>
   </nav>
   <button class="tbtn" id="notesBtn" type="button" aria-expanded="false" aria-controls="notes" title="Заметки докладчика (N)"><svg class="i"><use href="#i-notes"/></svg></button>
   <button class="tbtn" id="fsBtn" type="button" title="Во весь экран (F)"><svg class="i"><use href="#i-full"/></svg></button>
@@ -1226,6 +1272,8 @@ svg.kdm-arr{width:34px;height:34px;color:var(--orange);stroke-width:2.2}
       <div class="stat card"><span class="big-num">64 %</span><span>из них — с участием конструкторов</span></div>
       <div class="stat card"><span class="big-num">6 дней</span><span>обычный срок от заявки до чертежей, за последний месяц — 4–5</span></div>
     </div>
+    <div class="card each"><h3>По каждой заявке с&nbsp;конструктором&nbsp;— как&nbsp;минимум:</h3>
+      <ol><li>проанализировать состав изделия</li><li>подготовить материалы</li><li>подготовить схему сборки</li><li>проверить схему сборки</li></ol></div>
     <div class="why">
       <div class="card"><h3>Готовое искали заново</h3><p>Чертежи лежали у каждого свои. Собираем одну базу для всех.</p></div>
       <div class="card"><h3>Винт не подходил к отверстию</h3><p>Крепёж в чертежах был разный. Теперь он из общей библиотеки.</p></div>
@@ -1382,6 +1430,34 @@ svg.kdm-arr{width:34px;height:34px;color:var(--orange);stroke-width:2.2}
 </section>
 
 <!-- 08 -->
+<section class="page" id="machines" data-title="Модернизация">
+  <div class="wrap">
+    <header class="head rise"><h2>Модернизация: новые станки в обоих цехах</h2>
+      <p class="lead">План на 2027 год: выше производительность и качество, новые конструкции изделий</p></header>
+    <div class="mch">
+      <article class="card">
+        <figure class="mch-m"><video id="mchVideo" src="media/tube_bevel_card.mp4?v=1" poster="media/tube_bevel_poster.webp" muted loop playsinline preload="metadata" aria-label="Анимация: головка трубореза наклоняется, режет трубу под углом, две трубы сходятся без щели"></video>
+          <button class="zoom" type="button" data-view="media/tube_bevel.mp4" data-cap="Труборез с наклонной головой: схема работы" aria-label="Анимация трубореза: открыть крупно"><svg class="i"><use href="#i-full"/></svg></button><figcaption id="mchCap" aria-hidden="true">Труба вращается, головка режет под углом</figcaption></figure>
+        <div class="tx"><div class="mch-s"><span>Цех металлоизделий</span><span class="stt ok">Куплен, ждём поставку</span></div>
+          <h3>Лазерный труборез с наклонной головой</h3><p>Режет профиль под углом: стенки труб сходятся без щели. Такой стык готов под лазерную сварку.</p></div>
+      </article>
+      <article class="card">
+        <figure class="mch-m"><img src="media/live/bend_laser_weld_closeup.webp" alt="Опытный образец опоры из профильной трубы, стыки заварены лазером" loading="lazy" style="object-position:50% 18%">
+          <button class="mch-play" type="button" data-yt="Od7P41kh6SE" data-start="26" data-end="62" data-cap="Робот варит лазером каркас из профильной трубы. Видео: BLM GROUP, YouTube" aria-label="Смотреть видео лазерной сварки"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg><span>Видео сварки</span></button></figure>
+        <div class="tx"><div class="mch-s"><span>Цех металлоизделий</span><span class="stt nx">Планируем закупить</span></div>
+          <h3>Лазерная сварка</h3><p>Меньше греет металл — меньше усадка, точнее размеры. Варит быстрее. На фото — наш опытный образец.</p></div>
+      </article>
+      <article class="card">
+        <figure class="mch-m mch-g"><button type="button" data-gallery="edge" data-idx="0" aria-label="Кромкооблицовочный станок: открыть крупно"><img src="media/live/edge_machine.webp" alt="Кромкооблицовочный станок Nanxing в цехе" loading="lazy"></button>
+          <button type="button" data-gallery="edge" data-idx="1" aria-label="Образец с дуговой ручкой: открыть крупно"><img src="media/live/edge_arc.webp" alt="Образец: дуговая ручка в торце детали" loading="lazy"></button>
+          <button type="button" data-gallery="edge" data-idx="4" aria-label="Образец со скошенным торцом: открыть крупно"><img src="media/live/edge_bevel.webp" alt="Образец: скошенный торец в кромке" loading="lazy"></button></figure>
+        <div class="tx"><div class="mch-s"><span>Цех корпусной мебели</span><span class="stt ok">Уже в цехе</span></div>
+          <h3>Кромкооблицовочный станок Nanxing</h3><p>Ручка прямо в торце детали и скошенный торец — в той же кромке, без накладных ручек.</p></div>
+      </article>
+    </div>
+    <div class="goal"><span><b>Дальше:</b> под эти возможности разработаем новые линейки узлов и конструктивных решений</span></div>
+  </div>
+</section>
 <section class="page" id="rules" data-title="Ваш заказ">
   <div class="wrap">
     <header class="head rise"><h2>Как ускорить ваш заказ</h2>
@@ -1448,6 +1524,7 @@ svg.kdm-arr{width:34px;height:34px;color:var(--orange);stroke-width:2.2}
     home: ['Коллеги, добрый день. За 15 минут покажу, что технический отдел сделал за полгода, что сейчас проверяем и что это даёт вам.',
            'Главная мысль одна: мы не просто чертим по заявке — отвечаем за изделие целиком.'],
     numbers: ['Данные из Битрикса с 22 июня по 22 декабря 2026: 1 126 служебных записок, 8–9 в рабочий день. С участием конструкторов — 719, это 64 %. В декабре доля выше — 73 %.',
+              'Даже если изделие готовое, по каждой такой заявке конструктор как минимум анализирует состав изделия, готовит материалы, готовит и проверяет схему сборки.',
               '6 календарных дней — половина записок получает чертежи не позже этого срока. Считали 179 записок, где конструкторы отмечают готовность чертежей. За последний месяц — 4–5 дней, но таких записок пока 31.',
               'Три причины потерь: искали готовое заново, разный крепёж в чертежах, стык металла и корпуса на памяти сборщиков. По каждой уже идёт работа.'],
     products: ['Семь изделий. На карточках — фото из цеха и короткие ролики испытаний, открывайте по желанию.',
@@ -1476,6 +1553,10 @@ svg.kdm-arr{width:34px;height:34px;color:var(--orange);stroke-width:2.2}
            'Данные о раскрое берём со станка и сразу печатаем. Сам станок работает как работал.',
            'Статус заказа на станках — это планы. Нужны сеть в цехе и работа ИТ-отдела, сроков не обещаем.',
            'ИИ: это пилот. Результат всегда проверяет человек.'],
+    machines: ['Труборез с наклонной головой куплен, ждём поставку. В ролике — схема работы, не чертёж самого станка: обычная головка режет стенку прямо, и в углах стыка остаётся щель. Наклонная даёт скос на всю толщину стенки.',
+               'Лазерную сварку планируем закупить в 2027 году. По данным Miller, на стали около 1,2 мм лазер даёт примерно вдвое меньше тепла, чем обычная сварка. Отсюда меньше усадка и правка.',
+               'Первый опыт есть: опора из одной трубы, стыки заварены лазером, она на фото. Видео по кнопке — чужое оборудование, BLM GROUP, нужен интернет.',
+               'Кромкооблицовочный станок Nanxing уже стоит в корпусном цехе. По фото листаются образцы: дуговая, трапециевидная и фигурная ручка, скошенный торец.'],
     rules: ['Шесть просьб. Больше всего времени экономит первая — полная заявка с цветом и фактурой.',
             'Пример: на объекте декор сделали по картинке, а на месте мешали вентиляция и свет. Пришлось подгонять.'],
     final: ['Три столбца: работает, проверяем, дальше.',
@@ -1551,6 +1632,10 @@ svg.kdm-arr{width:34px;height:34px;color:var(--orange);stroke-width:2.2}
       else if (!v.paused) v.pause();
     });
   }
+
+  // «Модернизация»: подписи к анимации трубореза — текстом страницы, чтобы читались на любом экране
+  const mv = $('#mchVideo'), mc = $('#mchCap'), MC = [[0, 'Труба зажата в патроне'], [1, 'Труба вращается, головка режет под углом'], [6.4, 'Скос готов на всю толщину стенки'], [8.4, 'Две трубы сходятся без щели'], [9.9, 'Лазер варит стык тонким швом'], [11.8, 'Слева обычный рез — щели в углах, справа наклонный — стык закрыт']];
+  mv.addEventListener('timeupdate', () => { const t = mv.currentTime + .1, c = MC.filter(q => q[0] <= t).pop()[1]; if (mc.textContent !== c) mc.textContent = c; });
 
   // ролик «Путь изделия»: главы, пауза, полный экран
   const pv = $('#pathVideo'), pBox = pv.closest('.path-video'), pPlay = $('#pathPlay');
@@ -1715,6 +1800,13 @@ svg.kdm-arr{width:34px;height:34px;color:var(--orange);stroke-width:2.2}
 
   // живые истории-галереи для карточек и вкладки R&D
   const GALLERIES = {
+    edge: [
+      { src: 'media/live/edge_machine.webp', cap: 'Кромкооблицовочный станок Nanxing в цехе корпусной мебели' },
+      { src: 'media/live/edge_arc.webp', cap: 'Образец: дуговая ручка в торце детали' },
+      { src: 'media/live/edge_trap.webp', cap: 'Образец: трапециевидная ручка' },
+      { src: 'media/live/edge_peak.webp', cap: 'Образец: ручка фигурной формы' },
+      { src: 'media/live/edge_bevel.webp', cap: 'Образец: скошенный торец в кромке' },
+    ],
     isku: [
       { src: 'media/live/isku_pair_live.webp', cap: 'Стол и стул по типу ISKU · живой опытный комплект (ростовые группы 5–7)' },
       { src: 'media/live/isku_chair_live.webp', cap: 'Стул по типу ISKU · опытный образец с гнутой фанерой' },
@@ -1770,7 +1862,13 @@ svg.kdm-arr{width:34px;height:34px;color:var(--orange);stroke-width:2.2}
     vStage.classList.remove('is-light');
     vTools.textContent = '';
     vBody.textContent = '';
-    if (/\.mp4$/.test(item.src)) {
+    if (item.yt) {
+      const f = document.createElement('iframe');
+      f.referrerPolicy = 'strict-origin-when-cross-origin';
+      f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen'; f.allowFullscreen = true; f.title = item.cap || 'Видео';
+      f.src = 'https://www.youtube-nocookie.com/embed/' + item.yt + '?autoplay=1&mute=1&rel=0&playsinline=1&start=' + (item.start || 0) + (item.end ? '&end=' + item.end : '');
+      vBody.append(f);
+    } else if (/\.mp4$/.test(item.src)) {
       const v = document.createElement('video');
       Object.assign(v, {
         src: item.src,
@@ -1824,6 +1922,8 @@ svg.kdm-arr{width:34px;height:34px;color:var(--orange);stroke-width:2.2}
       if (list && list.length) openViewer(list, Number(g.dataset.idx || 0));
       return;
     }
+    const y = e.target.closest('[data-yt]');
+    if (y) { e.preventDefault(); openViewer([{ yt: y.dataset.yt, start: y.dataset.start, end: y.dataset.end, cap: y.dataset.cap || '' }], 0); return; }
     const t = e.target.closest('[data-view]');
     if (!t) return;
     e.preventDefault();
