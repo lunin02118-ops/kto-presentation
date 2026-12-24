@@ -937,8 +937,9 @@ svg.kdm-arr{width:34px;height:34px;color:var(--orange);stroke-width:2.2}
 .mch-m .zoom{background:rgba(10,26,110,.78);color:#fff}
 .mch-m .zoom:hover{background:var(--orange);color:var(--navy)}
 .mch-g{display:grid;grid-template-columns:1fr;grid-template-rows:2fr 1fr 1fr;gap:4px;background:#fff}
-.mch-g button{border:0;padding:0;margin:0;background:none;cursor:zoom-in;min-width:0;min-height:0;overflow:hidden}
+.mch-g button:not(.mch-play){border:0;padding:0;margin:0;background:none;cursor:zoom-in;min-width:0;min-height:0;overflow:hidden}
 .mch-play{position:absolute;left:14px;bottom:14px;display:inline-flex;align-items:center;gap:10px;min-height:44px;padding:8px 18px 8px 12px;border:0;border-radius:999px;background:var(--navy);color:#fff;font:inherit;font-size:15px;font-weight:700;cursor:pointer}
+.mch-play.up{top:12px;bottom:auto}
 .mch-play:hover{background:var(--blue)}
 .mch-play svg{width:24px;height:24px;fill:currentColor}
 .mch .tx{padding:14px 20px 18px;display:grid;gap:7px;align-content:start}
@@ -1067,6 +1068,12 @@ svg.kdm-arr{width:34px;height:34px;color:var(--orange);stroke-width:2.2}
 .fin{list-style:none;margin:0;padding:0;display:grid;gap:10px}
 .fin li{padding-left:18px;position:relative;line-height:1.4}
 .fin li::before{content:"";position:absolute;left:0;top:.55em;width:8px;height:8px;border-radius:2px;background:var(--orange)}
+.dbs{display:grid;grid-template-columns:minmax(150px,.8fr) .9fr .8fr 1.25fr 1.25fr;gap:10px 26px;align-items:start;margin-top:16px;padding:18px 24px}
+.dbs h3{align-self:center;font-size:19px}
+.dbs b{display:block;font-family:var(--f-display);font-size:19px;line-height:1.25;color:#FFC864;margin-bottom:3px}
+.dbs span{font-size:15px;line-height:1.4;color:#E6EEFF}
+@media (max-width:1080px){.dbs{grid-template-columns:1fr 1fr}.dbs h3{grid-column:1/-1}}
+@media (max-width:680px){.dbs{grid-template-columns:1fr}}
 .weak{margin-top:16px;padding:16px 20px;border-radius:16px;border:1px solid rgba(245,165,36,.7);color:#fff}
 @media (max-width:1080px){.g4{grid-template-columns:1fr 1fr}.six,.g3,.why{grid-template-columns:1fr 1fr}.nm{grid-template-columns:1fr}.nm .ba{aspect-ratio:4/3}}
 @media (max-width:680px){.six,.g3,.why,.chain{grid-template-columns:1fr}.g4{gap:12px}.it p{font-size:14px}.it .tx{padding:0 12px 14px}.logo2{grid-template-columns:1fr}.logo2 .tx{padding:0 18px 18px}.chain li:not(:last-child)::after{right:50%;top:auto;bottom:-9px;transform:rotate(135deg)}.bars li{grid-template-columns:1fr 44px;gap:6px 12px}.bars li i{grid-column:1/-1;grid-row:2}.nm .ba{aspect-ratio:1/1}.cmp th,.cmp td{padding:10px 6px}}
@@ -1088,6 +1095,7 @@ svg.kdm-arr{width:34px;height:34px;color:var(--orange);stroke-width:2.2}
   #products .lead,#nomad .lead,#articles .lead{font-size:16px;max-width:none}
   .hero.page,#numbers.page{padding-top:22px;padding-bottom:16px}
   .hero .wrap{min-height:calc(100svh - var(--top) - var(--bottom) - 40px)}
+  #final.page{padding-top:28px;padding-bottom:16px}#final .head{margin-bottom:16px}#final .head h2{font-size:clamp(26px,2.6vw,38px)}#final .sign{margin-top:18px}#final .weak,#final .dbs{margin-top:14px}
   #machines.page{padding-top:22px;padding-bottom:16px}
   #machines .head{margin-bottom:16px;max-width:none}
   #machines .head h2{font-size:clamp(24px,2.3vw,33px);margin:0 0 4px}
@@ -1157,6 +1165,7 @@ svg.kdm-arr{width:34px;height:34px;color:var(--orange);stroke-width:2.2}
   .nm .ba{height:270px}
   .cmp th,.cmp td{padding-top:2px;padding-bottom:2px}.nm .foot{margin-top:3px}.nm .card:not(.logo2){padding-top:9px;padding-bottom:9px}.logo2 img{height:94px}.logo2 .tx{padding-top:5px;padding-bottom:5px}
   #flow .chain{margin-bottom:12px}#flow .chain li{padding:9px 12px}
+  #final .card{padding:13px 20px}#final .fin{gap:5px}#final .fin li{font-size:15px;line-height:1.35}#final .weak{padding:9px 20px;margin-top:10px;font-size:15px}#final .dbs{margin-top:10px;padding:11px 20px}.dbs h3,.dbs b{font-size:17px}.dbs span{font-size:14px;line-height:1.35}#final .sign{margin-top:12px}
   #numbers .stat{padding:15px 22px;gap:3px}#numbers .big-num{font-size:48px}#numbers .stat span:last-child,#numbers .why p,#numbers .each li,#numbers .goal{font-size:15px;line-height:1.35}
   #numbers .stats,#numbers .why{gap:12px}#numbers .each,#numbers .why,#numbers .goal{margin-top:10px}
   #numbers .each{padding:12px 22px}#numbers .each h3{font-size:16px}#numbers .why .card{padding:15px 22px}#numbers .why h3{font-size:16px;margin-bottom:4px}#numbers .goal{padding:12px 22px}
@@ -1450,12 +1459,13 @@ svg.kdm-arr{width:34px;height:34px;color:var(--orange);stroke-width:2.2}
       <article class="card">
         <figure class="mch-m mch-g"><button type="button" data-gallery="edge" data-idx="0" aria-label="Кромкооблицовочный станок: открыть крупно"><img src="media/live/edge_machine.webp" alt="Кромкооблицовочный станок Nanxing в цехе" loading="lazy"></button>
           <button type="button" data-gallery="edge" data-idx="1" aria-label="Образец с дуговой ручкой: открыть крупно"><img src="media/live/edge_arc.webp" alt="Образец: дуговая ручка в торце детали" loading="lazy"></button>
-          <button type="button" data-gallery="edge" data-idx="4" aria-label="Образец со скошенным торцом: открыть крупно"><img src="media/live/edge_bevel.webp" alt="Образец: скошенный торец в кромке" loading="lazy"></button></figure>
+          <button type="button" data-gallery="edge" data-idx="4" aria-label="Образец со скошенным торцом: открыть крупно"><img src="media/live/edge_bevel.webp" alt="Образец: скошенный торец в кромке" loading="lazy"></button>
+          <button class="mch-play up" type="button" data-yt="2Ob-OcLjzHA" data-start="12" data-end="94" data-cap="Nanxing NB380: варианты фасадов, станок и образцы. Видео: Nanxing Machinery, YouTube" aria-label="Смотреть видео станка NB380"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg><span>Видео станка</span></button></figure>
         <div class="tx"><div class="mch-s"><span>Цех корпусной мебели</span><span class="stt ok">Уже в цехе</span></div>
-          <h3>Кромкооблицовочный станок Nanxing</h3><p>Ручка прямо в торце детали и скошенный торец — в той же кромке, без накладных ручек.</p></div>
+          <h3>Софтформинг: станок Nanxing NB380</h3><p>Фрезерует профиль и сразу облицовывает кромкой: фасады без накладных ручек, 14&nbsp;форм торца. Плита от&nbsp;18&nbsp;мм.</p></div>
       </article>
     </div>
-    <div class="goal"><span><b>Дальше:</b> под эти возможности разработаем новые линейки узлов и конструктивных решений</span></div>
+    <div class="goal"><span><b>Дальше:</b> разработаем новые узлы под эти станки, а шкафы и тумбы планируем сразу переработать под профильные фасады</span></div>
   </div>
 </section>
 <section class="page" id="rules" data-title="Ваш заказ">
@@ -1478,10 +1488,15 @@ svg.kdm-arr{width:34px;height:34px;color:var(--orange);stroke-width:2.2}
   <div class="wrap">
     <header class="head rise"><h2>Что запомнить</h2></header>
     <div class="g3">
-      <div class="card"><span class="stt ok">Работает</span><ul class="fin"><li>Единая база: 251 изделие</li><li>У каждого изделия свой артикул</li><li>Этикетки вместе с распилом</li><li>Образцы проверяем в цехе до серии</li></ul></div>
-      <div class="card"><span class="stt pl">Проверяем</span><ul class="fin"><li>Стол и стул NOMAD на заклёпках</li><li>ИИ в работе конструктора</li><li>Единый формат документов для снабжения — на отладке и согласовании</li></ul></div>
-      <div class="card"><span class="stt nx">Дальше, 2027</span><ul class="fin"><li>Стандартное изделие по металлу — в цех в день заявки</li><li>Один утверждённый каталог для всех менеджеров</li><li>Статус заказа на станках</li></ul></div>
+      <div class="card"><span class="stt ok">Работает</span><ul class="fin"><li>Единая база изделий</li><li>У каждого изделия свой артикул</li><li>Этикетки вместе с распилом</li><li>Образцы проверяем в цехе до серии</li></ul></div>
+      <div class="card"><span class="stt pl">Проверяем</span><ul class="fin"><li>Единый формат заявки: собирается через сайт. Следом — документы для снабжения</li><li>Стол и стул NOMAD на заклёпках</li><li>ИИ в работе конструктора</li></ul></div>
+      <div class="card"><span class="stt nx">Дальше, 2027</span><ul class="fin"><li>Перенести в базу остальные изделия</li><li>Стандартное изделие по металлу — в цех в день заявки</li><li>Один утверждённый каталог для всех менеджеров</li><li>Статус заказа на станках</li></ul></div>
     </div>
+    <div class="card dbs"><h3>База изделий сейчас</h3>
+      <div><b>85–90&nbsp;%</b><span>готова структура. Осталось перенести изделия</span></div>
+      <div><b>30&nbsp;%</b><span>наработанных изделий уже внесено</span></div>
+      <div><b>КТП и ЕРПТ</b><span>данные для реестров уже выдаём: артикулы, ведомости, схемы</span></div>
+      <div><b>В цех — частями</b><span>чертежи ещё проверяем, запуск под контролем конструкторов</span></div></div>
     <p class="weak"><b>Слабое место — бумага:</b> схемы сборки и комплектация. Здесь ещё много работы вместе со снабжением и бухгалтерией.</p>
     <div class="sign"><b>Лунин В.И.</b><br>Руководитель технического отдела, ТОО «Компания TROYA»</div>
   </div>
@@ -1556,10 +1571,15 @@ svg.kdm-arr{width:34px;height:34px;color:var(--orange);stroke-width:2.2}
     machines: ['Труборез с наклонной головой куплен, ждём поставку. В ролике — схема работы, не чертёж самого станка: обычная головка режет стенку прямо, и в углах стыка остаётся щель. Наклонная даёт скос на всю толщину стенки.',
                'Лазерную сварку планируем закупить в 2027 году. По данным Miller, на стали около 1,2 мм лазер даёт примерно вдвое меньше тепла, чем обычная сварка. Отсюда меньше усадка и правка.',
                'Первый опыт есть: опора из одной трубы, стыки заварены лазером, она на фото. Видео по кнопке — чужое оборудование, BLM GROUP, нужен интернет.',
-               'Кромкооблицовочный станок Nanxing уже стоит в корпусном цехе. По фото листаются образцы: дуговая, трапециевидная и фигурная ручка, скошенный торец.'],
+               'Nanxing NB380 — кромкооблицовочный станок для софтформинга, уже стоит в корпусном цехе. По данным производителя: 14 форм торца, плита для софтформинга 18–25 мм, кромка ПВХ 0,5–0,6 мм, деталь от 300×150 мм, подача 8 м/мин.',
+               'Профильная ручка — это форма самого торца фасада, накладная или врезная ручка не нужна. Линейку шкафов и тумб сейчас перерабатываем, поэтому планируем сразу учесть этот станок.'],
     rules: ['Шесть просьб. Больше всего времени экономит первая — полная заявка с цветом и фактурой.',
             'Пример: на объекте декор сделали по картинке, а на месте мешали вентиляция и свет. Пришлось подгонять.'],
     final: ['Три столбца: работает, проверяем, дальше.',
+            'Начинаем с единого формата заявки. Инструмент для неё — сервис на сайте: менеджер выбирает изделие и цвета, заявка собирается сама. После заявки — единые документы для снабжения.',
+            'База данных: структура готова процентов на 85–90. Осталось заполнение, то есть перенос изделий. Внесено примерно 30 % наработанных.',
+            'По внесённым изделиям уже есть артикулы, ведомости материалов и часть схем сборки. Поэтому данные для реестра казахстанских товаропроизводителей (КТП) и Евразийского реестра промышленных товаров (ЕРПТ) выдаём быстро, даже по черновым изделиям.',
+            'Чертежи проверены не до конца и не испытаны производством. В работу отдаём малыми партиями, под строгим контролем конструкторов.',
             'Честно о слабом: схемы сборки и комплектация. Без снабжения и бухгалтерии мы это не закроем.',
             'Спасибо. Готов ответить на вопросы.']
   };
@@ -1801,7 +1821,7 @@ svg.kdm-arr{width:34px;height:34px;color:var(--orange);stroke-width:2.2}
   // живые истории-галереи для карточек и вкладки R&D
   const GALLERIES = {
     edge: [
-      { src: 'media/live/edge_machine.webp', cap: 'Кромкооблицовочный станок Nanxing в цехе корпусной мебели' },
+      { src: 'media/live/edge_machine.webp', cap: 'Станок для софтформинга Nanxing NB380 в цехе корпусной мебели' },
       { src: 'media/live/edge_arc.webp', cap: 'Образец: дуговая ручка в торце детали' },
       { src: 'media/live/edge_trap.webp', cap: 'Образец: трапециевидная ручка' },
       { src: 'media/live/edge_peak.webp', cap: 'Образец: ручка фигурной формы' },
