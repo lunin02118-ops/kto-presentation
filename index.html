@@ -6,7 +6,7 @@
 <meta name="robots" content="noindex, nofollow">
 <title>Технический отдел TROYA</title>
 <meta name="claude:viewport-fit-sides" content="cover">
-<meta name="description" content="Технический отдел TROYA: новые изделия, единая база, цех и ИИ — коротко для продаж.">
+<meta name="description" content="Технический отдел TROYA: новые изделия, путь изделия от модели до цеха, цех и ИИ — коротко для продаж.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700&family=Unbounded:wght@600;700;800&display=swap" rel="stylesheet">
@@ -974,10 +974,26 @@ svg.kdm-arr{width:34px;height:34px;color:var(--orange);stroke-width:2.2}
 .bars i::before{content:"";display:block;height:100%;width:calc(var(--w) * 1%);background:linear-gradient(90deg,var(--blue2),var(--blue));border-radius:7px}
 .is-active .bars i::before{animation:growX 1s var(--ease) both .25s;transform-origin:left}
 .bars b{text-align:right;color:var(--navy);font-variant-numeric:tabular-nums}
-.base{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:16px;align-items:start}
-.base .col{display:grid;gap:16px}
-.base h3{margin-bottom:10px}
-.base p,.base .mini li{color:var(--muted)}
+#base .wrap{max-width:1500px}
+.path{--h:calc(100svh - var(--top) - var(--bottom) - 330px);display:grid;grid-template-columns:minmax(230px,1fr) minmax(0,calc(var(--h) * 1.7778));gap:18px;align-items:center}
+.path-list{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.path-btn{position:relative;overflow:hidden;width:100%;min-height:44px;display:grid;grid-template-columns:32px minmax(0,1fr);gap:12px;align-items:center;padding:12px 14px;text-align:left;font:inherit;color:var(--navy);background:#fff;border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow);cursor:pointer;transition:background-color .25s,color .25s}
+.path-btn b{width:32px;height:32px;border-radius:50%;display:grid;place-items:center;background:var(--ice);color:var(--navy);font-size:15px}
+.path-btn strong{display:block;font-size:17px;line-height:1.2}
+.path-btn small{display:block;margin-top:3px;font-size:14px;line-height:1.3;color:var(--muted)}
+.path-btn::after{content:"";position:absolute;left:0;right:0;bottom:0;height:4px;background:var(--orange);transform:scaleX(var(--p,0));transform-origin:0 50%}
+.path-btn:hover{background:var(--ice)}
+.path-btn[aria-current]{background:var(--navy);color:#fff;border-color:var(--navy)}
+.path-btn[aria-current] b{background:var(--orange)}
+.path-btn[aria-current] small{color:var(--sky)}
+.path-video{position:relative;margin:0;aspect-ratio:16/9;border-radius:var(--r);overflow:hidden;background:var(--navy);box-shadow:var(--shadow)}
+.path-video video{display:block;width:100%;height:100%;object-fit:contain}
+.path-play{position:absolute;inset:0;border:0;background:none;cursor:pointer;display:grid;place-items:center}
+.path-play::before{content:"";width:84px;height:84px;border-radius:50%;background:var(--orange) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M9 6.5v11l9-5.5z' fill='%230A1A6E'/%3E%3C/svg%3E") center/56px no-repeat;box-shadow:0 10px 30px rgba(10,26,110,.45);opacity:0;transition:opacity .2s}
+.path-video.is-paused .path-play::before{opacity:1}
+.path-video .zoom{top:auto;bottom:10px;background:rgba(255,255,255,.92);box-shadow:0 4px 12px rgba(10,26,110,.18)}
+@media (max-width:1080px){.path{grid-template-columns:minmax(0,1fr);gap:14px}.path-video{order:-1}.path-list{grid-template-columns:repeat(auto-fit,minmax(150px,1fr))}.path-btn small{display:none}.path-btn{padding:8px 12px}.path-play::before{width:60px;height:60px;background-size:40px}}
+@media (max-width:480px){.path-list{grid-template-columns:1fr 1fr;gap:8px}.path-btn{grid-template-columns:26px minmax(0,1fr);gap:8px;padding:8px 10px}.path-btn b{width:26px;height:26px;font-size:13px}.path-btn strong{font-size:15px}}
 .art{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.12fr);gap:16px;align-items:stretch}
 .art .card{display:grid;gap:10px;align-content:start}
 .art .code{font-family:var(--f-head,inherit);font-weight:800;font-size:clamp(28px,2.7vw,42px);line-height:1.05;color:var(--navy);letter-spacing:-.01em}
@@ -1016,11 +1032,16 @@ svg.kdm-arr{width:34px;height:34px;color:var(--orange);stroke-width:2.2}
 .fin li{padding-left:18px;position:relative;line-height:1.4}
 .fin li::before{content:"";position:absolute;left:0;top:.55em;width:8px;height:8px;border-radius:2px;background:var(--orange)}
 .weak{margin-top:16px;padding:16px 20px;border-radius:16px;border:1px solid rgba(245,165,36,.7);color:#fff}
-@media (max-width:1080px){.g4{grid-template-columns:1fr 1fr}.six,.g3,.why{grid-template-columns:1fr 1fr}.nm,.base{grid-template-columns:1fr}.nm .ba{aspect-ratio:4/3}}
+@media (max-width:1080px){.g4{grid-template-columns:1fr 1fr}.six,.g3,.why{grid-template-columns:1fr 1fr}.nm{grid-template-columns:1fr}.nm .ba{aspect-ratio:4/3}}
 @media (max-width:680px){.six,.g3,.why,.chain{grid-template-columns:1fr}.g4{gap:12px}.it p{font-size:14px}.it .tx{padding:0 12px 14px}.logo2{grid-template-columns:1fr}.logo2 .tx{padding:0 18px 18px}.chain li:not(:last-child)::after{right:50%;top:auto;bottom:-9px;transform:rotate(135deg)}.bars li{grid-template-columns:1fr 44px;gap:6px 12px}.bars li i{grid-column:1/-1;grid-row:2}.nm .ba{aspect-ratio:1/1}.cmp th,.cmp td{padding:10px 6px}}
 @media (max-width:430px){.g4{grid-template-columns:1fr}}
 /* невысокий экран (ноутбук 1440×900, 1366×768): каждый экран без прокрутки, 24.12.2026 */
 @media (min-width:1081px) and (max-height:960px){
+  #base.page{padding-top:22px;padding-bottom:16px}
+  #base .head{margin-bottom:16px;max-width:none}
+  #base .head h2{font-size:clamp(24px,2.3vw,33px);margin:0 0 4px}
+  #base .lead{font-size:16px;max-width:none}
+  .path{--h:calc(100svh - var(--top) - var(--bottom) - 134px)}
   #products.page,#nomad.page,#articles.page{padding-top:22px;padding-bottom:16px}
   #products .head,#nomad .head,#articles .head{margin-bottom:16px;max-width:none}
   #products .head h2,#nomad .head h2,#articles .head h2{font-size:clamp(24px,2.3vw,33px);margin:0 0 4px}
@@ -1039,6 +1060,8 @@ svg.kdm-arr{width:34px;height:34px;color:var(--orange);stroke-width:2.2}
   .cutline{margin-top:12px;padding:10px 18px;gap:4px 18px}
 }
 @media (min-width:1081px) and (max-height:830px){
+  .path{--h:calc(100svh - var(--top) - var(--bottom) - 122px)}
+  .path-btn{padding:9px 12px}.path-btn strong{font-size:16px}.path-btn small{font-size:13px}
   .page .head.head{max-width:none}
   .page .head.head h2{font-size:clamp(24px,2.3vw,33px);margin:0 0 4px}
   .head .lead{font-size:16px;max-width:none}
@@ -1134,7 +1157,7 @@ svg.kdm-arr{width:34px;height:34px;color:var(--orange);stroke-width:2.2}
     <a href="#numbers"><span class="n">02</span>Где мы сейчас</a>
     <a href="#products"><span class="n">03</span>Новые изделия</a>
     <a href="#nomad"><span class="n">04</span>NOMAD</a>
-    <a href="#base"><span class="n">05</span>База изделий</a>
+    <a href="#base"><span class="n">05</span>Путь изделия</a>
     <a href="#articles"><span class="n">06</span>Артикулы</a>
     <a href="#flow"><span class="n">07</span>Цех и ИИ</a>
     <a href="#rules"><span class="n">08</span>Ваш заказ</a>
@@ -1279,20 +1302,15 @@ svg.kdm-arr{width:34px;height:34px;color:var(--orange);stroke-width:2.2}
 </section>
 
 <!-- 05 -->
-<section class="page" id="base" data-title="База изделий">
+<section class="page" id="base" data-title="Путь изделия">
   <div class="wrap">
-    <header class="head rise"><h2>Единая база: изделия внесены, теперь проверяем</h2>
-      <p class="lead">Цель — полный комплект на каждое изделие, от модели до паспорта</p></header>
-    <div class="base">
-      <div class="card">
-        <h3>Что уже внесено, изделий</h3>
-        <ul class="bars"><li><span>Карточка изделия</span><i style="--w:100.0"></i><b>251</b></li><li><span>3D-модель</span><i style="--w:64.1"></i><b>161</b></li><li><span>Сборочный чертёж</span><i style="--w:58.6"></i><b>147</b></li><li><span>Паспорт</span><i style="--w:56.2"></i><b>141</b></li><li><span>Схема сборки</span><i style="--w:50.6"></i><b>127</b></li><li><span>Расчёт себестоимости</span><i style="--w:50.6"></i><b>127</b></li><li><span>Файлы для трубореза</span><i style="--w:43.8"></i><b>110</b></li></ul>
-        <p class="foot">На 22 декабря 2026. Внесено — ещё не значит проверено.</p>
-      </div>
-      <div class="col">
-        <div class="card"><h3>Чем уже помогает</h3><ul class="mini"><li>данные для реестров и сертификации</li><li>технические описания для тендеров</li><li>паспорта для покупателя</li><li>готовое изделие не чертим заново</li></ul></div>
-        <div class="card"><h3>Чего не хватает</h3><ul class="mini"><li>3D-моделей у 90 изделий</li><li>проверки: проверено около 30 паспортов и схем сборки</li><li>выпуска: из базы в цех начали выдавать в декабре</li></ul></div>
-      </div>
+    <header class="head rise"><h2>Путь одного изделия: от модели до цеха</h2>
+      <p class="lead">Настоящие экраны на примере парты Wave, заказчик вымышленный</p></header>
+    <div class="path">
+      <ol class="path-list" aria-label="Главы ролика"><li><button class="path-btn" type="button" data-t="0"><b>1</b><span><strong>Конструктор</strong><small>Модель, чертежи и ведомости одной кнопкой</small></span></button></li><li><button class="path-btn" type="button" data-t="51.3"><b>2</b><span><strong>База</strong><small>Всё об изделии в одном месте</small></span></button></li><li><button class="path-btn" type="button" data-t="69"><b>3</b><span><strong>Менеджер</strong><small>Находит изделие и документы для клиента</small></span></button></li><li><button class="path-btn" type="button" data-t="91.3"><b>4</b><span><strong>Заявка</strong><small>Количество, цвет и декор</small></span></button></li><li><button class="path-btn" type="button" data-t="117.33"><b>5</b><span><strong>Производство</strong><small>Архив для цеха на весь заказ</small></span></button></li></ol>
+      <figure class="path-video"><video id="pathVideo" src="media/product_path.mp4" poster="media/product_path_poster.webp" muted playsinline preload="metadata" aria-label="Ролик: путь одного изделия от 3D-модели до архива для цеха"></video>
+        <button class="path-play" id="pathPlay" type="button" aria-label="Пауза"></button>
+        <button class="zoom" id="pathFull" type="button" aria-label="Ролик во весь экран"><svg class="i"><use href="#i-full"/></svg></button></figure>
     </div>
   </div>
 </section>
@@ -1415,9 +1433,10 @@ svg.kdm-arr{width:34px;height:34px;color:var(--orange);stroke-width:2.2}
             'Ушли сверление, резьба М8 и сварка пластин. Добавилась установка 12 заклёпок. Это в секундах не считали.',
             'Знак: надпись TROYA на двух стойках — 20 врезок и 564 мм реза, знак на одной — 3 врезки и 64 мм. Экономия около 34 с на стол, примерно 9 часов на 1000 столов.',
             'Испытания пока частичные, внутри цеха.'],
-    base: ['Числа — из портала базы на 22 декабря 2026. Считаем изделия, у которых есть хотя бы один такой документ.',
-           'Проверено около 30 паспортов и схем сборки.',
-           'База уже даёт данные для реестров, сертификации и тендерных описаний. Найденные расхождения записываем в реестр и закрываем.'],
+    base: ['Ролик идёт две с половиной минуты без звука. Кнопки слева открывают нужную главу, щелчок по ролику ставит паузу.',
+           'Экраны настоящие, на примере парты Wave. Заказчик вымышленный, пробную заявку после съёмки удалили.',
+           'Договор между заявкой и производством пока идёт через Битрикс, не через портал.',
+           'В базу на 22 декабря 2026 внесено 251 изделие. Выпущено пока одно, остальные проверяем.'],
     articles: ['Главная мысль: раньше артикул называл семейство парт, теперь — одно конкретное изделие.',
                'Пример настоящий, из служебной записки за сентябрь 2026. В строке 120 парт с артикулом П1200А-Sm и высотой 760 мм. 45 парт шестой группы и 75 четвёртой, а четвёртой группе нужна высота 640 мм.',
                'В другой заявке того же месяца с этим артикулом ростовая группа не указана совсем, только 760 мм.',
@@ -1502,6 +1521,30 @@ svg.kdm-arr{width:34px;height:34px;color:var(--orange);stroke-width:2.2}
       else if (!v.paused) v.pause();
     });
   }
+
+  // ролик «Путь изделия»: главы, пауза, полный экран
+  const pv = $('#pathVideo'), pBox = pv.closest('.path-video'), pPlay = $('#pathPlay');
+  const pBtns = Array.from(document.querySelectorAll('.path-btn')), pT = pBtns.map(b => Number(b.dataset.t));
+  function pathMark() {
+    const t = pv.currentTime + .05, end = pv.duration || 150;
+    pBtns.forEach((b, k) => {
+      const a = pT[k], z = k + 1 < pT.length ? pT[k + 1] : end;
+      b.style.setProperty('--p', Math.max(0, Math.min(1, (t - a) / (z - a))).toFixed(3));
+      if (t >= a && (t < z || k === pT.length - 1)) b.setAttribute('aria-current', 'true'); else b.removeAttribute('aria-current');
+    });
+  }
+  function pathState() { pBox.classList.toggle('is-paused', pv.paused); pPlay.setAttribute('aria-label', pv.paused ? 'Смотреть' : 'Пауза'); }
+  const pathPlay = () => { const p = pv.play(); if (p) p.catch(() => {}); };
+  pBtns.forEach((b, k) => b.addEventListener('click', () => { pv.currentTime = pT[k]; pathMark(); pathPlay(); }));
+  pPlay.addEventListener('click', () => { if (pv.paused) pathPlay(); else pv.pause(); });
+  $('#pathFull').addEventListener('click', () => {
+    if (pv.requestFullscreen) pv.requestFullscreen().catch(() => {});
+    else if (pv.webkitEnterFullscreen) pv.webkitEnterFullscreen();
+  });
+  ['timeupdate', 'seeked', 'loadedmetadata'].forEach(n => pv.addEventListener(n, pathMark));
+  ['play', 'pause', 'ended'].forEach(n => pv.addEventListener(n, pathState));
+  if (reduce.matches) pPlay.hidden = true;
+  pathMark(); pathState();
 
   // заметки докладчика
   const notes = $('#notes'), notesBtn = $('#notesBtn');
