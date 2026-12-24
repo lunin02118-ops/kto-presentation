@@ -1535,8 +1535,37 @@ svg.kdm-arr{width:34px;height:34px;color:var(--orange);stroke-width:2.2}
   }
   function pathState() { pBox.classList.toggle('is-paused', pv.paused); pPlay.setAttribute('aria-label', pv.paused ? 'Смотреть' : 'Пауза'); }
   const pathPlay = () => { const p = pv.play(); if (p) p.catch(() => {}); };
-  pBtns.forEach((b, k) => b.addEventListener('click', () => { pv.currentTime = pT[k]; pathMark(); pathPlay(); }));
-  pPlay.addEventListener('click', () => { if (pv.paused) pathPlay(); else pv.pause(); });
+  // ролик целиком загружается заранее в память, чтобы главы открывались сразу; не вышло — играет с сайта, как обычно
+  const pSrc = pv.getAttribute('src');
+  let pBlob = '', pReady = false, pGoal = 0;
+  function pathSwap(t, play) {
+    pReady = true; pGoal = t;
+    if (pv.currentTime > 0) pv.removeAttribute('poster');
+    pv.addEventListener('loadedmetadata', () => { pv.currentTime = pGoal; pathMark(); if (play) pathPlay(); }, { once: true });
+    pv.src = pBlob;
+  }
+  pv.addEventListener('error', () => {
+    if (!pBlob || pv.getAttribute('src') !== pBlob) return;
+    pBlob = ''; pReady = false; pv.src = pSrc; pv.currentTime = pGoal;
+  });
+  function pathLoad() {
+    if (navigator.connection && navigator.connection.saveData) return;
+    fetch(pSrc).then(r => { if (!r.ok) throw new Error(r.status); return r.blob(); }).then(b => {
+      pBlob = URL.createObjectURL(b);
+      if (!pages[cur].contains(pv)) pathSwap(pv.currentTime, false);
+    }).catch(() => {});
+  }
+  if (/^http/.test(location.protocol)) window.addEventListener('load', () => setTimeout(pathLoad, 800));
+  pBtns.forEach((b, k) => b.addEventListener('click', () => {
+    pGoal = pT[k];
+    if (pBlob && !pReady) { pathSwap(pT[k], true); return; }
+    pv.currentTime = pT[k]; pathMark(); pathPlay();
+  }));
+  pPlay.addEventListener('click', () => {
+    if (!pv.paused) pv.pause();
+    else if (pBlob && !pReady) pathSwap(pv.ended ? 0 : pv.currentTime, true);
+    else pathPlay();
+  });
   $('#pathFull').addEventListener('click', () => {
     if (pv.requestFullscreen) pv.requestFullscreen().catch(() => {});
     else if (pv.webkitEnterFullscreen) pv.webkitEnterFullscreen();
