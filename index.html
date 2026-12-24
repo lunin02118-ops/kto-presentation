@@ -1019,6 +1019,56 @@ svg.kdm-arr{width:34px;height:34px;color:var(--orange);stroke-width:2.2}
 @media (max-width:1080px){.g4{grid-template-columns:1fr 1fr}.six,.g3,.why{grid-template-columns:1fr 1fr}.nm,.base{grid-template-columns:1fr}.nm .ba{aspect-ratio:4/3}}
 @media (max-width:680px){.six,.g3,.why,.chain{grid-template-columns:1fr}.g4{gap:12px}.it p{font-size:14px}.it .tx{padding:0 12px 14px}.logo2{grid-template-columns:1fr}.logo2 .tx{padding:0 18px 18px}.chain li:not(:last-child)::after{right:50%;top:auto;bottom:-9px;transform:rotate(135deg)}.bars li{grid-template-columns:1fr 44px;gap:6px 12px}.bars li i{grid-column:1/-1;grid-row:2}.nm .ba{aspect-ratio:1/1}.cmp th,.cmp td{padding:10px 6px}}
 @media (max-width:430px){.g4{grid-template-columns:1fr}}
+/* невысокий экран (ноутбук 1440×900, 1366×768): каждый экран без прокрутки, 24.12.2026 */
+@media (min-width:1081px) and (max-height:960px){
+  #products.page,#nomad.page,#articles.page{padding-top:22px;padding-bottom:16px}
+  #products .head,#nomad .head,#articles .head{margin-bottom:16px;max-width:none}
+  #products .head h2,#nomad .head h2,#articles .head h2{font-size:clamp(24px,2.3vw,33px);margin:0 0 4px}
+  #products .lead,#nomad .lead,#articles .lead{font-size:16px;max-width:none}
+  .hero .wrap{min-height:calc(100svh - var(--top) - var(--bottom) - 40px)}
+  .hero-stage{width:min(100%,calc((100svh - 170px) * .885));justify-self:end}
+  .g4{gap:12px}
+  .it .vcard video,.it .vcard img.still{aspect-ratio:auto;width:100%;height:146px}
+  .it .tx{padding:0 14px 12px;gap:4px}
+  .it p{font-size:14px;line-height:1.35}
+  .it .sbtn{min-height:32px}
+  .goal.std{margin-top:12px;padding:10px 20px;font-size:14px}
+  .nm .ba{aspect-ratio:auto;height:clamp(300px,calc(100svh - 372px),492px)}
+  .nm .card:not(.logo2){padding-top:14px;padding-bottom:14px}
+  .logo2 img{height:158px}
+  .cutline{margin-top:12px;padding:10px 18px;gap:4px 18px}
+}
+@media (min-width:1081px) and (max-height:830px){
+  .page .head.head{max-width:none}
+  .page .head.head h2{font-size:clamp(24px,2.3vw,33px);margin:0 0 4px}
+  .head .lead{font-size:16px;max-width:none}
+  .it .vcard video,.it .vcard img.still{height:clamp(78px,calc((100svh - 512px) / 2),146px)}
+  .it{gap:4px}
+  .it h3{font-size:16px}
+  .it p{font-size:13px;line-height:1.3}
+  .it .tx{padding:0 12px 9px;gap:2px}
+  .it .sbtn{min-height:28px;padding-top:3px;padding-bottom:3px}
+  .page.page,#products.page,#nomad.page,#articles.page{padding-top:16px;padding-bottom:12px}
+  .page .head.head,#products .head,#nomad .head,#articles .head{margin-bottom:10px}
+  .art,.harm{gap:12px}
+  .art .card{padding:14px 18px;gap:6px}
+  .art .code{font-size:27px}
+  .art p,.harm p{font-size:14px;line-height:1.35}
+  .art .real{padding:9px 14px;gap:3px;margin-top:2px}
+  .harm{margin-top:10px}
+  .harm .card{padding:10px 18px}
+  .harm h3{font-size:16.5px;margin-bottom:2px}
+  .goal.dec{margin-top:10px;padding:9px 20px;font-size:14px}
+  .goal.dec .code{font-size:21px}
+  .goal.std{margin-top:10px;padding:8px 18px;font-size:13.5px}
+  .cmp th,.cmp td{padding-top:5px;padding-bottom:5px}
+  .nm .foot{margin-top:6px;font-size:12px}
+  .logo2{margin-top:10px}
+  .cutline{margin-top:8px;padding:6px 18px;gap:2px 18px}
+  .logo2 img{height:clamp(108px,calc(100svh - 566px),158px)}
+  .logo2 .tx{padding:8px 16px 8px 0;gap:4px}
+  .logo2 p{font-size:14px;line-height:1.35}
+}
 </style>
 </head>
 <body>
