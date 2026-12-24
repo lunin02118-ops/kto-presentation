@@ -928,6 +928,28 @@ svg.kdm-arr{width:34px;height:34px;color:var(--orange);stroke-width:2.2}
 /* ===== короткая версия, 23.12.2026 ===== */
 .why{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:16px}
 .why .card h3{margin-bottom:8px}
+.dev{display:grid;grid-template-columns:1fr 1.25fr;gap:16px}
+.dev-a{padding:0;overflow:hidden;display:flex;flex-direction:column}
+.dev-a .vcard{box-shadow:none;border-radius:0}
+.dev-a .vcard video{width:100%;height:clamp(200px,calc(100svh - 560px),380px);object-fit:contain;display:block}
+.dev-a .tx{padding:14px 24px 20px;display:grid;gap:10px}
+.dev-g{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr 1.5fr;gap:10px}
+.dev-g li{padding:10px 14px;border-radius:14px;background:var(--ice)}
+.dev-g li.pl{background:#FFF4E0}
+.dev-g b{display:block;font-family:var(--f-display);font-size:22px;color:var(--blue);line-height:1.2}
+.dev-g li.pl b{color:#8A4B00}
+.dev-g span{font-size:14px;line-height:1.3;color:var(--muted)}
+.dev-b{display:grid;gap:12px;align-content:start}
+.dev-b h3{font-size:clamp(20px,1.7vw,25px)}
+.dev-b p{margin:0;color:var(--muted)}
+.dev-b ol{list-style:none;counter-reset:d;margin:6px 0 0;padding:0;display:grid;gap:16px}
+.dev-b li{counter-increment:d;display:grid;grid-template-columns:36px 1fr;column-gap:14px;position:relative}
+.dev-b li::before{content:counter(d);grid-row:1/3;display:grid;place-items:center;width:36px;height:36px;border-radius:50%;background:var(--ice);color:var(--blue);font-weight:700}
+.dev-b li:nth-child(-n+2)::before{background:var(--blue);color:#fff}
+.dev-b li b{color:var(--navy);font-size:17px;line-height:1.25}
+.dev-b li span{color:var(--muted);line-height:1.35}
+@media (max-width:1080px){.dev{grid-template-columns:1fr}}
+@media (max-width:680px){.dev-g{grid-template-columns:1fr 1fr}.dev-g li.pl{grid-column:1/-1}}
 .mch{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:16px}
 .mch .card{padding:0;overflow:hidden;display:flex;flex-direction:column}
 .mch-m{position:relative;margin:0;height:clamp(220px,calc(100svh - 742px),460px);background:#1B2A5E;overflow:hidden}
@@ -946,7 +968,7 @@ svg.kdm-arr{width:34px;height:34px;color:var(--orange);stroke-width:2.2}
 .mch .tx p{margin:0;color:var(--muted)}
 .mch-s{display:flex;flex-wrap:wrap;gap:6px 12px;align-items:center;justify-content:space-between;font-size:14px;font-weight:600;color:var(--muted)}
 .viewer-body iframe{width:100%;aspect-ratio:16/9;max-height:82vh;border:0;display:block;background:#000}
-@media (max-width:1480px){.tabs a{font-size:13px;padding:8px 9px;gap:5px}}
+@media (max-width:1620px){.tabs a{font-size:13px;padding:8px 10px}.tabs a .n{display:none}}
 @media (max-width:1080px){.mch{grid-template-columns:1fr}.mch-m{height:auto;aspect-ratio:16/10}.mch-g{aspect-ratio:4/3}}
 .each{display:grid;grid-template-columns:minmax(250px,1fr) 3.4fr;gap:10px 28px;align-items:center;margin-top:16px;padding:14px 22px}
 .each h3{margin:0;font-size:18px}
@@ -1095,6 +1117,7 @@ svg.kdm-arr{width:34px;height:34px;color:var(--orange);stroke-width:2.2}
   #products .lead,#nomad .lead,#articles .lead{font-size:16px;max-width:none}
   .hero.page,#numbers.page{padding-top:22px;padding-bottom:16px}
   .hero .wrap{min-height:calc(100svh - var(--top) - var(--bottom) - 40px)}
+  #dev.page{padding-top:22px;padding-bottom:16px}#dev .head{margin-bottom:16px;max-width:none}#dev .head h2{font-size:clamp(24px,2.3vw,33px);margin:0 0 4px}#dev .lead{font-size:16px;max-width:none}
   #rules.page{padding-top:22px;padding-bottom:16px}#rules .head{margin-bottom:16px;max-width:none}#rules .head h2{font-size:clamp(24px,2.3vw,33px);margin:0 0 4px}#rules .lead{font-size:16px;max-width:none}
   #final.page{padding-top:28px;padding-bottom:16px}#final .head{margin-bottom:16px}#final .head h2{font-size:clamp(26px,2.6vw,38px)}#final .sign{margin-top:18px}#final .weak,#final .dbs{margin-top:14px}
   #machines.page{padding-top:22px;padding-bottom:16px}
@@ -1167,6 +1190,7 @@ svg.kdm-arr{width:34px;height:34px;color:var(--orange);stroke-width:2.2}
   .nm .ba{height:270px}
   .cmp th,.cmp td{padding-top:2px;padding-bottom:2px}.nm .foot{margin-top:3px}.nm .card:not(.logo2){padding-top:9px;padding-bottom:9px}.logo2 img{height:94px}.logo2 .tx{padding-top:5px;padding-bottom:5px}
   #flow .chain{margin-bottom:12px}#flow .chain li{padding:9px 12px}
+  .dev-a .vcard video{height:178px}.dev-a .tx{padding:10px 20px 14px;gap:7px}.dev-b{gap:8px;padding:16px 22px}.dev-b ol{gap:10px;margin-top:2px}.dev-b p,.dev-b li span{font-size:15px}
   #final .card{padding:11px 20px}#final .fin{gap:4px}#final .head{margin-bottom:8px}#final .fin li{font-size:15px;line-height:1.35}#final .weak{padding:9px 20px;margin-top:10px;font-size:15px}#final .dbs{margin-top:10px;padding:11px 20px}.dbs h3,.dbs b{font-size:17px}.dbs span{font-size:14px;line-height:1.35}#final .sign{margin-top:12px}
   #numbers .stat{padding:15px 22px;gap:3px}#numbers .big-num{font-size:48px}#numbers .stat span:last-child,#numbers .why p,#numbers .each li,#numbers .goal{font-size:15px;line-height:1.35}
   #numbers .stats,#numbers .why{gap:12px}#numbers .each,#numbers .why,#numbers .goal{margin-top:10px}
@@ -1238,13 +1262,14 @@ svg.kdm-arr{width:34px;height:34px;color:var(--orange);stroke-width:2.2}
     <a href="#home"><span class="n">01</span>Главная</a>
     <a href="#numbers"><span class="n">02</span>Где мы сейчас</a>
     <a href="#products"><span class="n">03</span>Новые изделия</a>
-    <a href="#nomad"><span class="n">04</span>NOMAD</a>
-    <a href="#base"><span class="n">05</span>Путь изделия</a>
-    <a href="#articles"><span class="n">06</span>Артикулы</a>
-    <a href="#flow"><span class="n">07</span>Цех и ИИ</a>
-    <a href="#machines"><span class="n">08</span>Модернизация</a>
-    <a href="#rules"><span class="n">09</span>Ваш заказ</a>
-    <a href="#final"><span class="n">10</span>Итог</a>
+    <a href="#dev"><span class="n">04</span>Разработка</a>
+    <a href="#nomad"><span class="n">05</span>NOMAD</a>
+    <a href="#base"><span class="n">06</span>Путь изделия</a>
+    <a href="#articles"><span class="n">07</span>Артикулы</a>
+    <a href="#flow"><span class="n">08</span>Цех и ИИ</a>
+    <a href="#machines"><span class="n">09</span>Модернизация</a>
+    <a href="#rules"><span class="n">10</span>Ваш заказ</a>
+    <a href="#final"><span class="n">11</span>Итог</a>
   </nav>
   <button class="tbtn" id="notesBtn" type="button" aria-expanded="false" aria-controls="notes" title="Заметки докладчика (N)"><svg class="i"><use href="#i-notes"/></svg></button>
   <button class="tbtn" id="fsBtn" type="button" title="Во весь экран (F)"><svg class="i"><use href="#i-full"/></svg></button>
@@ -1349,6 +1374,30 @@ svg.kdm-arr{width:34px;height:34px;color:var(--orange);stroke-width:2.2}
 </section>
 
 <!-- 04 -->
+<section class="page" id="dev" data-title="Разработка">
+  <div class="wrap">
+    <header class="head rise"><h2>Идёт разработка: парта ARco Duo и стулья к ней</h2>
+      <p class="lead">Парту заказывают вместе со стулом, поэтому вопрос со стульями решаем заранее</p></header>
+    <div class="dev">
+      <article class="card dev-a">
+        <figure class="vcard"><video src="media/arco_duo_360.mp4" poster="media/arco_duo_poster.webp" muted loop playsinline preload="metadata" aria-label="Парта ARco Duo, поворот 360°"></video>
+          <button class="zoom" type="button" data-view="media/arco_duo_360.mp4" data-cap="Парта ARco Duo" aria-label="Парта ARco Duo: открыть крупно"><svg class="i"><use href="#i-full"/></svg></button></figure>
+        <div class="tx"><div class="mch-s"><span>Парта</span><span class="stt pl">В работе</span></div>
+          <h3>ARco Duo, двухместная</h3>
+          <ul class="dev-g"><li><b>3–5</b><span>ростовая группа</span></li><li><b>5–7</b><span>ростовая группа</span></li><li class="pl"><b>4–6</b><span>думаем предложить для Казахстана: ходовой диапазон</span></li></ul></div>
+      </article>
+      <article class="card dev-b"><div class="mch-s"><span>Стулья</span><span class="stt nx">Запросы готовы</span></div>
+        <h3>Цельное пластиковое сиденье на&nbsp;наш&nbsp;каркас</h3>
+        <p>Ищем готовую форму у заводов Китая, чтобы не заказывать свою. Первыми делаем стулья для групп 3–5.</p>
+        <ol><li><b>Отобрали</b><span>Просмотрели 151 модель, выбрали 7 поставщиков</span></li>
+          <li><b>Подготовили запросы</b><span>Просим 3D-модели, размеры, цены и образцы</span></li>
+          <li><b>Примерим на каркас</b><span>По 3D-модели проверим посадку и нормы</span></li>
+          <li><b>Испытаем образцы</b><span>Два-три стула в цехе, и только потом договор</span></li></ol>
+      </article>
+    </div>
+  </div>
+</section>
+
 <section class="page" id="nomad" data-title="NOMAD">
   <div class="wrap">
     <header class="head rise"><h2>NOMAD на заклёпках: лазер занят почти вдвое меньше</h2>
@@ -1550,6 +1599,10 @@ svg.kdm-arr{width:34px;height:34px;color:var(--orange);stroke-width:2.2}
                'Стандартизация — три принятых решения. Первое: вместо Smarty с бампером оставляем Smarty Plus.',
                'Второе: врезной пенал под карандаши и ручки — только на моделях с наклонной столешницей. На горизонтальных он не обязателен: лишняя операция и лишняя деталь.',
                'Третье: в лабораторной мебели везде круглые врезные ручки вместо разных скоб. Решение принято. Сейчас доводим металл, ручки меняем после правок корпуса.'],
+    dev: ['Идёт активная разработка новых изделий. Главное сейчас — парта ARco Duo: версии для ростовых групп 3–5 и 5–7. Для Казахстана думаем предложить 4–6: по практике это более ходовой диапазон.',
+          'К парте нужен стул. Каркас делаем сами, сиденье со спинкой — цельная пластиковая деталь. Ищем завод с готовой формой.',
+          'Просмотрели 151 модель, выбрали семь поставщиков, подготовили им запросы на английском и китайском: 3D-модели, размеры, цены, образцы. Ответов пока ждём.',
+          'Дальше: ставим 3D-модель на свой каркас, проверяем посадку по нормам, заказываем два-три образца и испытываем. Договор — после испытаний.'],
     nomad: ['Сравнили столы 3–7 группы: SU.NM.0001 с пластинами и SU.NM.0013 на заклёпках с одной стороны. Взяли только изменённые детали: стойки, штанги, пластины, крючки, уголки. Настройки станка одинаковые.',
             'Труборез: было 60 контуров и 2,19 м реза, стало 53 контура и 2,26 м. Время одинаковое, но теперь в него входят цифры ростовых групп (около 27 с) и знак.',
             'Листовой лазер: было 58 контуров и 6,9 м реза, стало 22 контура и 1,9 м — ушли четыре пластины и два крючка. Крючки теперь покупные.',
